@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://degrau.eu/sitemap.xml
