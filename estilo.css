@@ -88,3 +88,4 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
 .perto .p-res{flex-basis:100%}
 .leaflet-popup-content{font:14px/1.5 var(--body)}
 .texto{max-width:70ch}.texto h2{font-family:var(--display);font-size:21px;margin:30px 0 8px}.texto p,.texto li{line-height:1.6}.texto ul{padding-left:22px;margin:8px 0}.texto li{margin:4px 0}
+.p-lbl{font:600 11px/1 var(--body);color:var(--muted,#5b6678);white-space:nowrap;text-transform:uppercase;letter-spacing:.05em}
