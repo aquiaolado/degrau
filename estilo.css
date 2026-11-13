@@ -84,3 +84,6 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap;font-size:14px}
 .btn.sec{background:var(--surface);border:1px solid var(--line);color:var(--fg);font:inherit;font-weight:600;cursor:pointer;align-self:flex-start}
 .list.inner{border:0;border-radius:0;border-top:1px solid var(--line)}
 @media (max-width:600px){.perto .sel{flex-wrap:wrap;width:100%}.perto select{width:100%}}
+.p-map{flex-basis:100%;height:min(60vh,460px);border-radius:10px;overflow:hidden;border:1px solid var(--line);background:var(--soft)}
+.perto .p-res{flex-basis:100%}
+.leaflet-popup-content{font:14px/1.5 var(--body)}
