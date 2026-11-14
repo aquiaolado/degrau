@@ -39,7 +39,7 @@ const alt=w=>SIN[w]||[w];
 const has=(x,w)=>alt(w).some(a=>x.n.includes(a)||x.g.includes(' '+a));
 const inteira=(x,w)=>alt(w).some(a=>x.n.includes(' '+a+' ')||x.g.includes(' '+a+' '));
 const inicio=(x,w)=>alt(w).some(a=>x.n.includes(' '+a)||x.g.includes(' '+a));
-const lugar=(x,w)=>w.some(p=>x.g.includes(' '+p));
+const lugar=(x,w)=>w.some(p=>x.g.includes(' '+p+' '));
 async function run(){const v=norm(inp.value);if(v.length<2){box.hidden=true;return}
 let w=v.split(' ').filter(p=>p&&!STOP.has(p));if(!w.length)w=v.split(' ');
 const d=await load();const vq=' '+v+' ';
