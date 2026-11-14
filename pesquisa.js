@@ -27,7 +27,7 @@ const GUIAS=[[['12 ano','9 ano','12o','9o','secundario','escolaridade','rvcc','e
 [['depois do 9','depois do 12','curso profissional','cientifico','candidatura','exames nacionais','concurso nacional','provas de ingresso'],'Vou escolher o que estudar','/guia/escolher-estudos/'],
 [['orientacao','nao sei o que','vocacional','escolher curso','o que estudar','psicologo'],'Quero ajuda para escolher o meu caminho','/guia/orientacao/'],
 [['centro qualifica','qualifica','rvcc','certificar competencias','reconhecimento de competencias'],'O que é o RVCC (certificar o que já sabes)','/guia/rvcc/'],
-[['glossario','sigla','ufcd','o que e','ects','ctesp'],'Glossário: as palavras da formação explicadas','/glossario/'],
+[['glossario','sigla','o que quer dizer','ects'],'Glossário: as palavras da formação explicadas','/glossario/'],
 [['carta','cam ','obrigatori','licenca','motorista','camiao','haccp','seguranca privada','vigilante','empilhador'],'Preciso de um curso obrigatório','/guia/curso-obrigatorio/'],
 [['40 horas','empresa','trabalhadores','formacao continua','cheque-formacao','cheque formacao'],'Tenho uma empresa','/guia/empresas/'],
 [['maiores de 23','cadeira','universidade senior','por gosto'],'Quero aprender por gosto ou voltar a estudar','/guia/aprender-por-gosto/'],
