@@ -24,10 +24,12 @@ const STOP=new Set(['de','da','do','das','dos','e','em','no','na','nos','nas','a
 // Atalhos para os guias: aparecem primeiro quando a pesquisa é sobre uma situação
 const GUIAS=[[['12 ano','9 ano','12o','9o','secundario','escolaridade','rvcc','equivalencia','efa','acabar os estudos','acabar a escola'],'Quero o 9.º ou o 12.º ano','/guia/escolaridade/'],
 [['desempregado','desemprego','subsidio de desemprego'],'Estou desempregado ou quero mudar de profissão','/guia/desempregado/'],
-[['orientacao','nao sei o que','vocacional','escolher curso','o que estudar'],'Quero ajuda para escolher o meu caminho','/guia/orientacao/'],
-[['centro qualifica','qualifica'],'Centros Qualifica e RVCC','/guia/escolaridade/'],
-[['carta','cam ','obrigatori','licenca'],'Preciso de um curso obrigatório','/guia/curso-obrigatorio/'],
-[['40 horas','empresa','trabalhadores'],'Tenho uma empresa','/guia/empresas/'],
+[['depois do 9','depois do 12','curso profissional','cientifico','candidatura','exames nacionais','concurso nacional','provas de ingresso'],'Vou escolher o que estudar','/guia/escolher-estudos/'],
+[['orientacao','nao sei o que','vocacional','escolher curso','o que estudar','psicologo'],'Quero ajuda para escolher o meu caminho','/guia/orientacao/'],
+[['centro qualifica','qualifica','rvcc','certificar competencias','reconhecimento de competencias'],'O que é o RVCC (certificar o que já sabes)','/guia/rvcc/'],
+[['glossario','sigla','ufcd','o que e','ects','ctesp'],'Glossário: as palavras da formação explicadas','/glossario/'],
+[['carta','cam ','obrigatori','licenca','motorista','camiao','haccp','seguranca privada','vigilante','empilhador'],'Preciso de um curso obrigatório','/guia/curso-obrigatorio/'],
+[['40 horas','empresa','trabalhadores','formacao continua','cheque-formacao','cheque formacao'],'Tenho uma empresa','/guia/empresas/'],
 [['maiores de 23','cadeira','universidade senior','por gosto'],'Quero aprender por gosto ou voltar a estudar','/guia/aprender-por-gosto/'],
 [['gratis','gratuit','iefp'],'Formação grátis do IEFP perto de ti','/iefp/'],
 [['acores','madeira','ilha','funchal','ponta delgada'],'Formação nos Açores e na Madeira','/ilhas/']];
