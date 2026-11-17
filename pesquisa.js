@@ -34,8 +34,24 @@ const GUIAS=[[['12 ano','9 ano','12o','9o','secundario','escolaridade','rvcc','e
 [['maiores de 23','cadeira','universidade senior','por gosto'],'Quero aprender por gosto ou voltar a estudar','/guia/aprender-por-gosto/'],
 [['gratis','gratuit','iefp'],'Formação grátis do IEFP perto de ti','/iefp/'],
 [['acores','madeira','ilha','funchal','ponta delgada'],'Formação nos Açores e na Madeira','/ilhas/']];
+// Intenções: palavras que dizem o TIPO de formação (curta, à noite, grátis, superior), não o tema.
+// Saem da pesquisa literal, dão atalhos e filtram os resultados.
+const INT=[
+{n:'curtos',k:['curto','curtos','curta','curtas','rapido','rapidos','rapida','rapidas','curta duracao','poucas horas','25 horas','50 horas','modulo','modulos','modular'],f:x=>x.k==='f'||(x.k==='o'&&x.t.includes('curta')),
+ a:[['Turmas curtas e grátis do IEFP perto de ti','/iefp/'],['O que é uma UFCD (módulo de 25 ou 50 horas)','/glossario/']],ex:'cursos curtos de informática'},
+{n:'à noite',k:['noite','a noite','pos laboral','pos laborais','depois do trabalho','fim do dia','final do dia','noturno','noturna','nocturno','nocturna'],f:x=>x.k==='o'&&x.t.includes('noite'),
+ a:[['Turmas grátis do IEFP em horário pós-laboral','/iefp/']],ex:'cozinha à noite'},
+{n:'de manhã',k:['manha','de manha','manhas'],f:x=>x.k==='o'&&x.t.includes('manha'),a:[['Turmas grátis do IEFP perto de ti','/iefp/']],ex:'inglês de manhã'},
+{n:'à tarde',k:['tarde','a tarde','de tarde','tardes'],f:x=>x.k==='o'&&x.t.includes('tarde'),a:[['Turmas grátis do IEFP perto de ti','/iefp/']],ex:'informática à tarde'},
+{n:'grátis',k:['gratis','gratuito','gratuita','gratuitos','gratuitas','de graca','sem pagar','sem custos'],f:x=>x.k==='o',
+ a:[['Formação grátis do IEFP perto de ti','/iefp/']],ex:'cabeleireira grátis'},
+{n:'no ensino superior',k:['superior','ensino superior'],f:x=>x.k==='s'||x.k==='i',
+ a:[['Ensino superior: universidades e politécnicos','/superior/'],['Vou escolher o que estudar','/guia/escolher-estudos/']],ex:'ensino superior enfermagem'},
+{k:['nao sei','nao sei o que','indeciso','indecisa','o que estudar','que curso','que cursos','o que fazer','ajuda a escolher','vocacao','vocacional','teste vocacional','nao faco ideia','qualquer coisa'],
+ a:[['Não sei o que quero: descobre pelos teus gostos','/interesses/'],['Quero ajuda para escolher o meu caminho','/guia/orientacao/']]}];
+INT.forEach(I=>I.k.sort((a,b)=>b.length-a.length));
 async function load(){if(!D){const r=await fetch('/pesquisa.json');const J=await r.json();const AK={};J.forEach(x=>{if(x[0]==='q'&&x[4])AK[x[4]]=(AK[x[4]]||'')+' '+norm(x[2])});
-D=J.map(x=>({k:x[0],id:x[1],l:x[2],s:x[3],n:' '+norm((x[0]==='f'||x[0]==='c'||x[0]==='q'||x[0]==='a'?x[1]+' ':'')+x[2])+(x[0]==='d'?(AK[x[4]]||''):'')+' ',g:x[5]?' '+norm(x[5])+' ':''}))}return D}
+D=J.map(x=>({k:x[0],id:x[1],l:x[2],s:x[3],n:' '+norm((x[0]==='f'||x[0]==='c'||x[0]==='q'||x[0]==='a'?x[1]+' ':'')+x[2])+(x[0]==='d'?(AK[x[4]]||''):'')+' ',g:x[5]?' '+norm(x[5])+' ':'',t:x[6]||''}))}return D}
 const K={q:'Qualificação',f:'UFCD',c:'UC',a:'Área',d:'Na tua zona',e:'Entidade',p:'Centro IEFP',o:'Turma grátis',r:'Curso nas ilhas',i:'Ensino superior',s:'Curso superior'},P={q:'qualificacao',f:'ufcd',c:'uc',a:'area',e:'entidade',p:'iefp',o:'oferta',r:'oferta',i:'instituicao'},O='daoqipsrefc';
 const href=x=>x.k==='d'?`/area/${x.id}/`:`/${x.k==='s'?'curso':P[x.k]}/${encodeURIComponent(x.id)}/`;
 const alt=w=>SIN[w]||[w];
@@ -43,12 +59,21 @@ const has=(x,w)=>alt(w).some(a=>x.n.includes(a)||x.g.includes(' '+a));
 const inteira=(x,w)=>alt(w).some(a=>x.n.includes(' '+a+' ')||x.g.includes(' '+a+' '));
 const inicio=(x,w)=>alt(w).some(a=>x.n.includes(' '+a)||x.g.includes(' '+a));
 const lugar=(x,w)=>w.some(p=>x.g.includes(' '+p+' '));
+const linha=(x)=>`<a href="${href(x)}"><span class="k">${'fcqa'.includes(x.k)?K[x.k]+' '+esc(x.id):K[x.k]}</span><span>${esc(x.l)}</span></a>`;
+const procura=(d,w,fs)=>d.filter(x=>fs.every(I=>I.f(x))&&w.every(p=>has(x,p))&&(x.k!=='d'||lugar(x,w))).map(x=>({x,r:w.every(p=>inteira(x,p))?0:w.every(p=>inicio(x,p))?1:2})).sort((a,b)=>a.r-b.r||O.indexOf(a.x.k)-O.indexOf(b.x.k)||b.x.s-a.x.s).slice(0,40).map(h=>h.x);
 async function run(){const v=norm(inp.value);if(v.length<2){box.hidden=true;return}
-let w=v.split(' ').filter(p=>p&&!STOP.has(p));if(!w.length)w=v.split(' ');
-const d=await load();const vq=' '+v+' ';
-const gs=GUIAS.filter(g=>g[0].some(k=>vq.includes(k.length<4?' '+k:k))).slice(0,2);
-const hits=d.filter(x=>w.every(p=>has(x,p))&&(x.k!=='d'||lugar(x,w))).map(x=>({x,r:w.every(p=>inteira(x,p))?0:w.every(p=>inicio(x,p))?1:2})).sort((a,b)=>a.r-b.r||O.indexOf(a.x.k)-O.indexOf(b.x.k)||b.x.s-a.x.s).slice(0,40).map(h=>h.x);
-box.innerHTML=gs.map(g=>`<a class="guia" href="${g[2]}"><span class="k">Guia</span><span>${esc(g[1])}</span></a>`).join('')+(hits.length?hits.map(x=>`<a href="${href(x)}"><span class="k">${'fcqa'.includes(x.k)?K[x.k]+' '+esc(x.id):K[x.k]}</span><span>${esc(x.l)}</span></a>`).join(''):(gs.length?'':'<a class="vazio"><span>Sem resultados. Experimenta uma palavra mais curta, como “cozinha”, ou o nome da tua cidade.</span></a>'));box.hidden=false}
+const v0=' '+v+' ';let vq=v0;const it=[];
+INT.forEach(I=>{let m=false;I.k.forEach(k=>{if(vq.includes(' '+k+' ')){m=true;vq=vq.split(' '+k+' ').join(' ')}});if(m)it.push(I)});
+let w=vq.trim().split(' ').filter(p=>p&&!STOP.has(p));if(!w.length&&!it.length)w=v.split(' ');
+const d=await load();const fs=it.filter(I=>I.f);
+const vistos=new Set(),atalhos=[];
+it.flatMap(I=>I.a).concat(GUIAS.filter(g=>g[0].some(k=>v0.includes(k.length<4?' '+k:k))).map(g=>[g[1],g[2]])).forEach(a=>{if(!vistos.has(a[1])){vistos.add(a[1]);atalhos.push(a)}});
+let html=atalhos.slice(0,3).map(a=>`<a class="guia" href="${a[1]}"><span class="k">Atalho</span><span>${esc(a[0])}</span></a>`).join('');
+if(!w.length){const ex=it.find(I=>I.ex);if(ex)html+=`<a class="vazio"><span>Diz também o tema, por exemplo “${esc(ex.ex)}”.</span></a>`}
+else{let hits=procura(d,w,fs);
+if(!hits.length&&fs.length){hits=procura(d,w,[]);if(hits.length)html+=`<a class="vazio"><span>Agora não há nada ${esc(fs.map(I=>I.n).join(', '))} sobre isto. Mostramos tudo o que há sobre o tema.</span></a>`}
+html+=hits.length?hits.map(linha).join(''):(atalhos.length?'':'<a class="vazio"><span>Sem resultados. Experimenta uma palavra mais curta, como “cozinha”, ou o nome da tua cidade.</span></a>')}
+box.innerHTML=html;box.hidden=false}
 inp.addEventListener('input',()=>{clearTimeout(t);t=setTimeout(run,150)});inp.addEventListener('focus',load,{once:true});
 inp.addEventListener('keydown',e=>{if(e.key==='Enter'){const a=box.querySelector('a[href]');if(a)location.href=a.href}if(e.key==='Escape'){box.hidden=true}});
 document.addEventListener('click',e=>{if(!e.target.closest('.search'))box.hidden=true});
