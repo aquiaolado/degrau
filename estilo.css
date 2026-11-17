@@ -107,3 +107,4 @@ details.tipo>summary h2{font-size:19px}details.tipo>.list{border:0;border-top:1p
 
 /* 16/11: todas as ligações no meio de texto ficam sublinhadas (acessibilidade) */
 main p a:not([class]),main li a:not([class]){text-decoration:underline;text-underline-offset:2px}
+.quem{margin:4px 0 12px;font-size:14px;color:var(--muted)}
