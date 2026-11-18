@@ -1,39 +1,11 @@
 ﻿{
-    "atualizado":  "2026-11-18 17:32",
+    "atualizado":  "2026-11-18 17:33",
     "recolha":  "DGES superior (detalhes dos cursos ativos)",
     "situacao":  "a correr",
-    "feitos":  3920,
-    "faltam":  2053,
+    "feitos":  3921,
+    "faltam":  2052,
     "total":  5973,
     "horas_previstas":  34.2,
     "horas_sem_progresso":  0,
-    "ultima_linha_log":  {
-                             "value":  "=== 2026-11-16 18:07:32 bloco (60 s); faltam 2055",
-                             "PSPath":  "C:\\Users\\aquia\\Desktop\\degrau-catalogo\\superior\\detalhes.log",
-                             "PSParentPath":  "C:\\Users\\aquia\\Desktop\\degrau-catalogo\\superior",
-                             "PSChildName":  "detalhes.log",
-                             "PSDrive":  {
-                                             "CurrentLocation":  "Users\\aquia\\Desktop\\degrau-catalogo\\superior",
-                                             "Name":  "C",
-                                             "Provider":  "Microsoft.PowerShell.Core\\FileSystem",
-                                             "Root":  "C:\\",
-                                             "Description":  "Windows",
-                                             "MaximumSize":  null,
-                                             "Credential":  "System.Management.Automation.PSCredential",
-                                             "DisplayRoot":  null
-                                         },
-                             "PSProvider":  {
-                                                "ImplementingType":  "Microsoft.PowerShell.Commands.FileSystemProvider",
-                                                "HelpFile":  "System.Management.Automation.dll-Help.xml",
-                                                "Name":  "FileSystem",
-                                                "PSSnapIn":  "Microsoft.PowerShell.Core",
-                                                "ModuleName":  "Microsoft.PowerShell.Core",
-                                                "Module":  null,
-                                                "Description":  "",
-                                                "Capabilities":  52,
-                                                "Home":  "C:\\Users\\aquia",
-                                                "Drives":  "C"
-                                            },
-                             "ReadCount":  1
-                         }
+    "ultima_linha_log":  "=== 2026-11-18 17:32:48 bloco (60 s); faltam 2053"
 }
