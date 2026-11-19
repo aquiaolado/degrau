@@ -1,9 +1,10 @@
 <?php
-// Corre uma vez por dia (chamado pelo GitHub Actions). No início do mês envia o resumo do mês; a partir do dia 15 avisa
+// Corre uma vez por dia (cron do Hostinger: domains/degrau.eu/public_html/avisos/enviar.php). No início do mês envia o resumo do mês; a partir do dia 15 avisa
 // dos prazos que fecham nesse mês. Cada pessoa recebe cada um no máximo uma vez por mês, por isso correr de novo não repete.
 require __DIR__ . '/comum.php';
 header('Content-Type: application/json; charset=utf-8');
-if (!hash_equals(AV_CHAVE, (string)($_GET['k'] ?? ''))) { http_response_code(403); exit('{"ok":false}'); }
+// Pode correr pelo cron do Hostinger (linha de comandos, sem chave) ou por endereço com ?k=chave.
+if (PHP_SAPI !== 'cli' && !hash_equals(AV_CHAVE, (string)($_GET['k'] ?? ''))) { http_response_code(403); exit('{"ok":false}'); }
 date_default_timezone_set('Europe/Lisbon');
 $P = av_prazos(); $m = (int)date('n'); $dia = (int)date('j'); $mes = date('Y-m');
 $seg = $m % 12 + 1; $ant = ($m + 10) % 12 + 1; $nm = AV_MESES[$m - 1];

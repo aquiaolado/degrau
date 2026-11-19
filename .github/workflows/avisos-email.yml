@@ -1,9 +1,9 @@
 # Envio diário dos avisos de prazos por email (degrau.eu/avisos/enviar.php).
 # O script só envia o que ainda não enviou nesse mês, por isso correr mais vezes não repete emails.
 name: Avisos por email
+# 19/11: o servidor da Hostinger não aceita ligações do GitHub (tempo esgotado), por isso o envio diário passou
+# para o cron do próprio Hostinger. Fica só o arranque manual, para testes.
 on:
-  schedule:
-    - cron: "17 7 * * *"
   workflow_dispatch:
 jobs:
   enviar:
