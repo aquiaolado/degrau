@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Degrau//Prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Degrau: Concurso nacional de acesso: 1.ª fase
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:cna-1-abre-7@degrau.eu
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Concurso nacional de acesso: 1.ª fase
+DESCRIPTION:Normalmente aberto de julho a agosto. A candidatura é online\
+ , do fim de julho ao início de agosto\, e os resultados saem no fim de a
+ gosto (em 2026\, a 23 de agosto). Antes disso pede a senha de candidatura
+  à DGES e escolhe até seis pares de curso e instituição\, por ordem d
+ e preferência. É a fase com mais vagas.\n\nAs datas exatas mudam todos 
+ os anos: confirma sempre na página oficial.\nDGES: calendário do concur
+ so nacional: https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacion
+ al-de-acesso-0\n\nTodos os prazos: https://degrau.eu/prazos/#cna-1
+URL:https://degrau.eu/prazos/#cna-1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Concurso nacional de acesso: 1.ª fase
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cna-1-preparar-5@degrau.eu
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Concurso nacional de acesso: 1.ª fase
+DESCRIPTION:Abre em breve. É altura de preparar. A candidatura é online\
+ , do fim de julho ao início de agosto\, e os resultados saem no fim de a
+ gosto (em 2026\, a 23 de agosto). Antes disso pede a senha de candidatura
+  à DGES e escolhe até seis pares de curso e instituição\, por ordem d
+ e preferência. É a fase com mais vagas.\n\nAs datas exatas mudam todos 
+ os anos: confirma sempre na página oficial.\nDGES: calendário do concur
+ so nacional: https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacion
+ al-de-acesso-0\n\nTodos os prazos: https://degrau.eu/prazos/#cna-1
+URL:https://degrau.eu/prazos/#cna-1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Concurso nacional de acesso: 1.ª fase
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
