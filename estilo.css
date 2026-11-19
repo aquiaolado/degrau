@@ -125,3 +125,4 @@ main p a:not([class]),main li a:not([class]){text-decoration:underline;text-unde
 .pzq-leg{display:flex;align-items:center;gap:6px 8px;flex-wrap:wrap;font-size:14px;margin:0}.pzq-leg span{display:inline-block;width:18px;height:14px;border-radius:3px;border:1px solid var(--line);margin-left:8px}
 .pzq-notas{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;max-width:80ch}
 .pzq-copia{font:inherit;font-size:14px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer;margin-left:6px}
+.pzq-av{gap:12px}.pzq-av #pzq-email{width:min(100%,340px)}.pzq-hp{position:absolute;left:-9999px}.pzq-ac{display:flex;gap:10px;align-items:flex-start;font-size:15px}.pzq-ac input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--yellow);flex:none}.pzq-msg{font-weight:600;margin:0}.pzq-msg:empty{display:none}
