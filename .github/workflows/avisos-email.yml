@@ -1,0 +1,18 @@
+# Envio diário dos avisos de prazos por email (degrau.eu/avisos/enviar.php).
+# O script só envia o que ainda não enviou nesse mês, por isso correr mais vezes não repete emails.
+name: Avisos por email
+on:
+  schedule:
+    - cron: "17 7 * * *"
+  workflow_dispatch:
+jobs:
+  enviar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Enviar os avisos do dia
+        run: |
+          for i in 1 2 3; do
+            if curl -fsS --max-time 120 "https://degrau.eu/avisos/enviar.php?k=dg-avisos-7f3a91c2e8&t=$(date +%s)"; then echo; exit 0; fi
+            sleep 60
+          done
+          exit 1
