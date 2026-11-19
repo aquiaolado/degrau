@@ -1,6 +1,7 @@
 <?php
 // Avisos por email do Degrau. Dados guardados fora da pasta pública (../../degrau-avisos/), num JSON com bloqueio.
-// Configuração opcional nesse mesmo sítio: config.php com define('AV_DE', 'endereco@degrau.eu');
+// Configuração opcional nesse mesmo sítio, num config.php: define('AV_DE', 'endereco@degrau.eu'); e, para enviar pela Brevo,
+// define('AV_BREVO_CHAVE', '...'); Sem config.php, envia pelo email do alojamento a partir de qual@degrau.eu.
 declare(strict_types=1);
 const AV_SITE = 'https://degrau.eu';
 const AV_CHAVE = 'dg-avisos-7f3a91c2e8';   // só serve para o envio diário; enviar duas vezes não repete emails
@@ -49,6 +50,16 @@ function av_email(string $para, string $assunto, string $texto, string $sair = '
           'Content-Type: text/plain; charset=UTF-8', 'Content-Transfer-Encoding: 8bit', 'X-Auto-Response-Suppress: All'];
     if ($sair) { $h[] = "List-Unsubscribe: <$sair>, <mailto:" . AV_DE . "?subject=sair>"; $h[] = 'List-Unsubscribe-Post: List-Unsubscribe=One-Click'; }
     $texto .= "\n\n-- \nDegrau · Um passo para o futuro\n" . AV_SITE . "/\n" . ($sair ? "Deixar de receber estes avisos: $sair\n" : '');
+    if (defined('AV_BREVO_CHAVE') && function_exists('curl_init')) {   // opcional: enviar pela Brevo em vez do email do alojamento
+        $c = curl_init('https://api.brevo.com/v3/smtp/email');
+        $corpo = ['sender' => ['name' => 'Degrau', 'email' => AV_DE], 'to' => [['email' => $para]], 'subject' => $assunto, 'textContent' => $texto];
+        if ($sair) $corpo['headers'] = ['List-Unsubscribe' => "<$sair>", 'List-Unsubscribe-Post' => 'List-Unsubscribe=One-Click'];
+        curl_setopt_array($c, [CURLOPT_POST => true, CURLOPT_RETURNTRANSFER => true, CURLOPT_TIMEOUT => 20,
+            CURLOPT_HTTPHEADER => ['api-key: ' . AV_BREVO_CHAVE, 'Content-Type: application/json', 'Accept: application/json'],
+            CURLOPT_POSTFIELDS => json_encode($corpo, JSON_UNESCAPED_UNICODE)]);
+        curl_exec($c); $cod = (int)curl_getinfo($c, CURLINFO_HTTP_CODE); curl_close($c);
+        return $cod >= 200 && $cod < 300;
+    }
     return @mail($para, mb_encode_mimeheader($assunto, 'UTF-8', 'Q'), $texto, implode("\r\n", $h), '-f' . AV_DE);
 }
 
