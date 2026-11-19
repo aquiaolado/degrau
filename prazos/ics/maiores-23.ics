@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Degrau//Prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Degrau: Maiores de 23: inscrição nas provas de acesso
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:maiores-23-abre-11@degrau.eu
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Maiores de 23: inscrição nas provas de acesso
+DESCRIPTION:Normalmente aberto de novembro a março. Se tens 23 anos ou ma
+ is\, podes entrar numa licenciatura sem as condições normais de acesso\
+ , com as provas que cada universidade ou politécnico organiza. A maioria
+  abre inscrições entre novembro e março\, faz as provas na primavera e
+  as matrículas no verão. Cada instituição tem o seu calendário: vê 
+ já o da tua\, porque as inscrições fecham meses antes do ano letivo.\n
+ \nAs datas exatas mudam todos os anos: confirma sempre na página oficial
+ .\nDGES: Maiores de 23 anos: https://www.dges.gov.pt/pt/pagina/maiores-de
+ -23-anos\n\nTodos os prazos: https://degrau.eu/prazos/#maiores-23
+URL:https://degrau.eu/superior/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Maiores de 23: inscrição nas provas de acesso
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maiores-23-preparar-9@degrau.eu
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Maiores de 23: inscrição nas provas de acesso
+DESCRIPTION:Abre em breve. É altura de preparar. Se tens 23 anos ou mais\
+ , podes entrar numa licenciatura sem as condições normais de acesso\, c
+ om as provas que cada universidade ou politécnico organiza. A maioria ab
+ re inscrições entre novembro e março\, faz as provas na primavera e as
+  matrículas no verão. Cada instituição tem o seu calendário: vê já
+  o da tua\, porque as inscrições fecham meses antes do ano letivo.\n\nA
+ s datas exatas mudam todos os anos: confirma sempre na página oficial.\n
+ DGES: Maiores de 23 anos: https://www.dges.gov.pt/pt/pagina/maiores-de-23
+ -anos\n\nTodos os prazos: https://degrau.eu/prazos/#maiores-23
+URL:https://degrau.eu/superior/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Maiores de 23: inscrição nas provas de acesso
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Degrau//Prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Degrau: Fazer um curso grátis do IEFP
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:iefp-turmas-abre-9@degrau.eu
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Turmas do IEFP a começar
+DESCRIPTION:Normalmente aberto de setembro a outubro. Muitas turmas gráti
+ s do IEFP arrancam em setembro e outubro\, e em janeiro e fevereiro. Vê 
+ já as que há perto de ti e fala com o teu centro de emprego um ou dois 
+ meses antes: as vagas preenchem-se antes de a turma começar.\n\nAs datas
+  exatas mudam todos os anos: confirma sempre na página oficial.\nIEFP On
+ line: https://iefponline.iefp.pt/\n\nTodos os prazos: https://degrau.eu/p
+ razos/#iefp-turmas
+URL:https://degrau.eu/iefp/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Turmas do IEFP a começar
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iefp-turmas-abre-1@degrau.eu
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Turmas do IEFP a começar
+DESCRIPTION:Normalmente aberto de janeiro a fevereiro. Muitas turmas grát
+ is do IEFP arrancam em setembro e outubro\, e em janeiro e fevereiro. Vê
+  já as que há perto de ti e fala com o teu centro de emprego um ou dois
+  meses antes: as vagas preenchem-se antes de a turma começar.\n\nAs data
+ s exatas mudam todos os anos: confirma sempre na página oficial.\nIEFP O
+ nline: https://iefponline.iefp.pt/\n\nTodos os prazos: https://degrau.eu/
+ prazos/#iefp-turmas
+URL:https://degrau.eu/iefp/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Turmas do IEFP a começar
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iefp-turmas-preparar-7@degrau.eu
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Turmas do IEFP a começar
+DESCRIPTION:Abre em breve. É altura de preparar. Muitas turmas grátis do
+  IEFP arrancam em setembro e outubro\, e em janeiro e fevereiro. Vê já 
+ as que há perto de ti e fala com o teu centro de emprego um ou dois mese
+ s antes: as vagas preenchem-se antes de a turma começar.\n\nAs datas exa
+ tas mudam todos os anos: confirma sempre na página oficial.\nIEFP Online
+ : https://iefponline.iefp.pt/\n\nTodos os prazos: https://degrau.eu/prazo
+ s/#iefp-turmas
+URL:https://degrau.eu/iefp/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Turmas do IEFP a começar
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iefp-turmas-preparar-11@degrau.eu
+DTSTAMP:20261119T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Turmas do IEFP a começar
+DESCRIPTION:Abre em breve. É altura de preparar. Muitas turmas grátis do
+  IEFP arrancam em setembro e outubro\, e em janeiro e fevereiro. Vê já 
+ as que há perto de ti e fala com o teu centro de emprego um ou dois mese
+ s antes: as vagas preenchem-se antes de a turma começar.\n\nAs datas exa
+ tas mudam todos os anos: confirma sempre na página oficial.\nIEFP Online
+ : https://iefponline.iefp.pt/\n\nTodos os prazos: https://degrau.eu/prazo
+ s/#iefp-turmas
+URL:https://degrau.eu/iefp/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Turmas do IEFP a começar
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
