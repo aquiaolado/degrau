@@ -1,11 +1,11 @@
 ﻿{
-    "atualizado":  "2026-11-19 21:51",
+    "atualizado":  "2026-11-19 22:52",
     "recolha":  "DGES superior (detalhes dos cursos ativos)",
     "situacao":  "a correr",
-    "feitos":  4654,
-    "faltam":  1319,
+    "feitos":  4682,
+    "faltam":  1291,
     "total":  5973,
-    "horas_previstas":  22,
+    "horas_previstas":  21.5,
     "horas_sem_progresso":  0,
     "ultima_linha_log":  "=== 2026-11-19 21:46:28 bloco (60 s); faltam 1322"
 }
