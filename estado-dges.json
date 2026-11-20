@@ -1,11 +1,11 @@
 ﻿{
-    "atualizado":  "2026-11-20 10:52",
+    "atualizado":  "2026-11-20 11:52",
     "recolha":  "DGES superior (detalhes dos cursos ativos)",
     "situacao":  "em pausa (limite DGES)",
     "feitos":  5152,
     "faltam":  821,
     "total":  5973,
     "horas_previstas":  13.7,
-    "horas_sem_progresso":  0,
+    "horas_sem_progresso":  1,
     "ultima_linha_log":  "429/403: pausa de 4 h"
 }
