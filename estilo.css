@@ -134,3 +134,44 @@ main p a:not([class]),main li a:not([class]){text-decoration:underline;text-unde
 .cad-l{padding-left:20px;display:flex;flex-direction:column;gap:6px}.cad-bar{height:10px;border-radius:5px;background:var(--chip);overflow:hidden;margin:6px 0}.cad-bar span{display:block;height:100%;background:var(--yellow)}
 .prof-f select{font:inherit;padding:8px;max-width:100%}
 @media print{header,footer nav,.search,.ferr,.perto,.jafiz-w,.crumbs,.quem,noscript{display:none!important}body{background:#fff;color:#000}main a{color:#000}.so-print{display:inline;font-weight:600}details{display:block}details>*{display:block}footer{border:0}}
+/* 21/11: páginas mais compactas (menos espaço vazio, mais largura útil no computador) */
+body{line-height:1.5}
+.wrap{max-width:1160px}
+header .wrap{padding-block:8px}.brand img{height:38px}
+main .wrap{padding-block:16px 40px;gap:16px}
+h1{font-size:clamp(25px,3.4vw,32px)}h2{font-size:19px}
+.lead{font-size:16px}.hero{gap:8px;padding-block:0}.quem{margin:0;font-size:13px}
+.group{gap:6px}.panel{padding:14px 16px;gap:8px}
+.row{padding:8px 14px}.sits{gap:10px}.sit{padding:12px 14px}.sit b{font-size:17px}.sit span{font-size:14px}
+.free,.perto{padding:14px 16px}.stats{gap:20px}.stat b{font-size:24px}
+details.px>summary{padding:10px 16px}details.px>div{padding:0 16px 12px}
+.texto h2{margin:22px 0 6px}.guia ol.passos li{padding:9px 12px 9px 48px;margin:6px 0}.guia ol.passos li::before{top:9px;left:12px}
+.tabela th,.tabela td{padding:7px 10px}.ferr{margin:12px 0 0}
+/* Simulador /candidaturas/: exames e filtros em grelha (com "main" para passar à frente do estilo da página) */
+main .sim-ex label{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 8px;padding:4px 0;line-height:1.25}
+main .sim-ex label small.hint{font-size:12px;line-height:1.3;margin-top:1px}
+main .panel:has(#cand-dist){display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),1fr));gap:8px 14px}
+main .panel:has(#cand-dist)>p{margin:0}main .panel:has(#cand-dist)>.hint,main .panel:has(#cand-dist)>#cand-tirados{grid-column:1/-1}
+main .panel:has(#cand-dist)>#cand-fase-info{grid-column:1/-1;font-size:13px;margin-top:-4px}main .panel:has(#cand-dist)>#cand-fase-info:empty{display:none}
+main .panel:has(#cand-dist) label+br{display:none}main .panel:has(#cand-dist) label{display:block;margin-bottom:2px;font-size:15px}
+@media (min-width:1100px){
+ main .sim-t input,main .sim-t select,main .sim-in{min-height:36px;padding:4px 6px}main .sim-t .x{min-height:36px;min-width:28px}main .sim-ex label{min-height:38px}
+ main .sim-t th{padding:2px}main .sim-t td{padding:2px}main .sim-t input.n{width:3.2em}main .sim-t td:first-child{width:30%}main .sim-t td:nth-child(2){min-width:96px}
+ /* passos 1-3 à esquerda, resultados à direita sempre à vista */
+ main .wrap:has(#cand-res){display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-flow:row dense;align-items:start;gap:14px 20px}
+ main .wrap:has(#cand-res)>*{grid-column:1/-1}
+ main .wrap:has(#cand-res)>section:has(#cand-regime),main .wrap:has(#cand-res)>#cand-sec,main .wrap:has(#cand-res)>section:has(#cand-provas){grid-column:1/8}
+ main .wrap:has(#cand-res)>section:has(#cand-res){grid-column:8/13;grid-row:span 3}
+ main .wrap:has(#cand-res) #cand-res{max-height:calc(100vh - 90px);overflow:auto;overscroll-behavior:contain}
+ main .panel:has(#cand-dist)>p.hint:not(#cand-fase-info){font-size:12.5px;line-height:1.4}
+ main .wrap:has(#cand-res)>section:has(#cand-provas)~section:not(:has(#cand-res)){grid-column:span 4}
+ main .sim-t{min-width:0}main .sim-ex{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+}
+@media (max-width:600px){
+ main .sim-ex{grid-template-columns:1fr 1fr;gap:4px 12px}
+ main .sim-ex label{grid-template-columns:auto minmax(0,1fr);align-items:center;font-size:14px;align-content:start}
+ main .sim-ex label>span{grid-column:1/-1;min-height:2.5em;display:flex;align-items:flex-end}
+ main .sim-ex label input{width:4.4em}main .sim-ex label small.hint{grid-column:auto!important;font-size:11px}
+ main .panel:has(#cand-dist){grid-template-columns:1fr 1fr;gap:6px 10px}main .panel:has(#cand-dist) label{font-size:14px}
+ main .panel:has(#cand-dist)>p:has(#cand-q){grid-column:1/-1}
+}
