@@ -157,28 +157,21 @@ main .panel:has(#cand-dist) label+br{display:none}main .panel:has(#cand-dist) la
 @media (min-width:1100px){
  main .sim-t input,main .sim-t select,main .sim-in{min-height:36px;padding:4px 6px}main .sim-t .x{min-height:36px;min-width:28px}main .sim-ex label{min-height:38px}
  main .sim-t th{padding:2px}main .sim-t td{padding:2px}main .sim-t input.n{width:3.2em}main .sim-t td:first-child{width:30%}main .sim-t td:nth-child(2){min-width:96px}
- /* passo 1 numa linha; passo 2 à esquerda; passos 3 e 4 à direita */
- main .wrap:has(#cand-res){display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-flow:row dense;align-items:start;gap:12px 20px;font-size:15px}
- main .wrap:has(#cand-res)>*{grid-column:1/-1}
- main .wrap:has(#cand-res)>#cand-sec{grid-column:1/8;grid-row:span 2}
- main .wrap:has(#cand-res)>section:has(#cand-provas),main .wrap:has(#cand-res)>section:has(#cand-res){grid-column:8/13}
- main .wrap:has(#cand-res) #cand-res{max-height:calc(100vh - 90px);overflow:auto;overscroll-behavior:contain}
- main .panel:has(#cand-dist)>p.hint:not(#cand-fase-info){font-size:12.5px;line-height:1.4}
- main .wrap:has(#cand-res)>section:has(#cand-provas)~section:not(:has(#cand-res)){grid-column:span 4}
+ /* passo 1 numa linha; passo 2 com os exames ao lado da tabela; "Onde podes entrar" a toda a largura */
+ main .wrap:has(#cand-res){font-size:15px}
+ main #cand-sec>.panel{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:10px 24px;align-items:start}
+ main #cand-sec>.panel>#cand-notas{grid-column:1}main #cand-sec>.panel>.cand-outros{grid-column:2;grid-row:1}
+ main #cand-sec>.panel>#cand-media-box,main #cand-sec>.panel>.sim-sum{grid-column:1/-1}
+ main .panel:has(#cand-dist){grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:6px 12px}
+ main .wrap:has(#cand-res) #cand-res{max-height:75vh;overflow:auto;overscroll-behavior:contain}
+ main .panel:has(#cand-dist)>p.hint:not(#cand-fase-info){font-size:12px;line-height:1.4}
+ main section:has(#cand-res)~section:not(:has(#cand-res)){display:inline-block}
  main section:has(#cand-regime){flex-direction:row;align-items:center;flex-wrap:wrap;gap:4px 14px}
  main section:has(#cand-regime) .panel{flex:1;flex-direction:row;align-items:center;flex-wrap:wrap;gap:4px 14px;padding:10px 16px}
  main section:has(#cand-regime) .panel>p:first-child{display:flex;align-items:center;gap:10px;flex-wrap:wrap}main section:has(#cand-regime) .panel br{display:none}
  main section:has(#cand-regime) select{width:auto}main section:has(#cand-regime) .hint{flex:1 1 260px;font-size:13px}
  main .wrap:has(#cand-res) .panel .hint{font-size:13px;line-height:1.4}
  main .wrap:has(#cand-res) h2{font-size:17px}
- main section:has(#cand-provas) .panel>p.hint{font-size:12.5px}main .sim-ex label>small.hint.hint{grid-column:1/-1!important}main .sim-ex label>input.sim-in{grid-row:1!important}
- main .sim-ex{grid-template-columns:1fr 1fr!important;gap:0 14px}
- main .sim-ex label{min-height:0;font-size:13.5px;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;padding:3px 0;line-height:1.2}
- main .sim-ex label>span{grid-column:1;grid-row:1}main .sim-ex label>input{grid-column:2;grid-row:1/3;width:4.2em}
- main .sim-ex label small.hint{grid-column:1!important;grid-row:2;font-size:11px;margin:0}
- main .wrap:has(#cand-res) .sim-in,main .wrap:has(#cand-res) .sim-t input,main .wrap:has(#cand-res) .sim-t select{font-size:14px;min-height:32px;padding:3px 6px}
- main .wrap:has(#cand-res) .sim-t{font-size:14px}main .wrap:has(#cand-res) .sim-t .x{min-height:32px}
- main .wrap:has(#cand-res) .btn{min-height:34px;padding:5px 12px;font-size:14px}
  main .sim-t{min-width:0}
 }
 @media (max-width:600px){
@@ -238,6 +231,17 @@ main[data-ct] .group>.list.ct-tiles{display:grid;grid-template-columns:repeat(au
 .ct-b>p.jafiz-w.ct-c{background:none;border:0;padding:0}.ct-b>p.ct-c:not(.jafiz-w){background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin:0}
 .ct-b .panel p{max-width:none}.ct-b>.cols{display:grid;gap:14px}
 main[data-ct] .panel.resumo{border-radius:18px}
+@media (min-width:1100px){main .wrap:has(#cand-res){display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 20px;align-items:start}main .wrap:has(#cand-res)>*{grid-column:1/-1}main .wrap:has(#cand-res)>section:has(#cand-res)~section{grid-column:auto}}
+.cand-outros .cand-ot{margin:0 0 6px;line-height:1.35}.cand-outros .cand-ot small{display:block;font-size:12px}
+main .sim-t input.n.e{width:4.2em}
+main .panel:has(#cand-dist)>#cand-fase-info{order:10}main .panel:has(#cand-dist)>#cand-tirados{order:11}main .panel:has(#cand-dist)>p.hint:not(#cand-fase-info){order:12}
+main .sim-t td:nth-child(6) select{min-width:120px}
+@media (min-width:1100px){
+ main .cand-outros .sim-ex{grid-template-columns:1fr 1fr;gap:0 14px}
+ main .cand-outros .sim-ex label{min-height:0;font-size:13.5px;grid-template-columns:minmax(0,1fr) auto;padding:3px 0;line-height:1.2}
+ main .cand-outros .sim-ex label>span{grid-column:1;grid-row:1}main .cand-outros .sim-ex label>input.sim-in{grid-column:2;grid-row:1;width:4.2em}
+ main .cand-outros .sim-ex label>small.hint.hint{grid-column:1/-1!important;grid-row:2;font-size:11px;margin:0}
+}
 /* 21/11: cartões, lote 2 (início, índices, guias): mais solto, tamanhos e cores variados */
 main[data-ct] .ct-c{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
 main[data-ct] .ct-c>*{margin:0}main[data-ct] .ct-c h2{font-size:20px}
