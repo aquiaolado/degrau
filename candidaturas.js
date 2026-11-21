@@ -161,6 +161,7 @@ function row(c,b){
   let go=`<a href="${esc(h)}"${ext?' rel="noopener" target="_blank"':''}>Ver o curso${ext?' (Guia da DGES)':''}</a>`;
   if(sg){go+=`<a href="${esc(sg[1])}">Que trabalho dá: ${esc(sg[0])}</a>`;
     const np=sg[3],nc=sg[4];if(np||nc)go+=`<a href="${esc(sg[1])}#degraus">Outros degraus: ${[nc?nc+' CTeSP':'',np?np+(np===1?' curso profissional':' cursos profissionais'):''].filter(Boolean).join(' e ')}</a>`}
+  go+=`<a href="/bolsas/?c=${esc(c[0])}">Quanto podes ter de bolsa</a>`;
   go+=`<button type="button" class="cam" data-cam="${esc(h)}" data-t="${esc(c[1])}" data-g="${esc(c[2])}" aria-pressed="${on}">${on?'✓ Está nos teus caminhos possíveis':'+ Juntar aos meus caminhos possíveis'}</button>`;
   return `<div class="sim-item"><a class="row sim-row" href="${esc(h)}"${ext?' rel="noopener" target="_blank"':''}><span class="code">${c[8]!=null?esc(c[8])+' vagas':''}</span><span>${esc(c[1])}<small class="hint">${esc(c[2])}${c[3]?' · '+esc(c[3]):''}${c[4]==='p'?' · público':' · privado'}</small><small class="hint">${esc(parts.join(' · '))}</small>${ft?`<small class="sim-falta">${ft}</small>`:''}</span><span class="chips">${chips}</span></a><div class="sim-go sim-act">${go}<button type="button" data-tc="${esc(c[0])}" aria-label="Tirar ${esc(c[1])}, ${esc(c[2])}">✕ Tirar este curso</button>${fm?`<button type="button" data-tf="${esc(fm)}">✕ Tirar toda a área: ${esc(fm)}</button>`:''}</div></div>`;
 }
