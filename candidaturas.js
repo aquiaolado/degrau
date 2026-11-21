@@ -42,7 +42,7 @@ if(Array.isArray(S.d))S.d.forEach(d=>{if(d[5]&&OLD[d[5]])d[5]=OLD[d[5]]});
 const efTodos=()=>S.r==='n25'||S.r==='x30'||S.r==='n0';
 // Média nacional dos exames (0 a 200): 2024 = DGEEC, cursos científico-humanísticos, 1.ª fase; 2025 = comunicado do Governo, 1.ª fase, todos os alunos
 const EXM={'639':[116.4,126],'635':[126],'735':[135.1],'835':[119,92],'715':[114.2],'702':[103.9],'712':[131.3],'719':[102.6],'623':[127],'723':[126.6],'714':[103.6],'706':[146.4,136],'708':[107.4,89],'724':[120.8,126],'550':[131.5,141],'517':[131.4],'547':[138.6,131],'734':[113.4],'501':[115.7]};
-const exm=c=>{const v=EXM[c];return v?(v[1]!=null?`média nacional em 2025: ${v[1]}`:`média nacional em 2024: ${nf(v[0],0)}`):''};
+const exm=c=>{const v=EXM[c];return v?(v[1]!=null?`média nacional 2025: ${v[1]}`:`média nacional 2024: ${nf(v[0],0)}`):''};
 const exn=c=>{let v=pn(S.e[c]);if(v==null||v<0)return null;if(v<=20)v*=10;return v>200?null:v};
 // nota numa prova de ingresso: o melhor exame que a satisfaz
 const PG={};EX.forEach(([c,,ps])=>ps.forEach(p=>(PG[p]=PG[p]||[]).push(c)));

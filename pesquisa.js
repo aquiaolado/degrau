@@ -1,7 +1,8 @@
 (()=>{
 // Turmas cujo início previsto já passou desde a última geração do site: esconder nas listas e mostrar o aviso na página da turma
 try{const hoje=new Date().toISOString().slice(0,10);document.querySelectorAll('[data-ini]').forEach(el=>{const d=el.dataset.ini;if(!d||d>=hoje)return;if(el.classList.contains('aviso-ini'))el.hidden=false;else if(el.classList.contains('row'))el.remove()})}catch(e){}
-const inp=document.getElementById('q'),box=document.getElementById('res');if(!inp)return;let D=null,t;
+// 21/11: pode haver mais de uma caixa de pesquisa (barra do topo e, no início, a grande)
+document.querySelectorAll('.search').forEach(w=>{const inp=w.querySelector('input'),box=w.querySelector('.results');if(!inp||!box)return;let D=null,t;
 const norm=s=>String(s).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[ºª]/g,'').replace(/(\p{L}+)o\/a\b/gu,'$1o $1a').replace(/(\p{L}+)\/a\b/gu,'$1 $1a').replace(/[^\p{L}\p{N}\s]/gu,' ').replace(/\s+/g,' ').trim();
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 // Palavras que as pessoas usam e os nomes oficiais não usam
@@ -76,6 +77,7 @@ html+=hits.length?hits.map(linha).join(''):(atalhos.length?'':'<a class="vazio">
 box.innerHTML=html;box.hidden=false}
 inp.addEventListener('input',()=>{clearTimeout(t);t=setTimeout(run,150)});inp.addEventListener('focus',load,{once:true});
 inp.addEventListener('keydown',e=>{if(e.key==='Enter'){const a=box.querySelector('a[href]');if(a)location.href=a.href}if(e.key==='Escape'){box.hidden=true}});
-document.addEventListener('click',e=>{if(!e.target.closest('.search'))box.hidden=true});
-try{const q=new URLSearchParams(location.search).get('q');if(q){inp.value=q;run();inp.focus()}}catch(e){}
+document.addEventListener('click',e=>{if(!w.contains(e.target))box.hidden=true});
+try{const q=new URLSearchParams(location.search).get('q');if(q&&(w.classList.contains('hsearch')||!document.querySelector('.hsearch'))){inp.value=q;run();inp.focus()}}catch(e){}
+});
 })();

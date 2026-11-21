@@ -157,15 +157,29 @@ main .panel:has(#cand-dist) label+br{display:none}main .panel:has(#cand-dist) la
 @media (min-width:1100px){
  main .sim-t input,main .sim-t select,main .sim-in{min-height:36px;padding:4px 6px}main .sim-t .x{min-height:36px;min-width:28px}main .sim-ex label{min-height:38px}
  main .sim-t th{padding:2px}main .sim-t td{padding:2px}main .sim-t input.n{width:3.2em}main .sim-t td:first-child{width:30%}main .sim-t td:nth-child(2){min-width:96px}
- /* passos 1-3 à esquerda, resultados à direita sempre à vista */
- main .wrap:has(#cand-res){display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-flow:row dense;align-items:start;gap:14px 20px}
+ /* passo 1 numa linha; passo 2 à esquerda; passos 3 e 4 à direita */
+ main .wrap:has(#cand-res){display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-flow:row dense;align-items:start;gap:12px 20px;font-size:15px}
  main .wrap:has(#cand-res)>*{grid-column:1/-1}
- main .wrap:has(#cand-res)>section:has(#cand-regime),main .wrap:has(#cand-res)>#cand-sec,main .wrap:has(#cand-res)>section:has(#cand-provas){grid-column:1/8}
- main .wrap:has(#cand-res)>section:has(#cand-res){grid-column:8/13;grid-row:span 3}
+ main .wrap:has(#cand-res)>#cand-sec{grid-column:1/8;grid-row:span 2}
+ main .wrap:has(#cand-res)>section:has(#cand-provas),main .wrap:has(#cand-res)>section:has(#cand-res){grid-column:8/13}
  main .wrap:has(#cand-res) #cand-res{max-height:calc(100vh - 90px);overflow:auto;overscroll-behavior:contain}
  main .panel:has(#cand-dist)>p.hint:not(#cand-fase-info){font-size:12.5px;line-height:1.4}
  main .wrap:has(#cand-res)>section:has(#cand-provas)~section:not(:has(#cand-res)){grid-column:span 4}
- main .sim-t{min-width:0}main .sim-ex{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}
+ main section:has(#cand-regime){flex-direction:row;align-items:center;flex-wrap:wrap;gap:4px 14px}
+ main section:has(#cand-regime) .panel{flex:1;flex-direction:row;align-items:center;flex-wrap:wrap;gap:4px 14px;padding:10px 16px}
+ main section:has(#cand-regime) .panel>p:first-child{display:flex;align-items:center;gap:10px;flex-wrap:wrap}main section:has(#cand-regime) .panel br{display:none}
+ main section:has(#cand-regime) select{width:auto}main section:has(#cand-regime) .hint{flex:1 1 260px;font-size:13px}
+ main .wrap:has(#cand-res) .panel .hint{font-size:13px;line-height:1.4}
+ main .wrap:has(#cand-res) h2{font-size:17px}
+ main section:has(#cand-provas) .panel>p.hint{font-size:12.5px}main .sim-ex label>small.hint.hint{grid-column:1/-1!important}main .sim-ex label>input.sim-in{grid-row:1!important}
+ main .sim-ex{grid-template-columns:1fr 1fr!important;gap:0 14px}
+ main .sim-ex label{min-height:0;font-size:13.5px;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto;padding:3px 0;line-height:1.2}
+ main .sim-ex label>span{grid-column:1;grid-row:1}main .sim-ex label>input{grid-column:2;grid-row:1/3;width:4.2em}
+ main .sim-ex label small.hint{grid-column:1!important;grid-row:2;font-size:11px;margin:0}
+ main .wrap:has(#cand-res) .sim-in,main .wrap:has(#cand-res) .sim-t input,main .wrap:has(#cand-res) .sim-t select{font-size:14px;min-height:32px;padding:3px 6px}
+ main .wrap:has(#cand-res) .sim-t{font-size:14px}main .wrap:has(#cand-res) .sim-t .x{min-height:32px}
+ main .wrap:has(#cand-res) .btn{min-height:34px;padding:5px 12px;font-size:14px}
+ main .sim-t{min-width:0}
 }
 @media (max-width:600px){
  main .sim-ex{grid-template-columns:1fr 1fr;gap:4px 12px}
@@ -183,3 +197,14 @@ main .panel:has(#cand-dist) label+br{display:none}main .panel:has(#cand-dist) la
  a.row[href^="/profissoes/"]{grid-template-columns:minmax(0,1fr) 230px}
  a.row[href^="/profissoes/"]>.code:first-child{order:2;text-align:right;line-height:1.35}
 }
+/* 21/11: barra do topo igual em todas as páginas: marca, pesquisa e secções, sempre fixa */
+header .wrap{flex-wrap:nowrap;gap:10px 22px;padding-block:7px}
+header .brand img{height:34px}header .brand small{display:none}
+header .search{flex:1 1 320px;max-width:520px}header .search input{padding:7px 12px;font-size:14px}
+header .topnav{margin-left:auto;gap:4px 16px;flex-wrap:nowrap}header .topnav a{font-size:14px;padding:4px 0;white-space:nowrap}
+@media (max-width:900px){header .topnav .nl{display:none}header .topnav a::first-letter{text-transform:uppercase}}
+@media (max-width:600px){header .wrap{flex-wrap:wrap;gap:6px 14px;padding-block:6px}header .brand img{height:30px}
+ header .topnav{order:2;width:auto;margin-left:auto;gap:10px;overflow:visible}header .topnav a{font-size:13px}header .search{order:3;flex:1 1 100%;max-width:none}header .search input{font-size:16px;padding:6px 12px}}
+@media (max-width:370px){header .topnav a:nth-child(4){display:none}}
+/* 21/11: navegação só na barra do topo (o trilho fica nos dados estruturados para a Google) */
+main .crumbs{display:none}
