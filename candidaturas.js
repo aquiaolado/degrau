@@ -10,6 +10,8 @@ const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;',
 const nf=(x,d=1)=>x==null||isNaN(x)?'':x.toFixed(d).replace('.',',');
 const pn=v=>{const x=parseFloat(String(v==null?'':v).replace(',','.'));return isNaN(x)?null:x};
 const r1=x=>Math.round(x*10+1e-9)/10;
+// média para o acesso: calculada até às décimas, sem arredondamento (Guia Geral de Exames)
+const t1=x=>Math.floor(x*10+1e-9)/10;
 const norm=s=>String(s||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
 // Disciplinas de cada curso científico-humanístico: [nome, anos (3, 2 ou 1 = só 12.º), exame que costuma contar]
 const PRE={
@@ -24,6 +26,7 @@ const EXN={};EX.forEach(x=>EXN[x[0]]=x[1]);
 const OLD={'01':'501','02':'702','03':'706','04':'712','05':'847','06':'714','07':'715','08':'517','09':'719','10':'708','11':'623','12':'724','13':'550','14':'732','15':'734','16':'635','17':'835','18':'639','19':'635','20':'848','21':'849'};
 const RINFO={n25:'Nos 3 exames que escolheres (Português, uma disciplina de 3 anos e uma de 2 anos), o exame vale 25 % da nota da disciplina.',
  n0:'Os exames não entram na média do secundário. Contam só como provas de ingresso.',
+ x30:'Nos 3 exames obrigatórios (Português e mais dois), o exame valeu 30 % da nota da disciplina.',
  n30:'O exame valia 30 % da nota da disciplina em que o fizeste.',
  media:'Escreve a média final que está no teu diploma ou certificado. Os exames contam só como provas de ingresso.'};
 let C=[],PROVAS=[],AREAS={},FAM=[],SEG=[],lim={};
@@ -43,7 +46,7 @@ function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 
 function exOpts(sel){return '<option value="">—</option>'+EX.map(([c,n])=>`<option value="${esc(c)}"${c===sel?' selected':''}>${esc(n)}</option>`).join('')}
 function drawDisc(){
-  const ex=S.r==='n25'||S.r==='n30';
+  const ex=S.r==='n25'||S.r==='x30'||S.r==='n30';
   document.querySelectorAll('.cand-excol').forEach(e=>e.hidden=!ex);
   TB.innerHTML=S.d.map((d,i)=>{
     const t=+d[1],on=[t>=2,t>=2,t!==2];
@@ -65,7 +68,9 @@ function drawRegime(){
 // Média do secundário (0 a 200). Devolve {sem, com} = sem e com Educação Física, ou null.
 function media(){
   if(S.r==='media'){let m=pn(S.m);if(m==null)return null;if(m>20)m=m/10;if(m<0||m>20)return null;return {sem:r1(m)*10,com:r1(m)*10,n:0,falta:[]}}
-  const w=S.r==='n25'?.25:S.r==='n30'?.3:0,sem=[],com=[],falta=[];let nex=0;
+  const w=S.r==='n25'?.25:S.r==='n30'||S.r==='x30'?.3:0,sem=[],com=[],falta=[];let nex=0;
+  // desde 2025/26 (Portaria 278/2023, art. 33.º): média ponderada pela duração, 3 anos = 3, 2 anos = 2, anual = 1
+  const pond=S.r==='n25';
   for(const d of S.d){
     const t=+d[1],ks=t===3?[2,3,4]:t===2?[2,3]:[4];
     const g=ks.map(k=>pn(d[k])).filter(x=>x!=null&&x>=0&&x<=20);
@@ -73,10 +78,11 @@ function media(){
     const nm=norm(d[0]);if(/moral|religi/.test(nm))continue;
     let cfd=Math.round(g.reduce((a,b)=>a+b,0)/g.length+1e-9);
     if(w&&d[5]){nex++;const ce=exn(d[5]);if(ce!=null)cfd=Math.round((1-w)*cfd+w*ce/10+1e-9);else falta.push(d[0])}
-    com.push(cfd);if(!/educacao fisica/.test(nm))sem.push(cfd);
+    const pw=pond?(t===3?3:t===2?2:1):1;
+    com.push([cfd,pw]);if(!/educacao fisica/.test(nm))sem.push([cfd,pw]);
   }
   if(!sem.length)return null;
-  const avg=a=>r1(a.reduce((x,y)=>x+y,0)/a.length)*10;
+  const avg=a=>t1(a.reduce((x,[v,p])=>x+v*p,0)/a.reduce((x,[,p])=>x+p,0))*10;
   return {sem:avg(sem),com:avg(com.length?com:sem),n:com.length,falta,nex};
 }
 
