@@ -1,13 +1,13 @@
 ﻿{
-    "atualizado":  "2026-11-21 13:52",
+    "atualizado":  "2026-11-21 14:52",
     "recolha":  "DGES superior (detalhes dos cursos ativos)",
-    "situacao":  "a correr",
-    "feitos":  5968,
-    "faltam":  5,
+    "situacao":  "concluida",
+    "feitos":  5973,
+    "faltam":  0,
     "total":  5973,
-    "horas_previstas":  0.1,
+    "horas_previstas":  0,
     "horas_sem_progresso":  0,
-    "ultima_linha_log":  "=== 2026-11-21 12:59:49 bloco (60 s); faltam 50",
+    "ultima_linha_log":  "=== 2026-11-21 13:56:46 CONCLUÃDO",
     "guia":  {
                  "recolha":  "Guia de Acesso 2026 (fichas dos cursos)",
                  "situacao":  "concluida",
@@ -15,6 +15,6 @@
                  "faltam":  0,
                  "total":  1704,
                  "ultima_linha_log":  "=== 2026-11-20 04:01:41 CONCLUÍDO",
-                 "horas_sem_progresso":  33.8
+                 "horas_sem_progresso":  34.8
              }
 }
