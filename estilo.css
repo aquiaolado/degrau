@@ -159,8 +159,8 @@ main .panel:has(#cand-dist) label+br{display:none}main .panel:has(#cand-dist) la
  main .sim-t th{padding:2px}main .sim-t td{padding:2px}main .sim-t input.n{width:3.2em}main .sim-t td:first-child{width:30%}main .sim-t td:nth-child(2){min-width:96px}
  /* passo 1 numa linha; passo 2 com os exames ao lado da tabela; "Onde podes entrar" a toda a largura */
  main .wrap:has(#cand-res){font-size:15px}
- main #cand-sec>.panel{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:10px 24px;align-items:start}
- main #cand-sec>.panel>#cand-notas{grid-column:1}main #cand-sec>.panel>.cand-outros{grid-column:2;grid-row:1}
+ main #cand-sec>.panel{display:flex;flex-direction:column;gap:10px}
+ main #cand-sec>.panel>#cand-notas{grid-column:1}
  main #cand-sec>.panel>#cand-media-box,main #cand-sec>.panel>.sim-sum{grid-column:1/-1}
  main .panel:has(#cand-dist){grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:6px 12px}
  main .wrap:has(#cand-res) #cand-res{max-height:75vh;overflow:auto;overscroll-behavior:contain}
@@ -318,3 +318,26 @@ main[data-ct] .ct-id a.btn{color:#18263b}main[data-ct] .ct-id a.btn.sec{color:va
 main[data-ct=inicio] .ct-num .stat:nth-child(4) span{color:#dfe6f2}
 @media(min-width:1000px){main[data-ct] .ct-b>.ct-c:nth-child(3n+1){transform:rotate(-.5deg)}main[data-ct] .ct-b>.ct-c:nth-child(3n+2){transform:rotate(.6deg);margin-left:12px}main[data-ct] .ct-b>.ct-c.jafiz-w{transform:none;margin-left:0}}
 main[data-ct=indice] .group{background:none;border:0;padding:0}main[data-ct=indice] .group>.list{margin:0;border-radius:0}
+main .wrap .sim-t select.n{width:4.2em;min-width:4.2em;padding:3px 0 3px 8px}main .wrap:has(#cand-res) .sim-t td:first-child{width:auto;min-width:150px}
+/* simulador no telemóvel: cada disciplina em duas linhas (nome; duração, notas e exame) */
+@media (max-width:600px){
+ main .sim-grid{overflow:visible}main .sim-t,main .sim-t tbody{display:block;min-width:0;width:100%}main .sim-t thead{display:none}
+ main .sim-t tr{display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr 1.15fr;gap:2px 6px;padding:6px 0;border-bottom:1px solid var(--line)}
+ main .sim-t td{display:flex;flex-direction:column;justify-content:flex-end;padding:0}
+ main .sim-t td:first-child{grid-column:1/5}main .sim-t td:last-child{grid-column:5;grid-row:1;align-items:flex-end}
+ main .sim-t td:nth-child(3)::before{content:"10.º"}main .sim-t td:nth-child(4)::before{content:"11.º"}main .sim-t td:nth-child(5)::before{content:"12.º"}main .sim-t td:nth-child(6)::before{content:"Exame"}main .sim-t td:nth-child(2)::before{content:"Duração"}
+ main .sim-t td::before{font-size:11px;color:var(--muted);font-weight:600}
+ main .wrap .sim-t select.n,main .sim-t input.n.e,main .sim-t select{width:100%;min-width:0;font-size:15px}
+}
+@media (max-width:600px){main .sim-t td,main .sim-t td:has(>select.n){width:auto!important}main .sim-t td:nth-child(6):empty::before{content:none}}
+/* outros exames: linhas exame + nota, debaixo da tabela */
+.cand-outros{border-top:1px solid var(--line);padding-top:10px}
+#cand-provas{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+main .wrap .cand-ox{display:grid;grid-template-columns:minmax(0,300px) 6em 32px;gap:4px 8px;align-items:center;width:100%}
+main .wrap .cand-ox select.sim-in{width:100%}main .wrap .cand-ox input.sim-in{width:6em;text-align:center}
+.cand-ox .x{background:none;border:0;color:var(--muted);font-size:20px;cursor:pointer;min-height:32px}
+.cand-ox small.hint{grid-column:1/-1;font-size:11.5px;margin-top:-2px}
+.cand-oxadd{min-height:34px;padding:5px 12px;font-size:14px}
+@media (max-width:600px){main .wrap .cand-ox{grid-template-columns:minmax(0,1fr) 5em 28px}}
+@media (min-width:601px){main .wrap:has(#cand-res) .sim-t{width:auto;min-width:0}main .wrap:has(#cand-res) .sim-t td:first-child input{width:300px}main .wrap:has(#cand-res) .sim-t td:nth-child(2) select{width:130px}}
+@media (min-width:601px){main .wrap:has(#cand-res) .sim-grid{justify-items:start}main .wrap:has(#cand-res) .sim-t{width:auto!important}}
