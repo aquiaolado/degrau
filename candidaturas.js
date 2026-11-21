@@ -57,12 +57,13 @@ function drawDisc(){
   TB.innerHTML=S.d.map((d,i)=>{
     const t=+d[1],on=[t>=2,t>=2,t!==2];
     const ano=k=>`<td><input class="n" data-i="${i}" data-k="${k+2}" inputmode="numeric" aria-label="${esc(d[0])}, ${10+k}.º ano" value="${esc(on[k]?d[k+2]:'')}"${on[k]?'':' disabled'}></td>`;
-    return `<tr><td><input data-i="${i}" data-k="0" value="${esc(d[0])}" aria-label="Disciplina"></td><td><select data-i="${i}" data-k="1" aria-label="Duração de ${esc(d[0])}"><option value="3"${t===3?' selected':''}>3 anos</option><option value="2"${t===2?' selected':''}>10.º e 11.º</option><option value="1"${t===1?' selected':''}>Só 12.º</option></select></td>${ano(0)}${ano(1)}${ano(2)}<td${ex?'':' hidden'}><select data-i="${i}" data-k="5" aria-label="Exame de ${esc(d[0])}">${exOpts(d[5])}</select></td><td><button type="button" class="x" data-del="${i}" aria-label="Tirar ${esc(d[0])}">×</button></td></tr>`}).join('');
+    return `<tr><td><input data-i="${i}" data-k="0" value="${esc(d[0])}" aria-label="Disciplina"></td><td><select data-i="${i}" data-k="1" aria-label="Duração de ${esc(d[0])}"><option value="3"${t===3?' selected':''}>3 anos</option><option value="2"${t===2?' selected':''}>10.º e 11.º</option><option value="1"${t===1?' selected':''}>Só 12.º</option></select></td>${ano(0)}${ano(1)}${ano(2)}<td${ex?'':' hidden'}><select data-i="${i}" data-k="5" aria-label="Exame de ${esc(d[0])}">${exOpts(d[5])}</select></td><td${ex?'':' hidden'}>${d[5]?`<input class="n e" data-p="${esc(d[5])}" inputmode="decimal" placeholder="—" aria-label="Nota do exame de ${esc(d[0])}, de 0 a 200" value="${esc(S.e[d[5]]||'')}">`:''}</td><td><button type="button" class="x" data-del="${i}" aria-label="Tirar ${esc(d[0])}">×</button></td></tr>`}).join('');
 }
 function drawProvas(){
   const one=([c,n])=>`<label><span>${esc(n)}</span><input class="sim-in" data-p="${esc(c)}" type="number" min="0" max="200" step="0.1" inputmode="decimal" placeholder="—" value="${esc(S.e[c]||'')}">${exm(c)?`<small class="hint" style="grid-column:1/-1">${exm(c)}</small>`:''}</label>`;
-  const rar=EX.filter(x=>!x[3]),open=rar.some(x=>exn(x[0])!=null);
-  PV.innerHTML=EX.filter(x=>x[3]).map(one).join('')+`<details style="grid-column:1/-1"${open?' open':''}><summary>Outros exames (Matemática B, História B, línguas…)</summary><div class="sim-ex">${rar.map(one).join('')}</div></details>`;
+  const ex=S.r==='n25'||S.r==='x30'||S.r==='n30',ja=new Set(ex?S.d.map(d=>d[5]).filter(Boolean):[]);
+  const rar=EX.filter(x=>!x[3]&&!ja.has(x[0])),open=rar.some(x=>exn(x[0])!=null);
+  PV.innerHTML=EX.filter(x=>x[3]&&!ja.has(x[0])).map(one).join('')+`<details style="grid-column:1/-1"${open?' open':''}><summary>Outros exames (Matemática B, História B, línguas…)</summary><div class="sim-ex">${rar.map(one).join('')}</div></details>`;
 }
 function drawRegime(){
   RG.value=S.r;CU.value=S.c;MD.value=S.m;if(D)D.value=S.z;if(ST)ST.value=S.st;if(Q)Q.value=S.q;if(FS)FS.value=S.f;
@@ -208,7 +209,7 @@ function run(){
   const avisos=[];
   if(M&&M.fora&&M.fora.length)avisos.push(`As notas vão de 0 a 20. Vê ${esc(M.fora.join(', '))}: há uma nota fora da escala, que não contamos.`);
   if(M&&M.nada){MR.innerHTML='<p class="hint">'+avisos.join(' ')+'</p>';M=null}
-  else if(M){const ME=efTodos()?M.com:M.sem;MR.innerHTML=`<p class="sim-res">A tua média do secundário: ${nf(ME/10)} valores (${nf(ME)} em 200)</p>`+(S.r==='media'?'':efTodos()?'<p class="hint">Conta Educação Física, como manda a lei para quem acabou em 2021 ou depois.</p>':M.com!==M.sem?`<p class="hint">Com Educação Física, que no teu caso só conta nos cursos de Desporto: ${nf(M.com)}.</p>`:'')+(M.falta.length?`<p class="hint">Falta a nota do exame de ${esc(M.falta.join(', '))} (passo 3). Até lá, contamos só a nota da escola.</p>`:'')+tabCFD(M,avisos)}
+  else if(M){const ME=efTodos()?M.com:M.sem;MR.innerHTML=`<p class="sim-res">A tua média do secundário: ${nf(ME/10)} valores (${nf(ME)} em 200)</p>`+(S.r==='media'?'':efTodos()?'<p class="hint">Conta Educação Física, como manda a lei para quem acabou em 2021 ou depois.</p>':M.com!==M.sem?`<p class="hint">Com Educação Física, que no teu caso só conta nos cursos de Desporto: ${nf(M.com)}.</p>`:'')+(M.falta.length?`<p class="hint">Falta a nota do exame de ${esc(M.falta.join(', '))} (na coluna Nota). Até lá, contamos só a nota da escola.</p>`:'')+tabCFD(M,avisos)}
   else MR.innerHTML=S.r==='media'?'<p class="hint">Escreve a tua média para calcularmos a nota de candidatura.</p>':'<p class="hint">Escreve as tuas notas para calcularmos a média.</p>';
   if(!R){const cta=document.getElementById('med-cta');if(cta)cta.hidden=!M;return}
   const tem=Object.keys(S.e).filter(k=>exn(k)!=null);
@@ -217,7 +218,7 @@ function run(){
   if(v20.length)MR.innerHTML+=`<p class="hint">Os exames vão de 0 a 200. Lemos ${v20.map(k=>esc(EXN[k])+' '+nf(pn(S.e[k]))+' como '+nf(exn(k),0)).join(', ')}.</p>`;
   if(!C.length){return}
   drawTirados();
-  if(!tem.length){R.innerHTML='';I.textContent='Escreve a nota de pelo menos um exame (passo 3) para veres os cursos.';return}
+  if(!tem.length){R.innerHTML='';I.textContent='Escreve a nota de pelo menos um exame (no passo 2) para veres os cursos.';return}
   const L=[];
   const XF=new Set(S.xf),XC=new Set(S.xc),q=norm(S.q).trim();let nt=0;
   for(const c of C){if(S.z&&c[3]!==S.z)continue;if(S.st&&c[4]!==S.st)continue;if(q&&!norm(c[1]+' '+c[2]+' '+c[3]).includes(q))continue;if(S.so&&FAM[c[13]]!==S.so)continue;const b=nota(c,M);if(!b)continue;if(XC.has(c[0])||XF.has(FAM[c[13]])){nt++;continue}L.push([c,b])}
@@ -248,13 +249,13 @@ function run(){
   R.innerHTML=h||'<p class="hint">Nenhum curso aceita só estes exames nesta zona. Junta outro exame ou muda a zona.</p>';
 }
 const redo=()=>{lim={};save();run()};
-RG.addEventListener('change',()=>{S.r=RG.value;drawRegime();drawDisc();redo()});
-CU.addEventListener('change',()=>{S.c=CU.value;S.d=PRE[S.c].map(([n,t,x])=>[n,t,'','','',x||'']);drawDisc();redo()});
+RG.addEventListener('change',()=>{S.r=RG.value;drawRegime();drawDisc();drawProvas();redo()});
+CU.addEventListener('change',()=>{S.c=CU.value;S.d=PRE[S.c].map(([n,t,x])=>[n,t,'','','',x||'']);drawDisc();drawProvas();redo()});
 MD.addEventListener('input',()=>{S.m=MD.value;redo()});
 D&&D.addEventListener('change',()=>{S.z=D.value;redo()});
-TB.addEventListener('input',ev=>{const t=ev.target,i=+t.dataset.i,k=+t.dataset.k;if(isNaN(i))return;S.d[i][k]=t.value;if(k===1)drawDisc();redo()});
-TB.addEventListener('change',ev=>{const t=ev.target;if(t.tagName==='SELECT'){S.d[+t.dataset.i][+t.dataset.k]=t.value;if(+t.dataset.k===1)drawDisc();redo()}});
-TB.addEventListener('click',ev=>{const i=ev.target.dataset&&ev.target.dataset.del;if(i!=null){S.d.splice(+i,1);drawDisc();redo()}});
+TB.addEventListener('input',ev=>{const t=ev.target;if(t.dataset.p){const c=t.dataset.p;if(t.value==='')delete S.e[c];else S.e[c]=t.value;redo();return}const i=+t.dataset.i,k=+t.dataset.k;if(isNaN(i))return;S.d[i][k]=t.value;if(k===1)drawDisc();redo()});
+TB.addEventListener('change',ev=>{const t=ev.target;if(t.tagName==='SELECT'){S.d[+t.dataset.i][+t.dataset.k]=t.value;if(+t.dataset.k===1||+t.dataset.k===5){drawDisc();drawProvas()}redo()}});
+TB.addEventListener('click',ev=>{const i=ev.target.dataset&&ev.target.dataset.del;if(i!=null){S.d.splice(+i,1);drawDisc();drawProvas();redo()}});
 $('cand-add').addEventListener('click',()=>{S.d.push(['',3,'','','','']);drawDisc();save();const ins=TB.querySelectorAll('input[data-k="0"]');ins[ins.length-1].focus()});
 PV.addEventListener('input',ev=>{const c=ev.target.dataset.p;if(!c)return;const v=ev.target.value;if(v==='')delete S.e[c];else S.e[c]=v;redo()});
 R&&R.addEventListener('click',ev=>{const ds=ev.target.dataset||{};if(ds.cam){let v=cam();const u=ds.cam;v=v.some(x=>x.u===u)?v.filter(x=>x.u!==u):v.concat([{u,t:ds.t,g:ds.g}]);camSet(v);run();return}if(ds.mais){lim[ds.mais]=(lim[ds.mais]||40)+100;run()}
