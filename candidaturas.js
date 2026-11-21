@@ -55,7 +55,8 @@ function exOpts(sel){return '<option value="">—</option>'+EX.map(([c,n])=>`<op
 function notaOpts(v){const s=String(v==null?'':v).trim();let o='<option value="">—</option>';for(let n=20;n>=0;n--)o+=`<option value="${n}"${s===String(n)?' selected':''}>${n}</option>`;if(s&&!/^(1?\d|20)$/.test(s))o+=`<option value="${esc(s)}" selected>${esc(s)}</option>`;return o}
 (()=>{if(document.getElementById('cand-disc-lista'))return;const dl=document.createElement('datalist');dl.id='cand-disc-lista';dl.innerHTML=["Português", "Inglês", "Francês", "Alemão", "Espanhol", "Filosofia", "Educação Física", "Matemática A", "Matemática B", "Matemática Aplicada às Ciências Sociais", "Física e Química A", "Biologia e Geologia", "Geometria Descritiva A", "Economia A", "Geografia A", "História A", "História B", "História da Cultura e das Artes", "Desenho A", "Literatura Portuguesa", "Latim A", "Grego", "Sociologia", "Psicologia B", "Ciência Política", "Direito", "Antropologia", "Filosofia A", "Biologia", "Física", "Química", "Geologia", "Economia C", "Geografia C", "Aplicações Informáticas B", "Clássicos da Literatura", "Oficina de Artes", "Oficina Multimédia B", "Materiais e Tecnologias", "Oficina de Design", "Inglês (12.º ano)"].map(n=>`<option value="${n}">`).join('');document.body.appendChild(dl)})();
 // 21/11: o exame de cada linha é o da própria disciplina (pelo nome); escrever a nota faz esse exame contar
-const exOf=d=>d[5]||(EX.find(x=>norm(x[1])===norm(d[0]))||[])[0]||'';
+const nmEx=t=>norm(t).replace(/\(.*?\)/g,'').replace(/^mat\.\s*/,'matematica ').replace(/\s+/g,' ').trim();
+const exOf=d=>d[5]||(d[0]&&EX.find(x=>nmEx(x[1])===nmEx(d[0]))||[])[0]||'';
 const exU=d=>{const c=exOf(d);return c&&exn(c)!=null?c:''};
 function drawDisc(){
   const ex=S.r==='n25'||S.r==='x30'||S.r==='n30';
@@ -66,11 +67,14 @@ function drawDisc(){
     return `<tr><td><input data-i="${i}" data-k="0" value="${esc(d[0])}" aria-label="Disciplina" list="cand-disc-lista" placeholder="Escolhe ou escreve"></td><td><select data-i="${i}" data-k="1" aria-label="Duração de ${esc(d[0])}"><option value="3"${t===3?' selected':''}>3 anos</option><option value="2"${t===2?' selected':''}>10.º e 11.º</option><option value="1"${t===1?' selected':''}>Só 12.º</option></select></td>${ano(0)}${ano(1)}${ano(2)}<td>${(c=>c?`<input class="n e" data-p="${esc(c)}" data-i="${i}" inputmode="decimal" placeholder="—" title="Exame nacional de ${esc(EXN[c]||d[0])}, de 0 a 200" aria-label="Nota do exame nacional de ${esc(d[0])}, de 0 a 200" value="${esc(S.e[c]||'')}">`:'')(exOf(d))}</td><td><button type="button" class="x" data-del="${i}" aria-label="Tirar ${esc(d[0])}">×</button></td></tr>`}).join('');
 }
 function drawProvas(){
-  const one=([c,n])=>`<label><span>${esc(n)}</span><input class="sim-in" data-p="${esc(c)}" type="number" min="0" max="200" step="0.1" inputmode="decimal" placeholder="—" value="${esc(S.e[c]||'')}">${exm(c)?`<small class="hint" style="grid-column:1/-1">${exm(c)}</small>`:''}</label>`;
-  const ex=S.r==='n25'||S.r==='x30'||S.r==='n30',ja=new Set(S.d.map(exOf).filter(Boolean));
-  const rar=EX.filter(x=>!x[3]&&!ja.has(x[0])),open=rar.some(x=>exn(x[0])!=null);
-  PV.innerHTML=EX.filter(x=>x[3]&&!ja.has(x[0])).map(one).join('')+`<details style="grid-column:1/-1"${open?' open':''}><summary>Outros exames (Matemática B, História B, línguas…)</summary><div class="sim-ex">${rar.map(one).join('')}</div></details>`;
+  // 21/11: só os exames que juntaste, cada um numa linha (exame + nota); o resto fica escondido
+  const ja=new Set(S.d.map(exOf).filter(Boolean));
+  if(!Array.isArray(S.ox))S.ox=Object.keys(S.e).filter(c=>!ja.has(c)&&EXN[c]&&exn(c)!=null);
+  S.ox=S.ox.filter((c,k,a)=>!c||(!ja.has(c)&&a.indexOf(c)===k));
+  const opts=sel=>'<option value="">Escolhe o exame…</option>'+EX.filter(([c])=>c===sel||(!ja.has(c)&&!S.ox.includes(c))).map(([c,n])=>`<option value="${esc(c)}"${c===sel?' selected':''}>${esc(n)}</option>`).join('');
+  PV.innerHTML=S.ox.map((c,k)=>`<div class="cand-ox"><select class="sim-in" data-ox="${k}" aria-label="Exame">${opts(c)}</select><input class="sim-in" data-p="${esc(c)}" type="number" min="0" max="200" step="0.1" inputmode="decimal" placeholder="nota" aria-label="Nota do exame, de 0 a 200" value="${esc(c?S.e[c]||'':'')}"${c?'':' disabled'}><button type="button" class="x" data-oxdel="${k}" aria-label="Tirar este exame">×</button>${c&&exm(c)?`<small class="hint">${exm(c)}</small>`:''}</div>`).join('')+'<button type="button" class="btn sec cand-oxadd" data-oxadd="1">+ Juntar outro exame</button>';
 }
+
 function drawRegime(){
   RG.value=S.r;CU.value=S.c;MD.value=S.m;if(D)D.value=S.z;if(ST)ST.value=S.st;if(Q)Q.value=S.q;if(FS)FS.value=S.f;
   $('cand-regime-info').textContent=RINFO[S.r];
@@ -264,6 +268,8 @@ TB.addEventListener('change',ev=>{const t=ev.target;if(t.dataset.k==='0'){S.d[+t
 TB.addEventListener('click',ev=>{const i=ev.target.dataset&&ev.target.dataset.del;if(i!=null){S.d.splice(+i,1);drawDisc();drawProvas();redo()}});
 $('cand-add').addEventListener('click',()=>{S.d.push(['',3,'','','','']);drawDisc();save();const ins=TB.querySelectorAll('input[data-k="0"]');ins[ins.length-1].focus()});
 PV.addEventListener('input',ev=>{const c=ev.target.dataset.p;if(!c)return;const v=ev.target.value;if(v==='')delete S.e[c];else S.e[c]=v;redo()});
+PV.addEventListener('change',ev=>{const t=ev.target;if(t.dataset.ox==null)return;const k=+t.dataset.ox,old=S.ox[k],nv=t.value;if(old&&S.e[old]!=null&&nv&&S.e[nv]==null){S.e[nv]=S.e[old]}if(old)delete S.e[old];S.ox[k]=nv;drawProvas();const inp=PV.querySelector(`input[data-p="${nv}"]`);if(inp)inp.focus();redo()});
+PV.addEventListener('click',ev=>{const t=ev.target;if(t.dataset.oxdel!=null){const k=+t.dataset.oxdel,c=S.ox[k];if(c)delete S.e[c];S.ox.splice(k,1);drawProvas();redo()}else if(t.dataset.oxadd){S.ox.push('');drawProvas();const sl=PV.querySelectorAll('select[data-ox]');sl[sl.length-1].focus();save()}});
 R&&R.addEventListener('click',ev=>{const ds=ev.target.dataset||{};if(ds.cam){let v=cam();const u=ds.cam;v=v.some(x=>x.u===u)?v.filter(x=>x.u!==u):v.concat([{u,t:ds.t,g:ds.g}]);camSet(v);run();return}if(ds.mais){lim[ds.mais]=(lim[ds.mais]||40)+100;run()}
   else if(ds.tc){if(!S.xc.includes(ds.tc))S.xc.push(ds.tc);save();run()}
   else if(ds.tf){if(!S.xf.includes(ds.tf))S.xf.push(ds.tf);drawTirar();save();run()}});
