@@ -51,17 +51,23 @@ if(!Array.isArray(S.d))S.d=PRE[S.c].map(([n,t,x])=>[n,t,'','','',x||'']);
 function save(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
 
 function exOpts(sel){return '<option value="">—</option>'+EX.map(([c,n])=>`<option value="${esc(c)}"${c===sel?' selected':''}>${esc(n)}</option>`).join('')}
+// 21/11: notas por lista (0 a 20) e lista de disciplinas do secundário
+function notaOpts(v){const s=String(v==null?'':v).trim();let o='<option value="">—</option>';for(let n=20;n>=0;n--)o+=`<option value="${n}"${s===String(n)?' selected':''}>${n}</option>`;if(s&&!/^(1?\d|20)$/.test(s))o+=`<option value="${esc(s)}" selected>${esc(s)}</option>`;return o}
+(()=>{if(document.getElementById('cand-disc-lista'))return;const dl=document.createElement('datalist');dl.id='cand-disc-lista';dl.innerHTML=["Português", "Inglês", "Francês", "Alemão", "Espanhol", "Filosofia", "Educação Física", "Matemática A", "Matemática B", "Matemática Aplicada às Ciências Sociais", "Física e Química A", "Biologia e Geologia", "Geometria Descritiva A", "Economia A", "Geografia A", "História A", "História B", "História da Cultura e das Artes", "Desenho A", "Literatura Portuguesa", "Latim A", "Grego", "Sociologia", "Psicologia B", "Ciência Política", "Direito", "Antropologia", "Filosofia A", "Biologia", "Física", "Química", "Geologia", "Economia C", "Geografia C", "Aplicações Informáticas B", "Clássicos da Literatura", "Oficina de Artes", "Oficina Multimédia B", "Materiais e Tecnologias", "Oficina de Design", "Inglês (12.º ano)"].map(n=>`<option value="${n}">`).join('');document.body.appendChild(dl)})();
+// 21/11: o exame de cada linha é o da própria disciplina (pelo nome); escrever a nota faz esse exame contar
+const exOf=d=>d[5]||(EX.find(x=>norm(x[1])===norm(d[0]))||[])[0]||'';
+const exU=d=>{const c=exOf(d);return c&&exn(c)!=null?c:''};
 function drawDisc(){
   const ex=S.r==='n25'||S.r==='x30'||S.r==='n30';
   document.querySelectorAll('.cand-excol').forEach(e=>e.hidden=!ex);
   TB.innerHTML=S.d.map((d,i)=>{
     const t=+d[1],on=[t>=2,t>=2,t!==2];
-    const ano=k=>`<td><input class="n" data-i="${i}" data-k="${k+2}" inputmode="numeric" aria-label="${esc(d[0])}, ${10+k}.º ano" value="${esc(on[k]?d[k+2]:'')}"${on[k]?'':' disabled'}></td>`;
-    return `<tr><td><input data-i="${i}" data-k="0" value="${esc(d[0])}" aria-label="Disciplina"></td><td><select data-i="${i}" data-k="1" aria-label="Duração de ${esc(d[0])}"><option value="3"${t===3?' selected':''}>3 anos</option><option value="2"${t===2?' selected':''}>10.º e 11.º</option><option value="1"${t===1?' selected':''}>Só 12.º</option></select></td>${ano(0)}${ano(1)}${ano(2)}<td${ex?'':' hidden'}><select data-i="${i}" data-k="5" aria-label="Exame de ${esc(d[0])}">${exOpts(d[5])}</select></td><td${ex?'':' hidden'}>${d[5]?`<input class="n e" data-p="${esc(d[5])}" inputmode="decimal" placeholder="—" aria-label="Nota do exame de ${esc(d[0])}, de 0 a 200" value="${esc(S.e[d[5]]||'')}">`:''}</td><td><button type="button" class="x" data-del="${i}" aria-label="Tirar ${esc(d[0])}">×</button></td></tr>`}).join('');
+    const ano=k=>`<td><select class="n" data-i="${i}" data-k="${k+2}" aria-label="${esc(d[0])}, ${10+k}.º ano"${on[k]?'':' disabled'}>${notaOpts(on[k]?d[k+2]:'')}</select></td>`;
+    return `<tr><td><input data-i="${i}" data-k="0" value="${esc(d[0])}" aria-label="Disciplina" list="cand-disc-lista" placeholder="Escolhe ou escreve"></td><td><select data-i="${i}" data-k="1" aria-label="Duração de ${esc(d[0])}"><option value="3"${t===3?' selected':''}>3 anos</option><option value="2"${t===2?' selected':''}>10.º e 11.º</option><option value="1"${t===1?' selected':''}>Só 12.º</option></select></td>${ano(0)}${ano(1)}${ano(2)}<td>${(c=>c?`<input class="n e" data-p="${esc(c)}" data-i="${i}" inputmode="decimal" placeholder="—" title="Exame nacional de ${esc(EXN[c]||d[0])}, de 0 a 200" aria-label="Nota do exame nacional de ${esc(d[0])}, de 0 a 200" value="${esc(S.e[c]||'')}">`:'')(exOf(d))}</td><td><button type="button" class="x" data-del="${i}" aria-label="Tirar ${esc(d[0])}">×</button></td></tr>`}).join('');
 }
 function drawProvas(){
   const one=([c,n])=>`<label><span>${esc(n)}</span><input class="sim-in" data-p="${esc(c)}" type="number" min="0" max="200" step="0.1" inputmode="decimal" placeholder="—" value="${esc(S.e[c]||'')}">${exm(c)?`<small class="hint" style="grid-column:1/-1">${exm(c)}</small>`:''}</label>`;
-  const ex=S.r==='n25'||S.r==='x30'||S.r==='n30',ja=new Set(ex?S.d.map(d=>d[5]).filter(Boolean):[]);
+  const ex=S.r==='n25'||S.r==='x30'||S.r==='n30',ja=new Set(S.d.map(exOf).filter(Boolean));
   const rar=EX.filter(x=>!x[3]&&!ja.has(x[0])),open=rar.some(x=>exn(x[0])!=null);
   PV.innerHTML=EX.filter(x=>x[3]&&!ja.has(x[0])).map(one).join('')+`<details style="grid-column:1/-1"${open?' open':''}><summary>Outros exames (Matemática B, História B, línguas…)</summary><div class="sim-ex">${rar.map(one).join('')}</div></details>`;
 }
@@ -85,7 +91,7 @@ function media(){
     if(!g.length)continue;
     const nm=norm(d[0]);if(/moral|religi/.test(nm))continue;
     let cfd=Math.round(g.reduce((a,b)=>a+b,0)/g.length+1e-9);const cif=cfd;let ceu=null;
-    if(w&&d[5]){nex++;const ce=exn(d[5]);if(ce!=null){ceu=ce;cfd=Math.round((1-w)*cfd+w*ce/10+1e-9)}else falta.push(d[0])}
+    const e5=exU(d);if(w&&e5){nex++;const ce=exn(e5);if(ce!=null){ceu=ce;cfd=Math.round((1-w)*cfd+w*ce/10+1e-9)}else falta.push(d[0])}
     lst.push([d[0],t,cif,ceu,cfd,/educacao fisica/.test(nm)]);
     const pw=pond?(t===3?3:t===2?2:1):1;
     com.push([cfd,pw]);if(!/educacao fisica/.test(nm))sem.push([cfd,pw]);
@@ -197,7 +203,7 @@ function tabCFD(M,avisos){
   if(!M.lst||!M.lst.length)return avisos.length?'<p class="hint">'+avisos.join(' ')+'</p>':'';
   const b10=M.lst.filter(x=>x[4]<10).map(x=>x[0]);
   if(b10.length)avisos.push(`Com menos de 10 não fazes a disciplina: ${esc(b10.join(', '))}. Para concluir o secundário precisas de pelo menos 10 em todas.`);
-  if(S.r==='n25'&&!M.lst.some(x=>/^portugu/i.test(x[0])&&x[3]!=null)&&!S.d.some(d=>d[5]==='639'||d[5]==='138'))avisos.push('Para acabar o secundário em 2026 ou depois tens de fazer o exame de Português e mais dois. Escolhe-os na coluna Exame.');
+  if(S.r==='n25'&&!M.lst.some(x=>/^portugu/i.test(x[0])&&x[3]!=null)&&!S.d.some(d=>exU(d)==='639'||exU(d)==='138'))avisos.push('Para acabar o secundário em 2026 ou depois tens de fazer o exame de Português e mais dois. Escreve as notas na coluna Exame.');
   const anos={3:'3 anos',2:'2 anos',1:'anual'};
   return (avisos.length?'<div class="notice" style="margin:10px 0">'+avisos.map(a=>`<p class="hint" style="margin:4px 0">${a}</p>`).join('')+'</div>':'')+
    `<details style="margin-top:8px"><summary>Ver a nota final de cada disciplina</summary><div class="tabela"><table><thead><tr><th>Disciplina</th><th>Escola</th>${M.w?`<th>Exame</th>`:''}<th>Nota final</th>${M.pond?'<th>Peso</th>':''}</tr></thead><tbody>`+
@@ -209,11 +215,11 @@ function run(){
   const avisos=[];
   if(M&&M.fora&&M.fora.length)avisos.push(`As notas vão de 0 a 20. Vê ${esc(M.fora.join(', '))}: há uma nota fora da escala, que não contamos.`);
   if(M&&M.nada){MR.innerHTML='<p class="hint">'+avisos.join(' ')+'</p>';M=null}
-  else if(M){const ME=efTodos()?M.com:M.sem;MR.innerHTML=`<p class="sim-res">A tua média do secundário: ${nf(ME/10)} valores (${nf(ME)} em 200)</p>`+(S.r==='media'?'':efTodos()?'<p class="hint">Conta Educação Física, como manda a lei para quem acabou em 2021 ou depois.</p>':M.com!==M.sem?`<p class="hint">Com Educação Física, que no teu caso só conta nos cursos de Desporto: ${nf(M.com)}.</p>`:'')+(M.falta.length?`<p class="hint">Falta a nota do exame de ${esc(M.falta.join(', '))} (na coluna Nota). Até lá, contamos só a nota da escola.</p>`:'')+tabCFD(M,avisos)}
+  else if(M){const ME=efTodos()?M.com:M.sem;MR.innerHTML=`<p class="sim-res">A tua média do secundário: ${nf(ME/10)} valores (${nf(ME)} em 200)</p>`+(S.r==='media'?'':efTodos()?'<p class="hint">Conta Educação Física, como manda a lei para quem acabou em 2021 ou depois.</p>':M.com!==M.sem?`<p class="hint">Com Educação Física, que no teu caso só conta nos cursos de Desporto: ${nf(M.com)}.</p>`:'')+(M.falta.length?`<p class="hint">Falta a nota do exame de ${esc(M.falta.join(', '))} (na coluna Exame). Até lá, contamos só a nota da escola.</p>`:'')+tabCFD(M,avisos)}
   else MR.innerHTML=S.r==='media'?'<p class="hint">Escreve a tua média para calcularmos a nota de candidatura.</p>':'<p class="hint">Escreve as tuas notas para calcularmos a média.</p>';
   if(!R){const cta=document.getElementById('med-cta');if(cta)cta.hidden=!M;return}
   const tem=Object.keys(S.e).filter(k=>exn(k)!=null);
-  if(M&&S.r==='n25'&&M.nex>3)MR.innerHTML+='<p class="hint">Escolheste mais de 3 exames na coluna Exame. Para a média só contam 3: Português, uma disciplina de 3 anos e uma de 2 anos. Os outros contam só como provas de ingresso.</p>';
+  if(M&&S.r==='n25'&&M.nex>3)MR.innerHTML+='<p class="hint">Tens mais de 3 exames na coluna Exame. Para a média só contam 3: Português, uma disciplina de 3 anos e uma de 2 anos. Os outros contam só como provas de ingresso.</p>';
   const v20=tem.filter(k=>{const v=pn(S.e[k]);return v!=null&&v>0&&v<=20});
   if(v20.length)MR.innerHTML+=`<p class="hint">Os exames vão de 0 a 200. Lemos ${v20.map(k=>esc(EXN[k])+' '+nf(pn(S.e[k]))+' como '+nf(exn(k),0)).join(', ')}.</p>`;
   if(!C.length){return}
@@ -253,8 +259,8 @@ RG.addEventListener('change',()=>{S.r=RG.value;drawRegime();drawDisc();drawProva
 CU.addEventListener('change',()=>{S.c=CU.value;S.d=PRE[S.c].map(([n,t,x])=>[n,t,'','','',x||'']);drawDisc();drawProvas();redo()});
 MD.addEventListener('input',()=>{S.m=MD.value;redo()});
 D&&D.addEventListener('change',()=>{S.z=D.value;redo()});
-TB.addEventListener('input',ev=>{const t=ev.target;if(t.dataset.p){const c=t.dataset.p;if(t.value==='')delete S.e[c];else S.e[c]=t.value;redo();return}const i=+t.dataset.i,k=+t.dataset.k;if(isNaN(i))return;S.d[i][k]=t.value;if(k===1)drawDisc();redo()});
-TB.addEventListener('change',ev=>{const t=ev.target;if(t.tagName==='SELECT'){S.d[+t.dataset.i][+t.dataset.k]=t.value;if(+t.dataset.k===1||+t.dataset.k===5){drawDisc();drawProvas()}redo()}});
+TB.addEventListener('input',ev=>{const t=ev.target;if(t.dataset.p){const c=t.dataset.p;if(t.value==='')delete S.e[c];else{S.e[c]=t.value;if(t.dataset.i!=null&&S.d[+t.dataset.i])S.d[+t.dataset.i][5]=c}redo();return}const i=+t.dataset.i,k=+t.dataset.k;if(isNaN(i))return;S.d[i][k]=t.value;if(k===1)drawDisc();redo()});
+TB.addEventListener('change',ev=>{const t=ev.target;if(t.dataset.k==='0'){S.d[+t.dataset.i][5]='';drawDisc();drawProvas();redo();return}if(t.tagName==='SELECT'){S.d[+t.dataset.i][+t.dataset.k]=t.value;if(+t.dataset.k===1||+t.dataset.k===5){drawDisc();drawProvas()}redo()}});
 TB.addEventListener('click',ev=>{const i=ev.target.dataset&&ev.target.dataset.del;if(i!=null){S.d.splice(+i,1);drawDisc();drawProvas();redo()}});
 $('cand-add').addEventListener('click',()=>{S.d.push(['',3,'','','','']);drawDisc();save();const ins=TB.querySelectorAll('input[data-k="0"]');ins[ins.length-1].focus()});
 PV.addEventListener('input',ev=>{const c=ev.target.dataset.p;if(!c)return;const v=ev.target.value;if(v==='')delete S.e[c];else S.e[c]=v;redo()});

@@ -318,3 +318,15 @@ main[data-ct] .ct-id a.btn{color:#18263b}main[data-ct] .ct-id a.btn.sec{color:va
 main[data-ct=inicio] .ct-num .stat:nth-child(4) span{color:#dfe6f2}
 @media(min-width:1000px){main[data-ct] .ct-b>.ct-c:nth-child(3n+1){transform:rotate(-.5deg)}main[data-ct] .ct-b>.ct-c:nth-child(3n+2){transform:rotate(.6deg);margin-left:12px}main[data-ct] .ct-b>.ct-c.jafiz-w{transform:none;margin-left:0}}
 main[data-ct=indice] .group{background:none;border:0;padding:0}main[data-ct=indice] .group>.list{margin:0;border-radius:0}
+main .wrap .sim-t select.n{width:4.2em;min-width:4.2em;padding:3px 0 3px 8px}main .wrap:has(#cand-res) .sim-t td:first-child{width:auto;min-width:150px}main .sim-t td:has(>select.n){width:1%}
+/* simulador no telemóvel: cada disciplina em duas linhas (nome; duração, notas e exame) */
+@media (max-width:600px){
+ main .sim-grid{overflow:visible}main .sim-t,main .sim-t tbody{display:block;min-width:0;width:100%}main .sim-t thead{display:none}
+ main .sim-t tr{display:grid;grid-template-columns:1.25fr 1fr 1fr 1fr 1.15fr;gap:2px 6px;padding:6px 0;border-bottom:1px solid var(--line)}
+ main .sim-t td{display:flex;flex-direction:column;justify-content:flex-end;padding:0}
+ main .sim-t td:first-child{grid-column:1/5}main .sim-t td:last-child{grid-column:5;grid-row:1;align-items:flex-end}
+ main .sim-t td:nth-child(3)::before{content:"10.º"}main .sim-t td:nth-child(4)::before{content:"11.º"}main .sim-t td:nth-child(5)::before{content:"12.º"}main .sim-t td:nth-child(6)::before{content:"Exame"}main .sim-t td:nth-child(2)::before{content:"Duração"}
+ main .sim-t td::before{font-size:11px;color:var(--muted);font-weight:600}
+ main .wrap .sim-t select.n,main .sim-t input.n.e,main .sim-t select{width:100%;min-width:0;font-size:15px}
+}
+@media (max-width:600px){main .sim-t td,main .sim-t td:has(>select.n){width:auto!important}main .sim-t td:nth-child(6):empty::before{content:none}}
