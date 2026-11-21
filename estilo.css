@@ -126,3 +126,11 @@ main p a:not([class]),main li a:not([class]){text-decoration:underline;text-unde
 .pzq-notas{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;max-width:80ch}
 .pzq-copia{font:inherit;font-size:14px;padding:4px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer;margin-left:6px}
 .pzq-av{gap:12px}.pzq-av #pzq-email{width:min(100%,340px)}.pzq-hp{position:absolute;left:-9999px}.pzq-ac{display:flex;gap:10px;align-items:flex-start;font-size:15px}.pzq-ac input{width:20px;height:20px;margin:2px 0 0;accent-color:var(--yellow);flex:none}.pzq-msg{font-weight:600;margin:0}.pzq-msg:empty{display:none}
+/* 21/11: imprimir/enviar, caderneta */
+.ferr{display:flex;gap:8px;flex-wrap:wrap;margin:24px 0 8px}.ferr button,.ferr a{font:inherit;font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer;text-decoration:none}
+.atual{font-size:13px}.so-print{display:none}
+.jafiz-w{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.jafiz{font:inherit;font-size:15px;padding:8px 14px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg);cursor:pointer}.jafiz[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow);color:#18263B}
+.cad-add{position:relative;max-width:640px}.cad-add input{width:100%;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:8px}#cad-sug button.row{width:100%;text-align:left;font:inherit;background:var(--surface);border:0;border-bottom:1px solid var(--line);cursor:pointer;color:var(--fg)}
+.cad-l{padding-left:20px;display:flex;flex-direction:column;gap:6px}.cad-bar{height:10px;border-radius:5px;background:var(--chip);overflow:hidden;margin:6px 0}.cad-bar span{display:block;height:100%;background:var(--yellow)}
+.prof-f select{font:inherit;padding:8px;max-width:100%}
+@media print{header,footer nav,.search,.ferr,.perto,.jafiz-w,.crumbs,.quem,noscript{display:none!important}body{background:#fff;color:#000}main a{color:#000}.so-print{display:inline;font-weight:600}details{display:block}details>*{display:block}footer{border:0}}
