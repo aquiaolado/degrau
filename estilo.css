@@ -341,3 +341,11 @@ main .wrap .cand-ox select.sim-in{width:100%}main .wrap .cand-ox input.sim-in{wi
 @media (max-width:600px){main .wrap .cand-ox{grid-template-columns:minmax(0,1fr) 5em 28px}}
 @media (min-width:601px){main .wrap:has(#cand-res) .sim-t{width:auto;min-width:0}main .wrap:has(#cand-res) .sim-t td:first-child input{width:300px}main .wrap:has(#cand-res) .sim-t td:nth-child(2) select{width:130px}}
 @media (min-width:601px){main .wrap:has(#cand-res) .sim-grid{justify-items:start}main .wrap:has(#cand-res) .sim-t{width:auto!important}}
+/* 22/11: ao teu alcance */
+.alc{border-left:5px solid var(--yellow);background:var(--surface)}
+.alc h2{font-size:18px;margin:0 0 8px}
+.alc .al{display:grid;grid-template-columns:118px 1fr;gap:2px 12px;padding:7px 0;border-top:1px solid var(--line);font-size:14px;line-height:1.45}
+.alc .al:first-of-type{border-top:0}.alc .al small{font-weight:600;color:var(--muted);text-transform:uppercase;font-size:11.5px;letter-spacing:.04em;padding-top:2px}
+.alc .hint{margin:8px 0 0;font-size:12px}
+@media(max-width:520px){.alc .al{grid-template-columns:1fr}}
+/* fim alcance */
