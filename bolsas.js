@@ -1,4 +1,4 @@
-// /bolsas/: simulador de bolsa de estudo da DGES (ano letivo 2026/27). Tudo corre no teu aparelho; nada é guardado nem enviado.
+// /bolsas/: simulador de bolsa de estudo da IES (ano letivo 2026/27). Tudo corre no teu aparelho; nada é guardado nem enviado.
 // Regras: RABEEES (Despacho 8442-A/2012, republicado pelo Despacho 7253/2024) + Portaria 331-B/2026/1 (alojamento, deslocado, incentivo).
 (()=>{
 const $=id=>document.getElementById(id);
@@ -84,7 +84,7 @@ function read(){
 function show(){
   const o=read();
   F.querySelectorAll('[data-se]').forEach(x=>{const [k,v]=x.dataset.se.split('=');x.hidden=chk(k)!==v});
-  const kmEl=$('bo-km');if(kmEl)kmEl.textContent=o.km==null?'':`Entre os centros dos dois concelhos são cerca de ${Math.round(o.km)} km em linha reta: ${o.km>=50?'contas como deslocado (50 km ou mais).':'não contas como deslocado (menos de 50 km).'} É uma estimativa; quem decide é a DGES.`;
+  const kmEl=$('bo-km');if(kmEl)kmEl.textContent=o.km==null?'':`Entre os centros dos dois concelhos são cerca de ${Math.round(o.km)} km em linha reta: ${o.km>=50?'contas como deslocado (50 km ou mais).':'não contas como deslocado (menos de 50 km).'} É uma estimativa; quem decide é a IES.`;
   if(o.n==null||o.R==null){OUT.innerHTML='<p class="hint">Preenche quantas pessoas são e quanto ganharam para veres o resultado.</p>';return}
   const r=calc(o);
   if(r.erro){OUT.innerHTML=`<p class="hint">${esc(r.erro)}</p>`;return}
@@ -101,7 +101,7 @@ function show(){
   if(r.desl&&!r.ok&&r.sem28)ex.push(`<li><b>Mesmo sem bolsa, podes pedir ajuda para o alojamento:</b> o teu rendimento por pessoa está abaixo de ${eur(28*IAS,0)} e estás deslocado. O complemento vai até metade do valor normal, cerca de ${eur(0.15*IAS)} por mês (Despacho 7253/2024, art. 20.º-D; valor de 2026/27 por confirmar). Pede-o até 31 de outubro.</li>`);
   if(r.ok&&o.ilhas)ex.push(`<li><b>Viagem:</b> uma ida e volta por ano entre a ilha e o sítio onde estudas, até ${eur(IAS)} (art. 21.º).</li>`);
   if(r.ok&&o.inc)ex.push(`<li><b>Incapacidade:</b> podes pedir também até ${eur(3*IAS)} por ano para produtos de apoio (art. 24.º).</li>`);
-  if(r.incent)ex.push(`<li><b>Bolsa de incentivo:</b> por entrares no 1.º ano com abono de família do 1.º escalão, podes ter mais ${eur(2*IAS)} (Portaria 331-B/2026/1, art. 15.º). Confirma as condições na DGES.</li>`);
+  if(r.incent)ex.push(`<li><b>Bolsa de incentivo:</b> por entrares no 1.º ano com abono de família do 1.º escalão, podes ter mais ${eur(2*IAS)} (Portaria 331-B/2026/1, art. 15.º). Confirma as condições na IES.</li>`);
   if(ex.length)h+=`<h3>Podes ter também</h3><ul class="bo-ex">${ex.join('')}</ul>`;
   if(o.dsel==='nao-sei'&&o.km==null)h+='<p class="hint">Não disseste se ficas deslocado. Escolhe os dois concelhos, no passo 3, para vermos se tens direito ao alojamento.</p>';
   h+=`<details class="px"${r.ok?'':' open'}><summary>Vê as contas, passo a passo</summary><div class="tabela"><table class="bo-t"><tbody>${r.passos.map(p=>`<tr><td>${esc(p[0])}</td><td class="n">${esc(p[1])}</td><td class="hint">${esc(p[2])}</td></tr>`).join('')}</tbody></table></div><p class="hint">IAS de 2026: 537,13 €. Salário mínimo de 2026: 920 €. Propina máxima de licenciatura em 2026/27: 697 €. Os artigos sem outra indicação são do regulamento de bolsas (Despacho 7253/2024).</p></details>`;
