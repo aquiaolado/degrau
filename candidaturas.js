@@ -20,7 +20,7 @@ const PRE={
  lh:[['Português',3,'639'],['Inglês',2],['Filosofia',2],['Educação Física',3],['História A',3,'623'],['Geografia A',2,'719'],['Mat. Aplicada às Ciências Sociais',2],['Opção do 12.º (1)',1],['Opção do 12.º (2)',1]],
  ou:[['Português',3,'639'],['Inglês',2],['Filosofia',2],['Educação Física',3],['Disciplina de 3 anos',3],['Disciplina de 2 anos (1)',2],['Disciplina de 2 anos (2)',2],['Opção do 12.º (1)',1],['Opção do 12.º (2)',1]],
  av:[['Português',3,'639'],['Inglês',2],['Filosofia',2],['Educação Física',3],['Desenho A',3,'706'],['Geometria Descritiva A',2,'708'],['História da Cultura e das Artes',2],['Opção do 12.º (1)',1],['Opção do 12.º (2)',1]]};
-// Exames nacionais: [código, nome, provas de ingresso que satisfaz, comum?]. Tabela B da DGES: o exame 635 serve para as provas 16, 17 e 19.
+// Exames nacionais: [código, nome, provas de ingresso que satisfaz, comum?]. Tabela B da IES: o exame 635 serve para as provas 16, 17 e 19.
 const EX=[['639','Português',['18'],1],['635','Matemática A',['16','17','19'],1],['715','Física e Química A',['07'],1],['702','Biologia e Geologia',['02'],1],['712','Economia A',['04'],1],['719','Geografia A',['09'],1],['623','História A',['11'],1],['835','Matemática Aplicada às Ciências Sociais (MACS)',['17'],1],['714','Filosofia',['06'],1],['706','Desenho A',['03'],1],['708','Geometria Descritiva A',['10'],1],['724','História da Cultura e das Artes',['12'],1],['550','Inglês',['13'],1],
  ['735','Matemática B',['16','17']],['723','História B',['11']],['734','Literatura Portuguesa',['15']],['517','Francês',['08']],['547','Espanhol (iniciação)',['05']],['847','Espanhol (continuação)',['05']],['501','Alemão',['01']],['732','Latim A',['14']],['848','Mandarim',['20']],['849','Italiano',['21']],['138','Português Língua Segunda',['18']]];
 const EXN={};EX.forEach(x=>EXN[x[0]]=x[1]);
@@ -169,7 +169,7 @@ function row(c,b){
   chips+=U(c)!=null?`<span class="chip lv">Último colocado ${UA(c)}: ${nf(U(c))}</span>`:'<span class="chip lv">Sem nota de referência</span>';
   if(c[11])chips+=`<span class="chip lv" title="${esc(c[11])}">Tem pré-requisito</span>`;
   const fm=FAM[c[13]]||'',h=href(c),ext=/^https?:/.test(h),sg=c[15]!=null?SEG[c[15]]:null,on=cam().some(x=>x.u===h);
-  let go=`<a href="${esc(h)}"${ext?' rel="noopener" target="_blank"':''}>Ver o curso${ext?' (Guia da DGES)':''}</a>`;
+  let go=`<a href="${esc(h)}"${ext?' rel="noopener" target="_blank"':''}>Ver o curso${ext?' (Guia da IES)':''}</a>`;
   if(sg){go+=`<a href="${esc(sg[1])}">Que trabalho dá: ${esc(sg[0])}</a>`;
     const np=sg[3],nc=sg[4];if(np||nc)go+=`<a href="${esc(sg[1])}#degraus">Outros degraus: ${[nc?nc+' CTeSP':'',np?np+(np===1?' curso profissional':' cursos profissionais'):''].filter(Boolean).join(' e ')}</a>`}
   go+=`<a href="/bolsas/?c=${esc(c[0])}">Quanto podes ter de bolsa</a>`;
