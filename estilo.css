@@ -393,12 +393,10 @@ header .topnav{overflow-x:auto;scrollbar-width:none}
 /* acentos dos cartões: do amarelo ao azul, como a escada do início */
 .ct-tiles>.row:nth-child(4n+2){border-top-color:#33425a}.ct-tiles>.row:nth-child(4n+3){border-top-color:#f8d870}.ct-tiles>.row:nth-child(4n){border-top-color:var(--navy)}
 .ct-f:nth-of-type(4n+2){box-shadow:inset 3px 0 0 #33425a}.ct-f:nth-of-type(4n+3){box-shadow:inset 3px 0 0 #f8d870}.ct-f:nth-of-type(4n){box-shadow:inset 3px 0 0 var(--navy)}
-main[data-ct=indice] .list>details.d:nth-child(4n+2){border-top-color:#33425a}main[data-ct=indice] .list>details.d:nth-child(4n+3){border-top-color:#f8d870}main[data-ct=indice] .list>details.d:nth-child(4n){border-top-color:var(--navy)}
 /* fundos tingidos: creme e azul, sem verdes */
 .ct-b>.ct-t1,.ct-c.ct-t1{background:var(--soft)}
 .ct-b>.ct-t3,.ct-c.ct-t3{background:color-mix(in srgb,#18263b 7%,var(--surface))}
 .ct-ok{background:color-mix(in srgb,#18263b 7%,var(--surface))!important}.ct-ok li::before{color:var(--fg)}
-.ct-mos>.row:nth-child(5n+3){background:color-mix(in srgb,#f2b705 9%,var(--surface))}
 /* sem rotações ao acaso: as colunas continuam desfasadas (ct-b mais abaixo) */
 @media(min-width:1000px){main[data-ct] .ct-b>.ct-c:nth-child(n),main[data-ct=guia] .ct-b>.ct-c:nth-child(n){transform:none;margin-left:0}}
 /* /ciclos/: os seis ciclos como degraus, do amarelo claro ao azul */
@@ -418,4 +416,29 @@ main[data-ct] .ct-id .ct-acao a.btn.sec:hover{background:rgba(255,255,255,.08)}
 #como-entrar{scroll-margin-top:90px}
 /* uma ação principal: botão amarelo bem marcado */
 main[data-ct] a.btn:not(.sec){background:var(--yellow);color:#18263b;border-color:var(--yellow);font-weight:700}
+/* lote 3: índices (indices.py). Distritos todos iguais (a ação é «Perto de mim»); o azul só marca o que tem mais */
+main[data-ct=indice] .list>details.d:nth-child(n){border-top-color:#fbe7a6}
+main[data-ct=indice] .list>details.d:nth-child(n):hover,main[data-ct=indice] .list>details.d[open]{border-top-color:var(--navy)}
+main[data-ct=indice] .ct-mos{grid-auto-flow:dense}
+.ct-mos>.row:nth-child(n){background:var(--surface);color:var(--fg);border-color:var(--line);grid-column:auto}
+.ct-mos>.row:nth-child(n) .code{color:var(--fg)}
+.ct-mos>.row.m1{background:var(--navy);color:#fff;border-color:var(--navy);grid-column:span 2;justify-content:flex-end}
+.ct-mos>.row.m1 .code{color:var(--yellow);font-size:42px}
+.ct-mos>.row.m2{background:#fdf3d3;border-color:transparent}
+@media(max-width:600px){.ct-mos>.row.m1{grid-column:auto}}
+main[data-ct] .ct-id a.btn.sec{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}
+main[data-ct] .ct-id a.btn.sec:hover{background:rgba(255,255,255,.08)}
+/* profissões: índice e famílias em cartões, duas colunas */
+main[data-ct=prof] .hero.ct-id{margin-bottom:18px}
+main[data-ct=prof] .group{background:none;border:0;padding:0}main[data-ct=prof] .group>.list{margin:0;border-top:0}
+main[data-ct=prof] .group .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;background:none;border:0;border-radius:0;overflow:visible}
+main[data-ct=prof] .group .list>.row{display:flex;flex-direction:column-reverse;align-items:flex-start;justify-content:flex-end;gap:8px;background:var(--surface);border:1px solid var(--line);border-top:5px solid #fbe7a6;border-radius:14px;padding:14px 16px}
+main[data-ct=prof] .group .list>.row:hover{border-top-color:var(--yellow)}
+main[data-ct=prof] .group .list>.row b{font-family:var(--display);font-size:19px;line-height:1.2}
+main[data-ct=prof] .group .list>.row .code{font-size:12px;font-weight:700;background:var(--soft);border-radius:999px;padding:3px 10px;color:var(--fg);white-space:normal;text-align:left}
+@media(max-width:700px){main[data-ct=prof] .group .list{grid-template-columns:1fr}}
+/* profissões: páginas de cada tipo de trabalho, sem verdes */
+.eco .eco-prof:nth-child(4n+1){border-top-color:#f8d870}.eco .eco-prof:nth-child(4n+2){border-top-color:#f2b705}.eco .eco-prof:nth-child(4n+3){border-top-color:#33425a}.eco .eco-prof:nth-child(4n){border-top-color:#18263b}
+.eco .eco-sim{background:color-mix(in srgb,#18263b 7%,var(--surface))}.eco .eco-set{background:var(--navy)}
+.eco .eco-ok{background:color-mix(in srgb,#18263b 7%,var(--surface))}.eco .eco-ok .eco-k{color:#33425a}.eco .eco-ok li::before{color:#18263b}
 /* fim composição */
