@@ -1,6 +1,6 @@
 @font-face{font-family:"Inter";font-style:normal;font-weight:400 600;font-display:swap;src:url(/fontes/inter.woff2) format("woff2")}
 @font-face{font-family:"Outfit";font-style:normal;font-weight:600 700;font-display:swap;src:url(/fontes/outfit.woff2) format("woff2")}
-:root{--navy:#18263b;--yellow:#f2b705;--bg:#f6f7f9;--surface:#fff;--fg:#18263b;--muted:#5b6678;--line:#dfe3ea;--soft:#eef1f5;--chip:#e8ecf2;--link:#1f4f8f;--yellow-text:#806000;
+:root{--navy:#18263b;--yellow:#f2b705;--bg:#faf7f0;--surface:#fff;--fg:#18263b;--muted:#5d6270;--line:#e9e2d3;--soft:#f3eee2;--chip:#f1ead9;--link:#1f4f8f;--yellow-text:#806000;
 --display:"Outfit","Segoe UI",system-ui,sans-serif;--body:"Inter","Segoe UI",system-ui,-apple-system,sans-serif}
 @media (prefers-color-scheme:dark){:root{--bg:#0f1724;--surface:#162236;--fg:#e8edf5;--muted:#9aa6b8;--line:#26344b;--soft:#1b2a40;--chip:#22314a;--link:#8db8f2;--yellow-text:#f2b705;color-scheme:dark}}
 *{box-sizing:border-box}[hidden]{display:none!important}html{-webkit-text-size-adjust:100%}
