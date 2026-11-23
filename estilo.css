@@ -410,6 +410,12 @@ main[data-cc] .cc-ind .cc:nth-child(1){background:#fdf3d3;color:#18263b}main[dat
 main[data-cc] .cc-ind .cc:nth-child(3){background:#f8d870;color:#18263b}main[data-cc] .cc-ind .cc:nth-child(4){background:#f2b705;color:#18263b}
 main[data-cc] .cc-ind .cc:nth-child(5){background:#33425a;color:#fff}main[data-cc] .cc-ind .cc:nth-child(6){background:var(--navy);color:#fff}
 main[data-cc] .cc-degraus:not(:has(.on)){display:none}
+/* fichas: ação principal no topo azul (acao.py) */
+.ct-acao{display:flex;flex-wrap:wrap;gap:10px;margin:8px 0 0!important}
+main[data-ct] .ct-id .ct-acao a.btn{min-height:46px;padding:10px 20px;font-size:16px;color:#18263b}
+main[data-ct] .ct-id .ct-acao a.btn.sec{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.45)}
+main[data-ct] .ct-id .ct-acao a.btn.sec:hover{background:rgba(255,255,255,.08)}
+#como-entrar{scroll-margin-top:90px}
 /* uma ação principal: botão amarelo bem marcado */
 main[data-ct] a.btn:not(.sec){background:var(--yellow);color:#18263b;border-color:var(--yellow);font-weight:700}
 /* fim composição */
