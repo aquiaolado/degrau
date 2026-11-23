@@ -438,8 +438,8 @@ main[data-ct=prof] .group .list>.row b{font-family:var(--display);font-size:19px
 main[data-ct=prof] .group .list>.row .code{font-size:12px;font-weight:700;background:var(--soft);border-radius:999px;padding:3px 10px;color:var(--fg);white-space:normal;text-align:left}
 @media(max-width:700px){main[data-ct=prof] .group .list{grid-template-columns:1fr}}
 /* profissões: páginas de cada tipo de trabalho, sem verdes */
-/* as profissões não têm página própria: lista simples, sem ar de cartão clicável */
-.eco .eco-prof:nth-child(n){background:none;border:0;border-left:3px solid #f8d870;border-radius:0;padding:2px 0 2px 12px}.eco .eco-prof h3{font-size:16px;margin:0 0 2px}.eco .eco-prof p{margin:0;font-size:14px;color:var(--muted)}
+/* profissões: cartões clicáveis, cada uma tem página própria (ESCO) */
+.eco .eco-prof:nth-child(4n+1){border-top-color:#f8d870}.eco .eco-prof:nth-child(4n+2){border-top-color:#f2b705}.eco .eco-prof:nth-child(4n+3){border-top-color:#33425a}.eco .eco-prof:nth-child(4n){border-top-color:#18263b}a.eco-prof{display:flex;flex-direction:column;color:inherit;text-decoration:none!important;transition:transform .15s ease,box-shadow .15s ease}a.eco-prof:hover,a.eco-prof:focus-visible{transform:translateY(-3px);box-shadow:0 8px 20px rgba(24,38,59,.12)}a.eco-prof h3{color:var(--fg)}a.eco-prof .eco-mais{margin-top:auto;padding-top:8px;font-size:14px;font-weight:700;color:var(--yellow-text)}a.eco-prof:hover .eco-mais{text-decoration:underline}@media(prefers-reduced-motion:reduce){a.eco-prof{transition:none}a.eco-prof:hover{transform:none}}
 .eco .eco-sim{background:color-mix(in srgb,#18263b 7%,var(--surface))}.eco .eco-set{background:var(--navy)}
 .eco .eco-ok{background:color-mix(in srgb,#18263b 7%,var(--surface))}.eco .eco-ok .eco-k{color:#33425a}.eco .eco-ok li::before{color:#18263b}
 /* fim composição */
