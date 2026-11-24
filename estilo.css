@@ -443,3 +443,24 @@ main[data-ct=prof] .group .list>.row .code{font-size:12px;font-weight:700;backgr
 .eco .eco-sim{background:color-mix(in srgb,#18263b 7%,var(--surface))}.eco .eco-set{background:var(--navy)}
 .eco .eco-ok{background:color-mix(in srgb,#18263b 7%,var(--surface))}.eco .eco-ok .eco-k{color:#33425a}.eco .eco-ok li::before{color:#18263b}
 /* fim composição */
+/*crescer*/
+.prox{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:28px 0 8px;grid-column:1/-1}
+.prox-c{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.prox-1{border-top:4px solid var(--yellow)}
+.prox-c ul{list-style:none;margin:8px 0 0;padding:0}.prox-c li{margin:0 0 8px}
+.prox-c li a{display:block;font-weight:600;line-height:1.35}
+.prox-c p{margin:8px 0}
+.ligacao{background:none;border:0;padding:0;font:inherit;color:var(--link);text-decoration:underline;cursor:pointer}
+.prox-seguir[aria-pressed=true]{background:var(--chip);color:var(--fg)}
+.prox-form{display:grid;gap:10px;margin-top:10px}.prox-form fieldset{border:0;margin:0;padding:0;display:grid;gap:4px}
+.prox-form label{display:grid;gap:4px}.prox-form fieldset label{display:flex;gap:8px;align-items:center}
+.prox-form textarea,.prox-form input[type=email]{font:inherit;padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+.prox-armadilha{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.prox-nota,.cont-nota{font-size:.85em;color:var(--muted)}.prox-ok{font-weight:600}
+.cont{grid-column:1/-1;background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--yellow);border-radius:14px;padding:16px 18px}
+.cont h2{margin:0 0 8px}.cont h3{margin:4px 0 6px;font-size:1rem}
+.cont-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.cont-lista{list-style:none;margin:0;padding:0}.cont-lista li{margin:0 0 6px}
+.cont-lista a{font-weight:600}.cont-lista small{display:block;font-weight:400;color:var(--muted);font-size:.78em;text-transform:uppercase;letter-spacing:.03em}
+@media print{.prox,.cont{display:none}}
+/*/crescer*/
