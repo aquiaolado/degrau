@@ -62,3 +62,6 @@ if ($T['t']) foreach (av_ler('subscritores') as $k => $r) {
 if ($limpos) av_mexer('subscritores', function ($d) { foreach ($d as $k => $r) if (!$r['confirmado'] && strtotime($r['criado']) < time() - 7 * 86400) unset($d[$k]); return [$d, null]; });
 $d = av_ler('subscritores');
 echo json_encode(['ok' => true, 'dia' => date('Y-m-d'), 'inscritos' => count(array_filter($d, fn($r) => $r['confirmado'])), 'por_confirmar' => count($d) - count(array_filter($d, fn($r) => $r['confirmado'])), 'enviados' => $enviados, 'turmas' => $tsem, 'falhas' => $falhas, 'apagados' => $limpos]);
+
+// Notícias de educação para /novidades/ (no máximo uma recolha por dia; uma falha aqui não afeta os avisos).
+if (is_file(dirname(__DIR__) . '/novidades/noticias.php')) { try { require_once dirname(__DIR__) . '/novidades/noticias.php'; dn_recolher(); } catch (Throwable $e) {} }
