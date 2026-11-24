@@ -53,7 +53,7 @@ const INT=[
 INT.forEach(I=>I.k.sort((a,b)=>b.length-a.length));
 async function load(){if(!D){const r=await fetch('/pesquisa.json');const J=await r.json();const AK={};J.forEach(x=>{if(x[0]==='q'&&x[4])AK[x[4]]=(AK[x[4]]||'')+' '+norm(x[2])});
 D=J.map(x=>({k:x[0],id:x[1],l:x[2],s:x[3],n:' '+norm((x[0]==='f'||x[0]==='c'||x[0]==='q'||x[0]==='a'?x[1]+' ':'')+x[2])+(x[0]==='d'?(AK[x[4]]||''):'')+' ',g:x[5]?' '+norm(x[5])+' ':'',t:x[6]||''}))}return D}
-const K={q:'Qualificação',f:'UFCD',c:'UC',a:'Área',d:'Na tua zona',e:'Entidade',p:'Centro IEFP',o:'Turma grátis',r:'Curso nas ilhas',i:'Ensino superior',s:'Curso superior'},P={q:'qualificacao',f:'ufcd',c:'uc',a:'area',e:'entidade',p:'iefp',o:'oferta',r:'oferta',i:'instituicao'},O='daoqipsrefc';
+const K={q:'Qualificação',f:'UFCD',c:'UC',a:'Área',d:'Na tua zona',e:'Entidade',p:'Centro IEFP',o:'Turma grátis',r:'Curso nas ilhas',i:'Ensino superior',s:'Curso superior',g:'Escola ou centro'},P={q:'qualificacao',f:'ufcd',c:'uc',a:'area',e:'entidade',p:'iefp',o:'oferta',r:'oferta',i:'instituicao',g:'oferta-formativa/e'},O='daoqipsgrefc';
 const href=x=>x.k==='d'?`/area/${x.id}/`:`/${x.k==='s'?'curso':P[x.k]}/${encodeURIComponent(x.id)}/`;
 const alt=w=>SIN[w]||[w];
 const has=(x,w)=>alt(w).some(a=>x.n.includes(a)||x.g.includes(' '+a));
