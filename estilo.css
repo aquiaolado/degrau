@@ -461,6 +461,47 @@ main[data-ct=prof] .group .list>.row .code{font-size:12px;font-weight:700;backgr
 @media(max-width:600px){.esc-p{gap:2px}.esc-p li{font-size:.7em;padding:6px 2px}}
 .res-partilha{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0}
 /*/novidades*/
+/*crescer3*/
+.da{grid-column:1/-1;margin:28px 0 8px}
+.da-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.da-c{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.da-c:nth-child(1){border-top:4px solid var(--navy)}.da-c:nth-child(2){border-top:4px solid var(--yellow)}
+.da-c:nth-child(3){border-top:4px solid var(--link)}.da-c:nth-child(4){border-top:4px solid #5b8c51}
+.da-c h3{margin:0 0 6px}.da-c p{margin:6px 0}.da-c ul{margin:6px 0;padding-left:18px}.da-c li{margin:3px 0;line-height:1.35}
+.da-esc{margin-top:14px}
+.qnq{list-style:none;margin:10px 0 4px;padding:0;display:flex;align-items:flex-end;gap:4px}
+.qnq li{flex:1 1 0;min-width:0;overflow-wrap:anywhere;hyphens:auto;border-radius:8px 8px 0 0;background:var(--chip);padding:6px 4px;font-size:.8em;line-height:1.2;text-align:center;min-height:calc(30px + var(--k)*7px);display:flex;flex-direction:column;justify-content:flex-end;color:var(--muted)}
+.qnq .qn{font:700 1.15em var(--display);color:var(--fg)}
+.qnq li small{display:block;font-size:.9em}
+.qnq li.feito{background:var(--soft)}
+.qnq li.aqui{background:var(--yellow);color:#18263b}.qnq li.aqui .qn{color:#18263b}
+.qnq li.prox{outline:2px dashed var(--yellow);outline-offset:-2px;background:var(--surface)}
+@media(max-width:600px){.qnq{gap:2px}.qnq li{font-size:.66em;padding:5px 1px}}
+.ac-aviso{background:var(--surface);border-left:4px solid var(--yellow);padding:10px 14px;border-radius:8px}
+.ac-faixas{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.ac-faixas a,.ac-faixas b{padding:4px 10px;border-radius:99px;background:var(--chip)}
+.ac-faixas b{background:var(--yellow);color:#18263b}
+.ac-lista{border:1px solid var(--line);border-radius:12px;overflow:hidden;margin:12px 0}
+.ac-r{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:10px;align-items:center;padding:9px 14px;border-bottom:1px solid var(--line);color:var(--fg);background:var(--surface)}
+.ac-r:last-child{border-bottom:0}.ac-r:hover{background:var(--soft);text-decoration:none}
+.ac-n{font:700 1.05em var(--display);font-variant-numeric:tabular-nums}.ac-n small{font:400 .75em var(--body);color:var(--muted)}
+.ac-k{display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+@media(max-width:600px){.ac-r{grid-template-columns:50px minmax(0,1fr);gap:8px;padding:8px 10px}.ac-k{grid-column:2;justify-content:flex-start}}
+.ac-c h3{text-transform:none;letter-spacing:0}
+.ac-ex{display:block;color:var(--muted);font-size:.85em;line-height:1.35}
+.ac-cols{columns:3 220px;padding-left:18px}.ac-cols li{break-inside:avoid;margin:2px 0}.ac-cols small{color:var(--muted)}
+.ac-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;align-items:start}
+.ac-c h3{margin:0 0 4px;font-size:1.02em}.ac-c ul{margin:4px 0;padding-left:18px}.ac-c p{margin:6px 0}
+.ac-f{display:grid;gap:12px}.ac-f label{display:grid;gap:3px;font-weight:600}
+.ac-f input,.ac-f select{font:inherit;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg)}
+.ac-f fieldset{border:0;padding:0;margin:0}.ac-f legend{font-weight:600;margin-bottom:6px}
+.ac-pv{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.ac-pv label{font-weight:400;font-size:.9em}
+.ac-filt{display:flex;gap:12px;flex-wrap:wrap;align-items:end}.ac-filt label{flex:1 1 180px}
+.ac-f .ac-ch{display:flex;gap:6px;align-items:center;flex:0 0 auto;font-weight:400}
+.ac-busca{display:grid;gap:4px;max-width:420px;font-weight:600}.ac-busca input{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg)}
+.ac-res-h{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;margin-top:20px}
+.ac-lig{font-weight:600}
+/*/crescer3*/
 /*crescer*/
 .prox{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:28px 0 8px;grid-column:1/-1}
 .prox-c{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
