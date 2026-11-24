@@ -443,6 +443,24 @@ main[data-ct=prof] .group .list>.row .code{font-size:12px;font-weight:700;backgr
 .eco .eco-sim{background:color-mix(in srgb,#18263b 7%,var(--surface))}.eco .eco-set{background:var(--navy)}
 .eco .eco-ok{background:color-mix(in srgb,#18263b 7%,var(--surface))}.eco .eco-ok .eco-k{color:#33425a}.eco .eco-ok li::before{color:#18263b}
 /* fim composição */
+/*novidades*/
+.nov-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;align-items:start}
+.nov-g h3{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.nov-ed{margin:28px 0}.nov-resumo{font-size:1.05em}
+.nov-pz ul{margin:6px 0 12px}.nov-pz small{color:var(--muted);margin-left:6px}
+.pz-topo{background:var(--navy);color:#fff;font-size:.93em}
+.pz-topo .wrap{display:flex;gap:10px;align-items:center;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.pz-topo a{color:#fff;font-weight:600}.pz-topo b{color:var(--yellow)}
+.pz-topo button{margin-left:auto;background:none;border:0;color:#c9d3e3;font:inherit;cursor:pointer;padding:2px 6px}
+.esc-p{list-style:none;margin:12px 0;padding:0;display:flex;align-items:flex-end;gap:4px;overflow-x:auto}
+.esc-p li{flex:1 1 0;min-width:0;hyphens:auto;overflow-wrap:break-word;border-radius:8px 8px 0 0;background:var(--chip);padding:8px 6px;font-size:.82em;line-height:1.2;text-align:center;min-height:calc(40px + var(--k)*12px);display:flex;flex-direction:column;justify-content:flex-end}
+.esc-p li small{display:block;color:var(--muted);font-size:.85em}
+.esc-p li.feito{background:#dbe7d3}.esc-p li.aqui{background:var(--yellow);color:#18263b;font-weight:700}
+.esc-p li.prox{outline:2px dashed var(--yellow);background:var(--surface)}
+.esc-p li.prox a{font-weight:700}
+@media(max-width:600px){.esc-p{gap:2px}.esc-p li{font-size:.7em;padding:6px 2px}}
+.res-partilha{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0}
+/*/novidades*/
 /*crescer*/
 .prox{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:28px 0 8px;grid-column:1/-1}
 .prox-c{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}

@@ -34,7 +34,7 @@ $sz = 58; $ls = linhas($t, $bold, $sz, 1000);
 if (count($ls) > 3) { $sz = 46; $ls = linhas($t, $bold, $sz, 1020); }
 $ls = array_slice($ls, 0, 4);
 foreach ($ls as $l) { $y += (int)($sz * 1.3); imagettftext($im, $sz, 0, 80, $y, $branco, $bold, $l); }
-if ($s !== '') { $y += 30; foreach (array_slice(linhas($s, $med, 26, 820), 0, 2) as $l) { $y += 40; if ($y > 560) break; imagettftext($im, 26, 0, 80, $y, $suave, $med, $l); } }
+if ($s !== '') { $y += 30; foreach (array_slice(linhas($s, $med, 26, 820), 0, 2) as $l) { $y += 40; if ($y > 545) break; imagettftext($im, 26, 0, 80, $y, $suave, $med, $l); } }
 imagettftext($im, 24, 0, 80, 585, $suave, $med, 'degrau.eu · Um passo para o futuro');
 ob_start(); imagepng($im, null, 8); $png = ob_get_clean();
 if ($cache) @file_put_contents($cache, $png);
