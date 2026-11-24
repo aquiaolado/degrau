@@ -71,3 +71,25 @@ function av_pagina(string $titulo, string $html): void {
        . "<header><div class=\"wrap\"><a class=\"brand\" href=\"/\"><img src=\"/marca-branco.svg\" alt=\"Degrau\" width=\"149\" height=\"46\"><small>Um passo para o futuro</small></a></div></header>"
        . "<main><div class=\"wrap\"><div class=\"hero\"><h1>$t</h1></div>$html<p class=\"hint\"><a href=\"/prazos/quadro/\">O teu quadro de prazos</a> · <a href=\"/privacidade/\">Privacidade</a></p></div></main></body></html>";
 }
+
+// 24/11 (lote 4): avisos de turmas novas. Dados públicos em /formacao/turmas.json (feitos por crescer4.py).
+function av_turmas(): array {
+    static $t = null;
+    if ($t === null) { $f = dirname(__DIR__) . '/formacao/turmas.json'; $t = file_exists($f) ? (json_decode((string)file_get_contents($f), true) ?: []) : []; $t += ['t' => [], 'conc' => [], 'areas' => []]; }
+    return $t;
+}
+/** Turmas que interessam a esta pessoa: filtros [concelho, área] e páginas seguidas. */
+function av_t_ids(array $r, array $T): array {
+    $f = $r['turmas'] ?? []; $s = array_flip($r['seg'] ?? []); $ids = [];
+    foreach ($T['t'] as $id => $t) {
+        $ok = false;
+        foreach ($f as [$c, $a]) if ($c === $t[1] && ($a === '' || $a === $t[2])) { $ok = true; break; }
+        if (!$ok && $s) foreach ($t[8] as $l) if (isset($s[$l])) { $ok = true; break; }
+        if ($ok) $ids[] = (string)$id;
+    }
+    return $ids;
+}
+function av_t_filtro(array $x, array $T): string {
+    [$c, $a] = $x; $n = $T['conc'][$c][0] ?? $c;
+    return $a !== '' ? ($T['areas'][$a][0] ?? $a) . " em $n" : "tudo em $n";
+}

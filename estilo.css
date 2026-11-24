@@ -502,6 +502,20 @@ main[data-ct=prof] .group .list>.row .code{font-size:12px;font-weight:700;backgr
 .ac-res-h{display:flex;gap:8px;align-items:baseline;flex-wrap:wrap;margin-top:20px}
 .ac-lig{font-weight:600}
 /*/crescer3*/
+/*crescer4*/
+.f4-as{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.f4-a{display:flex;flex-direction:column;gap:2px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg)}
+a.f4-a:hover{text-decoration:none;border-color:var(--navy);background:var(--soft)}.f4-a small{color:var(--muted)}
+.f4-x{border-top:4px solid var(--yellow)}.f4-k select{max-width:100%;margin:8px 0}.f4-lig{line-height:1.9}
+.f4-d{border:1px solid var(--line);border-radius:12px;background:var(--surface);margin:0 0 8px;padding:4px 12px}.f4-d summary{cursor:pointer;padding:8px 0}
+.f4-mais summary{cursor:pointer;margin:8px 0;color:var(--link)}
+.av4{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--yellow);border-radius:12px;padding:14px 18px;margin:20px 0}
+.av4 h2{margin-top:0}.av4-l{display:flex;gap:8px;flex-wrap:wrap}.av4-l input[type=email]{flex:1 1 220px;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg)}
+.av4 label{display:flex;gap:8px;align-items:flex-start;margin:6px 0;font-size:15px}.av4-msg{font-weight:600}
+.pe-in{width:100%;max-width:520px;font:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface);color:var(--fg)}
+.pe-cod{width:100%;font:13px/1.4 ui-monospace,Consolas,monospace;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--soft);color:var(--fg)}
+.pe-selos img{margin:0 10px 10px 0;vertical-align:middle}.pe-f{width:100%;max-width:480px;height:420px;border:0}
+/*/crescer4*/
 /*crescer*/
 .prox{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:28px 0 8px;grid-column:1/-1}
 .prox-c{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}

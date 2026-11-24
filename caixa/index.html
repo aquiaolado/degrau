@@ -1,0 +1,19 @@
+<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="degrau-solto" content="1"><title>Turmas no Degrau</title>
+<script data-goatcounter="https://degrau.goatcounter.com/count" data-goatcounter-settings='{"path":"/caixa/"}' async src="//gc.zgo.at/count.js"></script>
+<style>body{margin:0;font:15px/1.4 system-ui,-apple-system,"Segoe UI",Arial,sans-serif;color:#18263b;background:#fff}
+.cx{border:1px solid #e9e2d3;border-radius:12px;overflow:hidden}.cx h1{margin:0;padding:10px 14px;background:#18263b;color:#fff;font-size:16px;border-left:6px solid #f2b705}
+.cx a{color:#1f4f8f;text-decoration:none}.cx ul{list-style:none;margin:0;padding:0}.cx li{padding:9px 14px;border-top:1px solid #f1ead9}
+.cx li b{display:block;font-weight:600}.cx li small{color:#5d6270}.cx p{margin:0;padding:10px 14px;border-top:1px solid #e9e2d3;font-size:13px}
+@media (prefers-color-scheme:dark){body{background:#0f1724;color:#e8edf5}.cx{border-color:#26344b}.cx li{border-color:#26344b}.cx a{color:#8db8f2}.cx li small{color:#9aa6b8}}</style></head>
+<body><div class="cx"><h1 id="t">Turmas com início marcado</h1><ul id="l"><li>A carregar…</li></ul><p id="p"><a id="m" href="https://degrau.eu/formacao/" target="_blank" rel="noopener">Ver tudo no Degrau</a> · Um passo para o futuro</p></div>
+<script>(function(){var q=new URLSearchParams(location.search),c=q.get("c")||"",en=q.get("e")||"",n=Math.min(+q.get("n")||6,15);
+function esc(s){return String(s).replace(/[&<>"]/g,function(x){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[x]})}
+function dt(s){var p=String(s).split("/");return p.length==3?p[2]+p[1]+p[0]:"99999999"}
+fetch("/formacao/turmas.json").then(function(r){return r.json()}).then(function(j){var l=[],k,t,h=new Date().toISOString().slice(0,10).replace(/-/g,"");
+for(k in j.t){t=j.t[k];if((c&&t[1]!==c)||(en&&t[5]!==en))continue;if(t[3]&&dt(t[3])<h)continue;l.push([k,t])}
+l.sort(function(a,b){return dt(a[1][3])<dt(b[1][3])?-1:1});
+var nome=en?(j.centros[en]||""):(c&&j.conc[c]?j.conc[c][0]:"");document.getElementById("t").textContent=nome?"Turmas do IEFP: "+nome:"Turmas do IEFP com início marcado";
+var m=document.getElementById("m");m.href="https://degrau.eu"+(en?"/iefp/"+en+"/":(c?"/formacao/"+c+"/":"/formacao/"));
+document.getElementById("l").innerHTML=l.length?l.slice(0,n).map(function(x){var t=x[1];return'<li><a href="https://degrau.eu/oferta/'+esc(x[0])+'/" target="_blank" rel="noopener"><b>'+esc(t[0])+'</b></a><small>'+esc([t[6],t[4],t[3]?"início "+t[3]:""].filter(Boolean).join(" · "))+"</small></li>"}).join(""):"<li>De momento não há turmas com início marcado. Vê outras opções no Degrau.</li>"
+}).catch(function(){document.getElementById("l").innerHTML="<li>Não foi possível carregar agora.</li>"})})();</script></body></html>

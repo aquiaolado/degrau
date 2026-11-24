@@ -21,7 +21,7 @@ foreach ($s as $k => $r) {
     $tipo = null; $it = [];
     if (($r['resumo'] ?? '') !== $mes) {
         $tipo = 'resumo';
-        foreach ($r['prazos'] as $id) { $p = $P[$id] ?? null; if (!$p) continue;
+        foreach ($r['prazos'] ?? [] as $id) { $p = $P[$id] ?? null; if (!$p) continue;
             $lig = "\n   " . (isset($p['fonte']) ? $p['fonte'][0] : AV_SITE . '/prazos/#' . $id);
             if ($em($p, $m)) $it[] = '• ' . $p['titulo'] . ': ' . (!$em($p, $ant) ? "abre em $nm." : (!$em($p, $seg) ? "último mês, fecha em $nm." : 'está aberto este mês.')) . $lig;
             elseif (in_array($m, $p['preparar'] ?? [], true)) $it[] = '• ' . $p['titulo'] . ': prepara já, abre em ' . abre_em($p, $m) . '.' . $lig;
@@ -29,7 +29,7 @@ foreach ($s as $k => $r) {
         $assunto = "Os teus prazos em $nm"; $intro = "Olá!\n\nEm $nm, isto é o que se passa com os prazos que escolheste:";
     } elseif ($dia >= 15 && ($r['fecha'] ?? '') !== $mes) {
         $tipo = 'fecha';
-        foreach ($r['prazos'] as $id) { $p = $P[$id] ?? null; if ($p && $em($p, $m) && !$em($p, $seg))
+        foreach ($r['prazos'] ?? [] as $id) { $p = $P[$id] ?? null; if ($p && $em($p, $m) && !$em($p, $seg))
             $it[] = '• ' . $p['titulo'] . "\n   " . (isset($p['fonte']) ? $p['fonte'][0] : AV_SITE . '/prazos/#' . $id); }
         $assunto = 'Fecha este mês: não deixes passar'; $intro = "Olá!\n\nEstes prazos que escolheste costumam fechar no fim de $nm:";
     }
@@ -38,6 +38,27 @@ foreach ($s as $k => $r) {
     if ($it) $ok ? $enviados++ : $falhas++;
     if ($ok) av_mexer('subscritores', function ($d) use ($k, $tipo, $mes) { if (isset($d[$k])) $d[$k][$tipo] = $mes; return [$d, null]; });
 }
+// 24/11 (lote 4): avisos de turmas novas, no máximo um por semana (só quando há turmas que a pessoa ainda não viu)
+$T = av_turmas(); $sem = date('o-\\WW'); $tsem = 0;
+if ($T['t']) foreach (av_ler('subscritores') as $k => $r) {
+    if (empty($r['confirmado']) || (empty($r['turmas']) && empty($r['seg'])) || ($r['tsem'] ?? '') === $sem) continue;
+    if ($enviados >= AV_MAX_POR_DIA) break;
+    $ids = av_t_ids($r, $T); $novas = array_values(array_diff($ids, $r['tvistos'] ?? []));
+    $ok = true;
+    if ($novas) {
+        $it = [];
+        foreach (array_slice($novas, 0, 15) as $id) { $t = $T['t'][$id];
+            $it[] = '• ' . $t[0] . "\n   " . implode(' · ', array_filter([$t[6], $t[4], $t[3] ? 'início ' . $t[3] : ''])) . "\n   " . AV_SITE . "/oferta/$id/"; }
+        $mais = count($novas) > 15 ? "\n\n…e mais " . (count($novas) - 15) . '. Vê todas em ' . AV_SITE . '/formacao/' : '';
+        $n = count($novas);
+        $ok = av_email($r['email'], $n === 1 ? 'Há uma turma nova para ti' : "Há $n turmas novas para ti",
+            "Olá!\n\nO IEFP publicou " . ($n === 1 ? 'uma turma nova' : "$n turmas novas") . " que correspondem ao que escolheste:\n\n" . implode("\n\n", $it) . $mais
+            . "\n\nNão te inscreves diretamente: candidatas-te no portal do IEFP ou no teu centro de emprego, e o IEFP vê se cumpres as condições de cada turma.",
+            AV_SITE . '/avisos/sair.php?t=' . $r['sair']);
+        if ($ok) { $enviados++; $tsem++; } else $falhas++;
+    }
+    if ($ok) av_mexer('subscritores', function ($d) use ($k, $sem, $ids) { if (isset($d[$k])) { $d[$k]['tsem'] = $sem; $d[$k]['tvistos'] = $ids; } return [$d, null]; });
+}
 if ($limpos) av_mexer('subscritores', function ($d) { foreach ($d as $k => $r) if (!$r['confirmado'] && strtotime($r['criado']) < time() - 7 * 86400) unset($d[$k]); return [$d, null]; });
 $d = av_ler('subscritores');
-echo json_encode(['ok' => true, 'dia' => date('Y-m-d'), 'inscritos' => count(array_filter($d, fn($r) => $r['confirmado'])), 'por_confirmar' => count($d) - count(array_filter($d, fn($r) => $r['confirmado'])), 'enviados' => $enviados, 'falhas' => $falhas, 'apagados' => $limpos]);
+echo json_encode(['ok' => true, 'dia' => date('Y-m-d'), 'inscritos' => count(array_filter($d, fn($r) => $r['confirmado'])), 'por_confirmar' => count($d) - count(array_filter($d, fn($r) => $r['confirmado'])), 'enviados' => $enviados, 'turmas' => $tsem, 'falhas' => $falhas, 'apagados' => $limpos]);
