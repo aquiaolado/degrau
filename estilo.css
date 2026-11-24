@@ -536,6 +536,26 @@ a.f4-a:hover{text-decoration:none;border-color:var(--navy);background:var(--soft
 @media(max-width:600px){.es-dl{grid-template-columns:1fr}.es-dl dt{margin-top:6px}}
 /*/escolas*/
 /*noticias*/.nt-l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:10px}.nt-l li{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:10px 14px}.nt-l small{display:block;color:var(--muted);margin-top:4px}.nt-f{display:flex;flex-wrap:wrap;gap:6px}.nt-f button{font:inherit;font-size:14px;padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--fg);cursor:pointer}.nt-f button[aria-pressed=true]{background:var(--fg);color:var(--bg)}/*/noticias*/
+/*percursos*/
+.pc{grid-column:1/-1;margin:28px 0 8px}
+.pc-lead{font-size:1rem;color:var(--muted)}
+.pc-cam{list-style:none;padding:0;margin:14px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;counter-reset:pc}
+.pc-p{position:relative;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px 12px}
+.pc-p:nth-child(odd){border-top:4px solid var(--yellow)}.pc-p:nth-child(even){border-top:4px solid var(--link)}
+.pc-p h3{margin:4px 0 6px}.pc-p p{margin:4px 0;font-size:.93em}
+.pc-n{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--chip);font-weight:700;font-size:.85em}
+.pc-big{font-family:Outfit,Inter,sans-serif;font-size:1.9em!important;font-weight:700;line-height:1.1;margin:2px 0!important}
+.pc-bar{display:flex;height:14px;border-radius:7px;overflow:hidden;background:var(--soft);margin:8px 0 6px}
+.pc-bar span{display:block;height:100%}
+.pc-leg{list-style:none;padding:0;margin:0;font-size:.82em;display:grid;gap:2px}
+.pc-leg i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.pc-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:4px 0 8px}
+.pc-como,.pc-fica{background:var(--soft);border-radius:14px;padding:14px 16px}
+.pc-como ul,.pc-fica ul{margin:6px 0;padding-left:18px}.pc-como li,.pc-fica li{margin:4px 0}
+.pc-pf{display:flex;gap:8px;align-items:flex-start;font-weight:400;margin:6px 0}
+.pc-f .ac-filt{margin-top:12px}.pc-f select{display:block;width:100%;font:inherit;padding:7px 9px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--fg)}
+.pc-res{margin:16px 0 8px}
+/*/percursos*/
 /*crescer*/
 .prox{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:28px 0 8px;grid-column:1/-1}
 .prox-c{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
