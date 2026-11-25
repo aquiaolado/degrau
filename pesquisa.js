@@ -23,7 +23,9 @@ cabeleireira:['cabeleireir'],barbeiro:['barbeiro','cabeleireir'],online:['distan
 psicologo:['psicologia'],psicologa:['psicologia'],advogado:['direito'],medico:['medicina'],professor:['educacao','ensino'],engenheiro:['engenharia']};
 const STOP=new Set(['de','da','do','das','dos','e','em','no','na','nos','nas','a','o','as','os','para','com','um','uma','curso','cursos','formacao','perto','quero','tirar','fazer']);
 // Atalhos para os guias: aparecem primeiro quando a pesquisa é sobre uma situação
-const GUIAS=[[['9 ano','9o ano','10 ano','10o ano','estou no 9','depois do 9','secundario','que via','vias do secundario','cientifico humanistico','cientifico humanisticos','ciencias e tecnologias','linguas e humanidades','socioeconomicas'],'Estou no 9.º ano: que via escolher no secundário','/vias-depois-do-9-ano/',1],
+const GUIAS=[[['meu filho','minha filha','o filho','a filha','educando','encarregado de educacao','encarregada de educacao','sou pai','sou mae','pais de'],'O meu filho está no 9.º ano: e agora?','/guia/filho-9-ano/',1],
+[['psicologo escolar','psicologa escolar','spo','quem orienta','orientador','orientadora','tecnico qualifica','tecnica qualifica','gip','material para','sessao de orientacao','kit'],'Material para quem orienta (SPO, Qualifica, GIP, IEFP)','/profissionais/',1],
+[['9 ano','9o ano','10 ano','10o ano','estou no 9','depois do 9','secundario','que via','vias do secundario','cientifico humanistico','cientifico humanisticos','ciencias e tecnologias','linguas e humanidades','socioeconomicas'],'Estou no 9.º ano: que via escolher no secundário','/vias-depois-do-9-ano/',1],
 [['escolas secundarias','escola secundaria','escolas basicas','escola basica','agrupamento de escolas','infoescolas','escolas perto','escola perto'],'Escolas básicas e secundárias perto de ti','/escolas/',0],
 [['cursos profissionais','curso profissional','escolas profissionais','escola profissional'],'Escolas e cursos profissionais por concelho','/escolas-profissionais/',1],
 [['exames nacionais','provas de ingresso','que exames','exame nacional'],'Que exames preciso para o curso que quero','/que-exames-preciso/',1],
