@@ -22,25 +22,46 @@ function perfil(){var p={},c=ler("degrau-caderneta",{}),e=c.esc;
  var t=(document.querySelector("[data-tipo]")||{dataset:{}}).dataset.tipo;if(K[t])p[K[t]]=(p[K[t]]||0)+2;
  return p}
 
-/* ---------- 14. Prazo no topo ---------- */
+/* ---------- 14. Prazo no topo ----------
+   25 Nov 2026: o prazo segue o público da página (3.º ciclo, secundário/superior, adultos, desemprego, entidades).
+   Nas páginas sem público próprio usa o perfil deste aparelho. Se nada de datado servir, mostra o que está aberto todo o ano. */
 function ateMes(m,x){var k=x;for(var i=0;i<11;i++){var n=k%12+1;if(m.indexOf(n)<0)break;k=n}return k}
 function dias(d){return Math.ceil((new Date(d+"T23:59:59")-agora)/864e5)}
 var SEM_TOPO=/^\/(privacidade|aviso-legal|avisos|404)/;
+var PUBS=[
+ [/^\/(ciclos\/(1-e-2-ciclo|3-ciclo)|vias-depois-do-9-ano|cursos-profissionais|escolas-profissionais|escolas?|percursos|guia\/(escolaridade|filho-9-ano|escolher-estudos|curso-obrigatorio|matriculas-ase))(\/|$)/,"escola"],
+ [/^\/(ciclos\/(secundario|superior)|superior|curso|instituicao|candidaturas|bolsas|media-do-secundario|notas-de-entrada|que-cursos-da-a-minha-media|que-exames-preciso|ranking|estudar-no-estrangeiro|guia\/(acessos-especiais|mudar-de-curso))(\/|$)/,"superior"],
+ [/^\/(ciclos\/(adultos|aprender-mais)|oferta-formativa\/adultos|centros?-qualifica|qualificacao|ufcd|uc|universidades-seniores|cursos-livres|guia\/(rvcc|mudar-de-carreira|profissional-superior|aprender-por-gosto|cheguei-a-portugal|direitos-formacao))(\/|$)/,"adultos"],
+ [/^\/(iefp|formacao|entidades?|estagios-e-emprego|guia\/desempregado)(\/|$)/,"desemprego"],
+ [/^\/(para-entidades|selo|caixa|guia\/(empresas|entidades-formadoras))(\/|$)/,"empresas"]];
+var PUB=null;PUBS.some(function(x){if(x[0].test(path)){PUB=x[1];return true}});
+/* Peso de cada prazo para cada público (por omissão, 1 para o público do prazo). Maiores de 23 é para adultos, não para quem está no 12.º ano. */
+var PESO={"maiores-23":{adultos:1,superior:.4,desemprego:.6},"voltar-escola":{adultos:1,desemprego:.6},"iefp-turmas":{desemprego:1,adultos:.7},
+ "concursos-especiais":{superior:1,adultos:.5},"orientacao":{escola:1,adultos:1,desemprego:.5},"rvcc":{adultos:1,desemprego:.8},"iefp-inscricao":{desemprego:1},
+ "matricula-10":{escola:1},"empresas-plano":{empresas:1}};
+function peso(p,q){var w=PESO[p.id];return w?(w[q]||0):(p.q===q?1:0)}
 if(!SEM_TOPO.test(path))fetch("/prazos/agora.json").then(function(r){return r.json()}).then(function(D){
- var hoje=new Date(),m=hoje.getMonth()+1,chave=hoje.getFullYear()*100+m,fech=ler("degrau-pz-fechado",{}),P=perfil();
- var L=D.prazos.filter(function(p){return !p.s&&fech[p.id]!==chave}),melhor=null;
- L.forEach(function(p){var aberto=p.m.indexOf(m)>=0,seg=m%12+1,abre=!aberto&&p.m.indexOf(seg)>=0;
-  if(p.fecha&&dias(p.fecha)<0)aberto=false;
-  if(!aberto&&!abre)return;
-  var fim=aberto?ateMes(p.m,m):0,falta=aberto?((fim-m+12)%12):1;
-  var sc=(P[p.q]||0)*10+(aberto?5:0)-falta;if(!melhor||sc>melhor.sc)melhor={p:p,sc:sc,aberto:aberto,fim:fim,falta:falta}});
+ var hoje=new Date(),m=hoje.getMonth()+1,seg=m%12+1,chave=hoje.getFullYear()*100+m,fech=ler("degrau-pz-fechado",{}),P=perfil();
+ var temPerfil=Object.keys(P).length>0,melhor=null;
+ function rel(p){if(PUB)return peso(p,PUB)*100;var r=0;Object.keys(P).forEach(function(q){r+=peso(p,q)*P[q]*10});return temPerfil?r:1}
+ D.prazos.forEach(function(p){if(fech[p.id]===chave)return;var r=rel(p);if(r<=0)return;var st,fim=0,falta=0;
+  if(p.s){st="sempre"}
+  else{var aberto=p.m.indexOf(m)>=0;if(p.fecha&&dias(p.fecha)<0)aberto=false;
+   if(aberto){st="aberto";fim=ateMes(p.m,m);falta=(fim-m+12)%12}
+   else if(p.m.indexOf(seg)>=0){st="abre";falta=1}
+   else if((p.p||[]).indexOf(m)>=0){st="preparar";for(var k=1;k<12;k++){if(p.m.indexOf((m+k-1)%12+1)>=0){fim=(m+k-1)%12+1;break}}falta=k}
+   else return}
+  var sc=r+({aberto:6,abre:4,preparar:2,sempre:1})[st]-falta*.3;
+  if(!melhor||sc>melhor.sc)melhor={p:p,sc:sc,st:st,fim:fim,falta:falta}});
  if(!melhor)return;
  var p=melhor.p,txt;
- if(melhor.aberto){var d=p.fecha?dias(p.fecha):null;
+ if(melhor.st==="aberto"){var d=p.fecha?dias(p.fecha):null;
   txt='<b>'+(d!=null?(d<=1?"Último dia":"Faltam "+d+" dias"):(melhor.falta===0?"Últimas semanas":"A decorrer"))+'</b> '+esc(p.t)+(d!=null?"":(melhor.falta===0?" · normalmente até ao fim de "+MES[melhor.fim-1]:" · normalmente até "+MES[melhor.fim-1]))}
- else{var d2=p.abre?dias(p.abre):null;txt='<b>'+(d2!=null&&d2>0?"Abre daqui a "+d2+" dias":"Abre em "+MES[m%12])+'</b> '+esc(p.t)}
+ else if(melhor.st==="abre"){var d2=p.abre?dias(p.abre):null;txt='<b>'+(d2!=null&&d2>0?"Abre daqui a "+d2+" dias":"Abre em "+MES[seg-1])+'</b> '+esc(p.t)}
+ else if(melhor.st==="preparar")txt='<b>Altura de preparar</b> '+esc(p.t)+' · abre normalmente em '+MES[melhor.fim-1];
+ else txt='<b>Aberto todo o ano</b> '+esc(p.t);
  var bar=document.createElement("div");bar.className="pz-topo";bar.setAttribute("role","note");
- bar.innerHTML='<div class="wrap"><span>⏳ '+txt+'</span> <a href="/prazos/#'+esc(p.id)+'" data-ev="prazo-topo">Ver datas e fonte</a><button type="button" aria-label="Esconder este aviso até ao próximo mês">×</button></div>';
+ bar.innerHTML='<div class="wrap"><span>⏳ '+txt+'</span> <a href="'+esc(melhor.st==="sempre"&&p.u?p.u:"/prazos/#"+p.id)+'" data-ev="prazo-topo">'+(melhor.st==="sempre"?"Saber como":"Ver datas e fonte")+'</a><button type="button" aria-label="Esconder este aviso até ao próximo mês">×</button></div>';
  bar.querySelector("button").onclick=function(){fech[p.id]=chave;gravar("degrau-pz-fechado",fech);bar.remove();ev("prazo-topo-fechar")};
  var h=document.querySelector("body>header");if(h)h.after(bar)}).catch(function(){});
 
