@@ -23,7 +23,12 @@ cabeleireira:['cabeleireir'],barbeiro:['barbeiro','cabeleireir'],online:['distan
 psicologo:['psicologia'],psicologa:['psicologia'],advogado:['direito'],medico:['medicina'],professor:['educacao','ensino'],engenheiro:['engenharia']};
 const STOP=new Set(['de','da','do','das','dos','e','em','no','na','nos','nas','a','o','as','os','para','com','um','uma','curso','cursos','formacao','perto','quero','tirar','fazer']);
 // Atalhos para os guias: aparecem primeiro quando a pesquisa é sobre uma situação
-const GUIAS=[[['12 ano','9 ano','12o','9o','secundario','escolaridade','rvcc','equivalencia','efa','acabar os estudos','acabar a escola'],'Quero o 9.º ou o 12.º ano','/guia/escolaridade/'],
+const GUIAS=[[['9 ano','9o ano','10 ano','10o ano','estou no 9','depois do 9','secundario','que via','vias do secundario','cientifico humanistico','cientifico humanisticos','ciencias e tecnologias','linguas e humanidades','socioeconomicas'],'Estou no 9.º ano: que via escolher no secundário','/vias-depois-do-9-ano/',1],
+[['escolas secundarias','escola secundaria','escolas basicas','escola basica','agrupamento de escolas','infoescolas','escolas perto','escola perto'],'Escolas básicas e secundárias perto de ti','/escolas/',0],
+[['cursos profissionais','curso profissional','escolas profissionais','escola profissional'],'Escolas e cursos profissionais por concelho','/escolas-profissionais/',1],
+[['exames nacionais','provas de ingresso','que exames','exame nacional'],'Que exames preciso para o curso que quero','/que-exames-preciso/',1],
+[['matricula','matriculas','portal das matriculas'],'Matrícula na escola e apoios (ASE)','/guia/matriculas-ase/',1],
+[['12 ano','9 ano','12o','9o','secundario','escolaridade','rvcc','equivalencia','efa','acabar os estudos','acabar a escola'],'Quero o 9.º ou o 12.º ano','/guia/escolaridade/'],
 [['desempregado','desemprego','subsidio de desemprego'],'Estou desempregado ou quero mudar de profissão','/guia/desempregado/'],
 [['depois do 9','depois do 12','curso profissional','cientifico','candidatura','exames nacionais','concurso nacional','provas de ingresso'],'Vou escolher o que estudar','/guia/escolher-estudos/'],
 [['orientacao','nao sei o que','vocacional','escolher curso','o que estudar','psicologo'],'Quero ajuda para escolher o meu caminho','/guia/orientacao/'],
@@ -65,7 +70,8 @@ const procura=(d,w,fs)=>d.filter(x=>fs.every(I=>I.f(x))&&w.every(p=>has(x,p))&&(
 async function run(){const v=norm(inp.value);if(v.length<2){box.hidden=true;return}
 const v0=' '+v+' ';let vq=v0;const it=[];
 INT.forEach(I=>{let m=false;I.k.forEach(k=>{if(vq.includes(' '+k+' ')){m=true;vq=vq.split(' '+k+' ').join(' ')}});if(m)it.push(I)});
-let w=vq.trim().split(' ').filter(p=>p&&!STOP.has(p));if(!w.length&&!it.length)w=v.split(' ');
+let tirou=false;GUIAS.forEach(g=>{if(g[3])g[0].forEach(k=>{if(vq.includes(' '+k+' ')){tirou=true;vq=vq.split(' '+k+' ').join(' ')}})});
+let w=vq.trim().split(' ').filter(p=>p&&!STOP.has(p));if(!w.length&&!it.length&&!tirou)w=v.split(' ');
 const d=await load();const fs=it.filter(I=>I.f);
 const vistos=new Set(),atalhos=[];
 it.flatMap(I=>I.a).concat(GUIAS.filter(g=>g[0].some(k=>v0.includes(k.length<4?' '+k:k))).map(g=>[g[1],g[2]])).forEach(a=>{if(!vistos.has(a[1])){vistos.add(a[1]);atalhos.push(a)}});

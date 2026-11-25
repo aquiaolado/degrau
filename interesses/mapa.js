@@ -237,6 +237,10 @@
     ['lic', 'Licenciatura', '3 a 4 anos numa universidade ou politécnico. Também há acesso para maiores de 23.'],
     ['mest', 'Mestrado', 'Depois da licenciatura, 1 a 2 anos.']
   ];
+  // 25 Nov 2026 (teste do aluno do 9.º ano): quem ainda está na escola vê primeiro o 10.º ano e o superior
+  var ESCOLA = false; try { ESCOLA = localStorage.getItem('dg-escola') === '1'; } catch (e) {}
+  var ORDEM_ESCOLA = ['n4', 'lic', 'ctesp', 'n5', 'mest', 'n2', 'ufcd', 'iefp'];
+  var N4_ESCOLA = 'No 10.º ano: estes são os cursos profissionais (3 anos, dão o 12.º ano e uma profissão). Toca num curso e vê as escolas que o têm. Se preferes seguir para a universidade, vê <a href="/vias-depois-do-9-ano/">as vias do secundário</a> e <a href="/que-exames-preciso/#secundario">que exames vais precisar</a>.';
   var pedido = 0;
   function abrirPainel(i) {
     var d = nos[i], meu = ++pedido;
@@ -251,15 +255,17 @@
       var nomeArea = areaFil ? d.areas.filter(function (a) { return a[0] === areaFil; })[0][1] : '';
       var h = '<h2>' + esc(d.n) + '</h2><p class="lead">' + esc(d.d) +
         (nomeArea ? ' A mostrar só a área <b>' + esc(nomeArea) + '</b>. <button type="button" class="link" id="tira-area">Ver todas</button>' : '') + '</p>';
+      h += '<p class="sou-esc"><label><input type="checkbox" id="sou-escola"' + (ESCOLA ? ' checked' : '') + '> Ainda estou na escola (até ao 12.º ano)</label></p>';
+      var GR = !ESCOLA ? DEGRAUS : ORDEM_ESCOLA.map(function (c) { var g = DEGRAUS.filter(function (x) { return x[0] === c; })[0]; return c === 'n4' ? [g[0], 'No 10.º ano: curso profissional', N4_ESCOLA] : g; });
       h += '<ol class="escada" aria-label="Degraus de formação">';
       var maxc = 1; DEGRAUS.forEach(function (g) { maxc = Math.max(maxc, lista[g[0]].length); });
-      DEGRAUS.forEach(function (g, k) {
+      GR.forEach(function (g, k) {
         var n = lista[g[0]].length;
         var m = palavras.length ? lista[g[0]].filter(function (it) { return bate(it[0]); }).length : 0;
         h += '<li style="--k:' + k + '"><a href="#d-' + g[0] + '"' + (n ? '' : ' aria-disabled="true"') + '><b>' + n + (m ? ' <i>' + m + '</i>' : '') + '</b><span>' + g[1] + '</span></a></li>';
       });
       h += '</ol>';
-      DEGRAUS.forEach(function (g, k) {
+      GR.forEach(function (g, k) {
         var it = lista[g[0]];
         if (!it.length) return;
         if (palavras.length) it = it.filter(function (a) { return bate(a[0]); }).concat(it.filter(function (a) { return !bate(a[0]); }));
@@ -271,6 +277,7 @@
       if (g0(lista)) h += '<p class="vazio">Ainda não temos cursos nesta área.</p>';
       painel.innerHTML = h;
       var ta = document.getElementById('tira-area'); if (ta) ta.onclick = function () { filtrarArea(areaFil); };
+      var se = document.getElementById('sou-escola'); if (se) se.onchange = function () { ESCOLA = se.checked; try { localStorage.setItem('dg-escola', ESCOLA ? '1' : '0'); } catch (e) {} abrirPainel(i); };
       painel.querySelectorAll('.mais').forEach(function (b) {
         b.onclick = function () {
           var esc8 = painel.querySelectorAll('ul[data-k="' + b.dataset.k + '"] li[hidden]');
