@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT
 UID:dias-abertos-abre-2@degrau.eu
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 RRULE:FREQ=YEARLY
@@ -29,7 +29,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:exames-inscricao-abre-2@degrau.eu
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 RRULE:FREQ=YEARLY
@@ -52,10 +52,10 @@ TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:exames-inscricao-preparar-1@degrau.eu
-DTSTAMP:20261124T000000Z
-DTSTART;VALUE=DATE:20270101
-DTEND;VALUE=DATE:20270102
+UID:exames-inscricao-preparar-11@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
 RRULE:FREQ=YEARLY
 SUMMARY:Prepara já: Inscrição nos exames nacionais
 DESCRIPTION:Abre em breve. É altura de preparar. Para entrar no superior 
@@ -77,7 +77,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:exames-realizacao-abre-6@degrau.eu
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 RRULE:FREQ=YEARLY
@@ -98,7 +98,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cna-1-abre-7@degrau.eu
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 RRULE:FREQ=YEARLY
@@ -121,7 +121,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cna-1-preparar-5@degrau.eu
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 RRULE:FREQ=YEARLY
@@ -144,18 +144,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cna-2-abre-8@degrau.eu
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 RRULE:FREQ=YEARLY
 SUMMARY:Abre: Concurso nacional de acesso: 2.ª fase
 DESCRIPTION:Normalmente aberto de agosto a setembro. Para quem não entrou
-  na 1.ª fase\, não concorreu ou quer tentar outro curso. Candidaturas n
- o fim de agosto e início de setembro\, com as vagas que sobraram e as no
- tas da 2.ª fase de exames.\n\nAs datas exatas mudam todos os anos: confi
- rma sempre na página oficial.\nDGES: calendário do concurso nacional: h
- ttps://www.dges.gov.pt/pt/pagina/calendario-concurso-nacional-de-acesso-0
- \n\nTodos os prazos: https://degrau.eu/prazos/#cna-2
+  na 1.ª fase\, não concorreu ou quer tentar outro curso. Candidaturas a
+  seguir aos resultados da 1.ª fase\, com as vagas que sobraram e as nota
+ s da 2.ª fase de exames (em 2026 foi de 24 de agosto a 20 de setembro\, 
+ com resultados no fim de setembro).\n\nAs datas exatas mudam todos os ano
+ s: confirma sempre na página oficial.\nDGES: calendário do concurso nac
+ ional: https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacional-de-
+ acesso-0\n\nTodos os prazos: https://degrau.eu/prazos/#cna-2
 URL:https://degrau.eu/prazos/#cna-2
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -166,18 +167,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cna-3-abre-9@degrau.eu
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 RRULE:FREQ=YEARLY
 SUMMARY:Abre: Concurso nacional de acesso: 3.ª fase
 DESCRIPTION:Normalmente aberto de setembro a outubro. A última oportunida
  de do ano\, com poucas vagas e em cursos que nem todas as instituições 
- abrem. Candidaturas no fim de setembro\, resultados no início de outubro
- .\n\nAs datas exatas mudam todos os anos: confirma sempre na página ofic
- ial.\nDGES: calendário do concurso nacional: https://www.dges.gov.pt/pt/
- pagina/calendario-concurso-nacional-de-acesso-0\n\nTodos os prazos: https
- ://degrau.eu/prazos/#cna-3
+ abrem. Candidaturas depois dos resultados da 2.ª fase (em 2026 foi de 10
+  a 12 de outubro\, com resultados a 18 de outubro).\n\nAs datas exatas mu
+ dam todos os anos: confirma sempre na página oficial.\nDGES: calendário
+  do concurso nacional: https://www.dges.gov.pt/pt/pagina/calendario-concu
+ rso-nacional-de-acesso-0\n\nTodos os prazos: https://degrau.eu/prazos/#cn
+ a-3
 URL:https://degrau.eu/prazos/#cna-3
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -188,7 +190,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bolsas-abre-6@degrau.eu
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 RRULE:FREQ=YEARLY
@@ -210,7 +212,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bolsas-preparar-5@degrau.eu
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 RRULE:FREQ=YEARLY

@@ -9,18 +9,19 @@ REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT
 UID:cna-3-abre-9@degrau.eu
-DTSTAMP:20261124T000000Z
+DTSTAMP:20261125T000000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 RRULE:FREQ=YEARLY
 SUMMARY:Abre: Concurso nacional de acesso: 3.ª fase
 DESCRIPTION:Normalmente aberto de setembro a outubro. A última oportunida
  de do ano\, com poucas vagas e em cursos que nem todas as instituições 
- abrem. Candidaturas no fim de setembro\, resultados no início de outubro
- .\n\nAs datas exatas mudam todos os anos: confirma sempre na página ofic
- ial.\nDGES: calendário do concurso nacional: https://www.dges.gov.pt/pt/
- pagina/calendario-concurso-nacional-de-acesso-0\n\nTodos os prazos: https
- ://degrau.eu/prazos/#cna-3
+ abrem. Candidaturas depois dos resultados da 2.ª fase (em 2026 foi de 10
+  a 12 de outubro\, com resultados a 18 de outubro).\n\nAs datas exatas mu
+ dam todos os anos: confirma sempre na página oficial.\nDGES: calendário
+  do concurso nacional: https://www.dges.gov.pt/pt/pagina/calendario-concu
+ rso-nacional-de-acesso-0\n\nTodos os prazos: https://degrau.eu/prazos/#cn
+ a-3
 URL:https://degrau.eu/prazos/#cna-3
 TRANSP:TRANSPARENT
 BEGIN:VALARM
