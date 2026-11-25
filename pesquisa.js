@@ -23,7 +23,9 @@ cabeleireira:['cabeleireir'],barbeiro:['barbeiro','cabeleireir'],online:['distan
 psicologo:['psicologia'],psicologa:['psicologia'],advogado:['direito'],medico:['medicina'],professor:['educacao','ensino'],engenheiro:['engenharia']};
 const STOP=new Set(['de','da','do','das','dos','e','em','no','na','nos','nas','a','o','as','os','para','com','um','uma','curso','cursos','formacao','perto','quero','tirar','fazer']);
 // Atalhos para os guias: aparecem primeiro quando a pesquisa é sobre uma situação
-const GUIAS=[[['mudar de curso','mudanca de curso','mudanca de par','mudar de faculdade','mudar de universidade','transferencia','reingresso','voltar ao curso','trocar de curso'],'Mudar de curso ou de instituição no superior','/guia/mudar-de-curso/',1],
+const GUIAS=[[[' media ',' medias '],'Calcula a tua média do secundário','/media-do-secundario/'],
+[[' media ',' medias '],'Que cursos dá a minha média','/que-cursos-da-a-minha-media/'],
+[['mudar de curso','mudanca de curso','mudanca de par','mudar de faculdade','mudar de universidade','transferencia','reingresso','voltar ao curso','trocar de curso'],'Mudar de curso ou de instituição no superior','/guia/mudar-de-curso/',1],
 [['mudar de carreira','mudar de profissao','mudar de area','reconversao','reconversao profissional','nova carreira','mudar de vida','segunda licenciatura','outra licenciatura','estudar e trabalhar'],'Quero mudar de carreira (tenho emprego)','/guia/mudar-de-carreira/',1],
 [['pos graduacao','pos graduacoes','posgraduacao','especializacao','microcredencial','microcredenciais'],'Pós-graduações e microcredenciais das universidades e politécnicos','/cursos-livres/',1],
 [['cadeiras isoladas','cadeira isolada','unidades curriculares isoladas','uc isoladas','creditacao'],'Cadeiras isoladas e creditação no superior','/guia/mudar-de-curso/#isoladas',1],
@@ -104,7 +106,7 @@ const vistos=new Set(),atalhos=[];
 it.flatMap(I=>I.a).concat(GUIAS.filter(g=>g[0].some(k=>v0.includes(k.length<4?' '+k:k))).map(g=>[g[1],g[2]])).forEach(a=>{if(!vistos.has(a[1])){vistos.add(a[1]);atalhos.push(a)}});
 let html=atalhos.slice(0,3).map(a=>`<a class="guia" href="${a[1]}"><span class="k">Atalho</span><span>${esc(a[0])}</span></a>`).join('');
 if(!w.length){const ex=it.find(I=>I.ex);if(ex)html+=`<a class="vazio"><span>Diz também o tema, por exemplo “${esc(ex.ex)}”.</span></a>`}
-else{let hits=procura(d,w,fs);
+else{let hits=procura(d,w,fs);if(hits.some(x=>x.k==='s'))html+=`<a class="guia" href="/superior/?procura=${encodeURIComponent(w.join(' '))}#procurar-curso"><span class="k">Superior</span><span>Todas as escolas com «${esc(w.join(' '))}»</span></a>`;
 if(!hits.length&&fs.length){hits=procura(d,w,[]);if(hits.length)html+=`<a class="vazio"><span>Agora não há nada ${esc(fs.map(I=>I.n).join(', '))} sobre isto. Mostramos tudo o que há sobre o tema.</span></a>`}
 html+=hits.length?hits.map(linha).join(''):(atalhos.length?'':'<a class="vazio"><span>Sem resultados. Experimenta uma palavra mais curta, como “cozinha”, ou o nome da tua cidade.</span></a>')}
 box.innerHTML=html;box.hidden=false}
