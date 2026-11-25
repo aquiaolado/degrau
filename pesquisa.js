@@ -23,7 +23,11 @@ cabeleireira:['cabeleireir'],barbeiro:['barbeiro','cabeleireir'],online:['distan
 psicologo:['psicologia'],psicologa:['psicologia'],advogado:['direito'],medico:['medicina'],professor:['educacao','ensino'],engenheiro:['engenharia']};
 const STOP=new Set(['de','da','do','das','dos','e','em','no','na','nos','nas','a','o','as','os','para','com','um','uma','curso','cursos','formacao','perto','quero','tirar','fazer']);
 // Atalhos para os guias: aparecem primeiro quando a pesquisa é sobre uma situação
-const GUIAS=[[['12 ano','12o ano','estou no 12','depois do 12','acabar o 12','entrar na universidade','entrar no superior','ir para a universidade','candidatura ao superior','candidatura ensino superior','candidatar me','candidatar-me','onde posso entrar','nota de candidatura','simulador','concurso nacional','cna'],'Estou no 12.º ano: simula a candidatura ao superior','/candidaturas/',1],
+const GUIAS=[[['ensino recorrente','recorrente','escola de adultos','escola para adultos','escola a noite','escola noturna','estudar a noite'],'Cursos para adultos perto de ti: EFA e ensino recorrente','/oferta-formativa/adultos/',1],
+[['novas oportunidades','acabar o 9','acabar o 12','tirar o 9','tirar o 12','completar o 9','completar o 12','fazer o 9','fazer o 12','9 ano adulto','12 ano adulto','12 ano adultos','9 ano adultos','faltam disciplinas','falta uma disciplina','faltam cadeiras','diploma do 12','diploma do 9','4 ano','6 ano','4o ano','6o ano','quarta classe','4a classe','alfabetizacao','nao sei ler','ler e escrever','analfabeto'],'Quero o 9.º ou o 12.º ano (mesmo adulto)','/guia/escolaridade/',1],
+[['trabalhador estudante','trabalhador-estudante','estatuto de trabalhador','horas de formacao','dispensa para exames'],'Os teus direitos na formação: 40 horas e trabalhador-estudante','/guia/direitos-formacao/',1],
+[['bolsa de formacao','subsidio de formacao','subsidio de alimentacao','subsidio de transporte','apoios a formacao'],'Bolsa e apoios na formação do IEFP','/guia/desempregado/',1],
+[['12 ano','12o ano','estou no 12','depois do 12','acabar o 12','entrar na universidade','entrar no superior','ir para a universidade','candidatura ao superior','candidatura ensino superior','candidatar me','candidatar-me','onde posso entrar','nota de candidatura','simulador','concurso nacional','cna'],'Estou no 12.º ano: simula a candidatura ao superior','/candidaturas/',1],
 [['media do secundario','minha media','calcular a media','calcula a media','media final','media de candidatura','que cursos da a minha media','media para entrar'],'Calcula a tua média do secundário','/media-do-secundario/',1],
 [['notas de entrada','nota de entrada','ultimo colocado','media de entrada','notas minimas','nota minima'],'Notas de entrada de todos os cursos','/notas-de-entrada/',1],
 [['bolsa','bolsas','bolsa de estudo','bolsas de estudo','propina','propinas','beon','sas','alojamento estudantil','residencia universitaria','residencias'],'Bolsa de estudo e propinas no ensino superior','/bolsas/',1],
@@ -55,7 +59,7 @@ const INT=[
 {n:'curtos',k:['curto','curtos','curta','curtas','rapido','rapidos','rapida','rapidas','curta duracao','poucas horas','25 horas','50 horas','modulo','modulos','modular'],f:x=>x.k==='f'||(x.k==='o'&&x.t.includes('curta')),
  a:[['Turmas curtas e grátis do IEFP perto de ti','/iefp/'],['O que é uma UFCD (módulo de 25 ou 50 horas)','/glossario/']],ex:'cursos curtos de informática'},
 {n:'à noite',k:['noite','a noite','pos laboral','pos laborais','depois do trabalho','fim do dia','final do dia','noturno','noturna','nocturno','nocturna'],f:x=>x.k==='o'&&x.t.includes('noite'),
- a:[['Turmas grátis do IEFP em horário pós-laboral','/iefp/']],ex:'cozinha à noite'},
+ a:[['Turmas grátis do IEFP em horário pós-laboral','/iefp/?h=pos'],['Cursos para adultos à noite perto de ti','/oferta-formativa/adultos/']],ex:'cozinha à noite'},
 {n:'de manhã',k:['manha','de manha','manhas'],f:x=>x.k==='o'&&x.t.includes('manha'),a:[['Turmas grátis do IEFP perto de ti','/iefp/']],ex:'inglês de manhã'},
 {n:'à tarde',k:['tarde','a tarde','de tarde','tardes'],f:x=>x.k==='o'&&x.t.includes('tarde'),a:[['Turmas grátis do IEFP perto de ti','/iefp/']],ex:'informática à tarde'},
 {n:'grátis',k:['gratis','gratuito','gratuita','gratuitos','gratuitas','de graca','sem pagar','sem custos'],f:x=>x.k==='o',
