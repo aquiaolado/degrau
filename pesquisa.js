@@ -23,7 +23,8 @@ cabeleireira:['cabeleireir'],barbeiro:['barbeiro','cabeleireir'],online:['distan
 psicologo:['psicologia'],psicologa:['psicologia'],advogado:['direito'],medico:['medicina'],professor:['educacao','ensino'],engenheiro:['engenharia']};
 const STOP=new Set(['de','da','do','das','dos','e','em','no','na','nos','nas','a','o','as','os','para','com','um','uma','curso','cursos','formacao','perto','quero','tirar','fazer']);
 // Atalhos para os guias: aparecem primeiro quando a pesquisa é sobre uma situação
-const GUIAS=[[[' media ',' medias '],'Calcula a tua média do secundário','/media-do-secundario/'],
+const GUIAS=[[['servico de emprego','servicos de emprego','centro de emprego','centros de emprego','inscrever no iefp','inscricao no iefp','iefp perto','fundo de desemprego'],'Serviço de emprego do teu concelho','/servicos-de-emprego/',1],
+[[' media ',' medias '],'Calcula a tua média do secundário','/media-do-secundario/'],
 [[' media ',' medias '],'Que cursos dá a minha média','/que-cursos-da-a-minha-media/'],
 [['mudar de curso','mudanca de curso','mudanca de par','mudar de faculdade','mudar de universidade','transferencia','reingresso','voltar ao curso','trocar de curso'],'Mudar de curso ou de instituição no superior','/guia/mudar-de-curso/',1],
 [['mudar de carreira','mudar de profissao','mudar de area','reconversao','reconversao profissional','nova carreira','mudar de vida','segunda licenciatura','outra licenciatura','estudar e trabalhar'],'Quero mudar de carreira (tenho emprego)','/guia/mudar-de-carreira/',1],
