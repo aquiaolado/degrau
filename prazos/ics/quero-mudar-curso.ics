@@ -1,0 +1,100 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Degrau//Prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Degrau: Mudar de curso ou de instituição
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:concursos-especiais-abre-6@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Concursos especiais e mudança de curso
+DESCRIPTION:Normalmente aberto de junho a setembro. Se já tens um CTeSP\,
+  um diploma de especialização tecnológica ou outro curso superior\, ou
+  se queres mudar de curso ou de instituição\, a candidatura é feita na
+  própria instituição\, em geral no verão. Os prazos são de cada esco
+ la: confirma-os na primavera.\n\nAs datas exatas mudam todos os anos: con
+ firma sempre na página oficial.\nDGES: Concursos especiais: https://www.
+ dges.gov.pt/pt/pagina/informacao-geral-especiais\n\nTodos os prazos: http
+ s://degrau.eu/prazos/#concursos-especiais
+URL:https://degrau.eu/prazos/#concursos-especiais
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Concursos especiais e mudança de curso
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:concursos-especiais-preparar-4@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Concursos especiais e mudança de curso
+DESCRIPTION:Abre em breve. É altura de preparar. Se já tens um CTeSP\, u
+ m diploma de especialização tecnológica ou outro curso superior\, ou s
+ e queres mudar de curso ou de instituição\, a candidatura é feita na p
+ rópria instituição\, em geral no verão. Os prazos são de cada escola
+ : confirma-os na primavera.\n\nAs datas exatas mudam todos os anos: confi
+ rma sempre na página oficial.\nDGES: Concursos especiais: https://www.dg
+ es.gov.pt/pt/pagina/informacao-geral-especiais\n\nTodos os prazos: https:
+ //degrau.eu/prazos/#concursos-especiais
+URL:https://degrau.eu/prazos/#concursos-especiais
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Concursos especiais e mudança de curso
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolsas-abre-6@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Bolsa de estudo do ensino superior
+DESCRIPTION:Normalmente aberto de junho a outubro. A candidatura à bolsa 
+ da IES abre no fim de junho e faz-se online. Pede-a logo\, mesmo antes d
+ e saberes onde entraste: quanto mais cedo\, mais cedo recebes. Também h
+ á complemento de alojamento para quem estuda longe de casa.\n\nAs datas 
+ exatas mudam todos os anos: confirma sempre na página oficial.\nDGES: Bo
+ lsas de estudo: https://iesuperior.pt/bolsas-de-estudo/\n\nTod
+ os os prazos: https://degrau.eu/prazos/#bolsas
+URL:https://degrau.eu/prazos/#bolsas
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Bolsa de estudo do ensino superior
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolsas-preparar-5@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Bolsa de estudo do ensino superior
+DESCRIPTION:Abre em breve. É altura de preparar. A candidatura à bolsa d
+ a IES abre no fim de junho e faz-se online. Pede-a logo\, mesmo antes de
+  saberes onde entraste: quanto mais cedo\, mais cedo recebes. Também há
+  complemento de alojamento para quem estuda longe de casa.\n\nAs datas ex
+ atas mudam todos os anos: confirma sempre na página oficial.\nDGES: Bols
+ as de estudo: https://iesuperior.pt/bolsas-de-estudo/\n\nTodos
+  os prazos: https://degrau.eu/prazos/#bolsas
+URL:https://degrau.eu/prazos/#bolsas
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Bolsa de estudo do ensino superior
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

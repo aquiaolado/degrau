@@ -1,0 +1,55 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Degrau//Prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Degrau: Tirar o 9.º ou o 12.º ano em adulto
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:voltar-escola-abre-9@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Voltar à escola em adulto (cursos EFA e ensino recorrente)
+DESCRIPTION:Normalmente aberto de setembro a outubro. A maior parte dos cu
+ rsos para adultos que dão o 9.º ou o 12.º ano começam em setembro e o
+ utubro. Fala com uma escola ou um Centro Qualifica no verão\, para teres
+  lugar quando as turmas abrirem.\n\nAs datas exatas mudam todos os anos: 
+ confirma sempre na página oficial.\nPrograma Qualifica: https://www.qual
+ ifica.gov.pt/\n\nTodos os prazos: https://degrau.eu/prazos/#voltar-escola
+URL:https://degrau.eu/guia/escolaridade/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Voltar à escola em adulto (cursos EFA e ensino recorren
+ te)
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:voltar-escola-preparar-6@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Voltar à escola em adulto (cursos EFA e ensino recor
+ rente)
+DESCRIPTION:Abre em breve. É altura de preparar. A maior parte dos cursos
+  para adultos que dão o 9.º ou o 12.º ano começam em setembro e outub
+ ro. Fala com uma escola ou um Centro Qualifica no verão\, para teres lug
+ ar quando as turmas abrirem.\n\nAs datas exatas mudam todos os anos: conf
+ irma sempre na página oficial.\nPrograma Qualifica: https://www.qualific
+ a.gov.pt/\n\nTodos os prazos: https://degrau.eu/prazos/#voltar-escola
+URL:https://degrau.eu/guia/escolaridade/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Voltar à escola em adulto (cursos EFA e ensino r
+ ecorrente)
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,10 @@
+# Avisos por email: só os pontos de entrada públicos; comum.php e dados nunca se servem
+<FilesMatch "^(comum\.php|.*\.(log|txt|md))$">
+Require all denied
+</FilesMatch>
+RedirectMatch 404 ^/avisos/dados/
+<IfModule mod_headers.c>
+Header set X-Robots-Tag "noindex"
+Header set Cache-Control "no-store"
+Header set CDN-Cache-Control "no-store"
+</IfModule>

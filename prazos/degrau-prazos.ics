@@ -1,0 +1,573 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Degrau//Prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Degrau: prazos do ano
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:maiores-23-abre-11@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Maiores de 23: inscrição nas provas de acesso
+DESCRIPTION:Normalmente aberto de novembro a março. Se tens 23 anos ou ma
+ is\, podes entrar numa licenciatura sem as condições normais de acesso\
+ , com as provas que cada universidade ou politécnico organiza. A maioria
+  abre inscrições entre novembro e março\, faz as provas na primavera e
+  as matrículas no verão. Cada instituição tem o seu calendário: vê 
+ já o da tua\, porque as inscrições fecham meses antes do ano letivo.\n
+ \nAs datas exatas mudam todos os anos: confirma sempre na página oficial
+ .\nDGES: Maiores de 23 anos: https://www.dges.gov.pt/pt/pagina/maiores-de
+ -23-anos\n\nTodos os prazos: https://degrau.eu/prazos/#maiores-23
+URL:https://degrau.eu/superior/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Maiores de 23: inscrição nas provas de acesso
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:maiores-23-preparar-9@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Maiores de 23: inscrição nas provas de acesso
+DESCRIPTION:Abre em breve. É altura de preparar. Se tens 23 anos ou mais\
+ , podes entrar numa licenciatura sem as condições normais de acesso\, c
+ om as provas que cada universidade ou politécnico organiza. A maioria ab
+ re inscrições entre novembro e março\, faz as provas na primavera e as
+  matrículas no verão. Cada instituição tem o seu calendário: vê já
+  o da tua\, porque as inscrições fecham meses antes do ano letivo.\n\nA
+ s datas exatas mudam todos os anos: confirma sempre na página oficial.\n
+ IES: Maiores de 23 anos: https://www.dges.gov.pt/pt/pagina/maiores-de-23
+ -anos\n\nTodos os prazos: https://degrau.eu/prazos/#maiores-23
+URL:https://degrau.eu/superior/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Maiores de 23: inscrição nas provas de acesso
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:dias-abertos-abre-2@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Dias abertos nas universidades e politécnicos
+DESCRIPTION:Normalmente aberto de fevereiro a abril. É a altura de visita
+ r as escolas\, falar com estudantes e ver os cursos por dentro. Cada inst
+ ituição anuncia as datas no seu site.\n\nAs datas exatas mudam todos os
+  anos: confirma sempre na página oficial.\n\nTodos os prazos: https://de
+ grau.eu/prazos/#dias-abertos
+URL:https://degrau.eu/superior/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Dias abertos nas universidades e politécnicos
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exames-inscricao-abre-2@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Inscrição nos exames nacionais
+DESCRIPTION:Normalmente aberto de fevereiro a março. Para entrar no super
+ ior pelo concurso nacional precisas dos exames que o curso pede como prov
+ as de ingresso. A inscrição é feita na escola\, em fevereiro ou março
+  (em 2026 foi de 6 a 19 de março). Também é para quem acabou o secund
+ ário há anos e quer candidatar-se agora: se falhares este prazo\, só n
+ o ano seguinte.\n\nAs datas exatas mudam todos os anos: confirma sempre n
+ a página oficial.\nDGES: Guia Geral de Exames: https://www.dges.gov.pt/p
+ t/pagina/guia-geral-de-exames\n\nTodos os prazos: https://degrau.eu/prazo
+ s/#exames-inscricao
+URL:https://degrau.eu/prazos/#exames-inscricao
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Inscrição nos exames nacionais
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exames-inscricao-preparar-11@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Inscrição nos exames nacionais
+DESCRIPTION:Abre em breve. É altura de preparar. Para entrar no superior 
+ pelo concurso nacional precisas dos exames que o curso pede como provas d
+ e ingresso. A inscrição é feita na escola\, em fevereiro ou março (em
+  2026 foi de 6 a 19 de março). Também é para quem acabou o secundário
+  há anos e quer candidatar-se agora: se falhares este prazo\, só no ano
+  seguinte.\n\nAs datas exatas mudam todos os anos: confirma sempre na pá
+ gina oficial.\nDGES: Guia Geral de Exames: https://www.dges.gov.pt/pt/pag
+ ina/guia-geral-de-exames\n\nTodos os prazos: https://degrau.eu/prazos/#ex
+ ames-inscricao
+URL:https://degrau.eu/prazos/#exames-inscricao
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Inscrição nos exames nacionais
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:matricula-10-abre-6@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Escolher o curso do 10.º ano e fazer a matrícula
+DESCRIPTION:Normalmente aberto de junho a julho. No 9.º ano\, escolhe na 
+ primavera entre um curso profissional e um científico-humanístico\, e a
+  escola onde o queres fazer. A matrícula no 10.º ano faz-se no Portal d
+ as Matrículas\, em julho\, depois de saírem as notas do 9.º ano (em 20
+ 26 foi de 15 a 22 de julho).\n\nAs datas exatas mudam todos os anos: conf
+ irma sempre na página oficial.\nPortal das Matrículas: https://portalda
+ smatriculas.edu.gov.pt/\n\nTodos os prazos: https://degrau.eu/prazos/#mat
+ ricula-10
+URL:https://degrau.eu/guia/escolher-estudos/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Escolher o curso do 10.º ano e fazer a matrícula
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:matricula-10-preparar-3@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Escolher o curso do 10.º ano e fazer a matrícula
+DESCRIPTION:Abre em breve. É altura de preparar. No 9.º ano\, escolhe na
+  primavera entre um curso profissional e um científico-humanístico\, e 
+ a escola onde o queres fazer. A matrícula no 10.º ano faz-se no Portal 
+ das Matrículas\, em julho\, depois de saírem as notas do 9.º ano (em 2
+ 026 foi de 15 a 22 de julho).\n\nAs datas exatas mudam todos os anos: con
+ firma sempre na página oficial.\nPortal das Matrículas: https://portald
+ asmatriculas.edu.gov.pt/\n\nTodos os prazos: https://degrau.eu/prazos/#ma
+ tricula-10
+URL:https://degrau.eu/guia/escolher-estudos/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Escolher o curso do 10.º ano e fazer a matrícul
+ a
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ctesp-abre-5@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Candidaturas aos CTeSP
+DESCRIPTION:Normalmente aberto de maio a outubro. Os cursos técnicos supe
+ riores profissionais (dois anos\, nos politécnicos) não passam pelo con
+ curso nacional: candidatas-te diretamente à escola. Muitas abrem a prime
+ ira fase em maio ou junho e fazem várias fases até outubro\, mas as vag
+ as acabam. Não precisas de exames nacionais.\n\nAs datas exatas mudam to
+ dos os anos: confirma sempre na página oficial.\n\nTodos os prazos: http
+ s://degrau.eu/prazos/#ctesp
+URL:https://degrau.eu/superior/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Candidaturas aos CTeSP
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ctesp-preparar-4@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Candidaturas aos CTeSP
+DESCRIPTION:Abre em breve. É altura de preparar. Os cursos técnicos supe
+ riores profissionais (dois anos\, nos politécnicos) não passam pelo con
+ curso nacional: candidatas-te diretamente à escola. Muitas abrem a prime
+ ira fase em maio ou junho e fazem várias fases até outubro\, mas as vag
+ as acabam. Não precisas de exames nacionais.\n\nAs datas exatas mudam to
+ dos os anos: confirma sempre na página oficial.\n\nTodos os prazos: http
+ s://degrau.eu/prazos/#ctesp
+URL:https://degrau.eu/superior/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Candidaturas aos CTeSP
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:exames-realizacao-abre-6@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Exames nacionais
+DESCRIPTION:Normalmente aberto de junho a julho. A 1.ª fase dos exames é
+  em junho e julho\, e a 2.ª fase em julho. As notas da 1.ª fase saem a 
+ tempo da candidatura ao superior.\n\nAs datas exatas mudam todos os anos:
+  confirma sempre na página oficial.\nDGES: Guia Geral de Exames: https:/
+ /www.dges.gov.pt/pt/pagina/guia-geral-de-exames\n\nTodos os prazos: https
+ ://degrau.eu/prazos/#exames-realizacao
+URL:https://degrau.eu/prazos/#exames-realizacao
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Exames nacionais
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolsas-abre-6@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Bolsa de estudo do ensino superior
+DESCRIPTION:Normalmente aberto de junho a outubro. A candidatura à bolsa 
+ da IES abre no fim de junho e faz-se online. Pede-a logo\, mesmo antes d
+ e saberes onde entraste: quanto mais cedo\, mais cedo recebes. Também h
+ á complemento de alojamento para quem estuda longe de casa.\n\nAs datas 
+ exatas mudam todos os anos: confirma sempre na página oficial.\nDGES: Bo
+ lsas de estudo: https://iesuperior.pt/bolsas-de-estudo/\n\nTod
+ os os prazos: https://degrau.eu/prazos/#bolsas
+URL:https://degrau.eu/prazos/#bolsas
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Bolsa de estudo do ensino superior
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:bolsas-preparar-5@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Bolsa de estudo do ensino superior
+DESCRIPTION:Abre em breve. É altura de preparar. A candidatura à bolsa d
+ a IES abre no fim de junho e faz-se online. Pede-a logo\, mesmo antes de
+  saberes onde entraste: quanto mais cedo\, mais cedo recebes. Também há
+  complemento de alojamento para quem estuda longe de casa.\n\nAs datas ex
+ atas mudam todos os anos: confirma sempre na página oficial.\nDGES: Bols
+ as de estudo: https://iesuperior.pt/bolsas-de-estudo/\n\nTodos
+  os prazos: https://degrau.eu/prazos/#bolsas
+URL:https://degrau.eu/prazos/#bolsas
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Bolsa de estudo do ensino superior
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:concursos-especiais-abre-6@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Concursos especiais e mudança de curso
+DESCRIPTION:Normalmente aberto de junho a setembro. Se já tens um CTeSP\,
+  um diploma de especialização tecnológica ou outro curso superior\, ou
+  se queres mudar de curso ou de instituição\, a candidatura é feita na
+  própria instituição\, em geral no verão. Os prazos são de cada esco
+ la: confirma-os na primavera.\n\nAs datas exatas mudam todos os anos: con
+ firma sempre na página oficial.\nDGES: Concursos especiais: https://www.
+ dges.gov.pt/pt/pagina/informacao-geral-especiais\n\nTodos os prazos: http
+ s://degrau.eu/prazos/#concursos-especiais
+URL:https://degrau.eu/prazos/#concursos-especiais
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Concursos especiais e mudança de curso
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:concursos-especiais-preparar-4@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Concursos especiais e mudança de curso
+DESCRIPTION:Abre em breve. É altura de preparar. Se já tens um CTeSP\, u
+ m diploma de especialização tecnológica ou outro curso superior\, ou s
+ e queres mudar de curso ou de instituição\, a candidatura é feita na p
+ rópria instituição\, em geral no verão. Os prazos são de cada escola
+ : confirma-os na primavera.\n\nAs datas exatas mudam todos os anos: confi
+ rma sempre na página oficial.\nDGES: Concursos especiais: https://www.dg
+ es.gov.pt/pt/pagina/informacao-geral-especiais\n\nTodos os prazos: https:
+ //degrau.eu/prazos/#concursos-especiais
+URL:https://degrau.eu/prazos/#concursos-especiais
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Concursos especiais e mudança de curso
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cna-1-abre-7@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Concurso nacional de acesso: 1.ª fase
+DESCRIPTION:Normalmente aberto de julho a agosto. A candidatura é online\
+ , do fim de julho ao início de agosto\, e os resultados saem no fim de a
+ gosto (em 2026\, a 23 de agosto). Antes disso pede a senha de candidatura
+  à IES e escolhe até seis pares de curso e instituição\, por ordem d
+ e preferência. É a fase com mais vagas.\n\nAs datas exatas mudam todos 
+ os anos: confirma sempre na página oficial.\nDGES: calendário do concur
+ so nacional: https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacion
+ al-de-acesso-0\n\nTodos os prazos: https://degrau.eu/prazos/#cna-1
+URL:https://degrau.eu/prazos/#cna-1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Concurso nacional de acesso: 1.ª fase
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cna-1-preparar-5@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Concurso nacional de acesso: 1.ª fase
+DESCRIPTION:Abre em breve. É altura de preparar. A candidatura é online\
+ , do fim de julho ao início de agosto\, e os resultados saem no fim de a
+ gosto (em 2026\, a 23 de agosto). Antes disso pede a senha de candidatura
+  à IES e escolhe até seis pares de curso e instituição\, por ordem d
+ e preferência. É a fase com mais vagas.\n\nAs datas exatas mudam todos 
+ os anos: confirma sempre na página oficial.\nDGES: calendário do concur
+ so nacional: https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacion
+ al-de-acesso-0\n\nTodos os prazos: https://degrau.eu/prazos/#cna-1
+URL:https://degrau.eu/prazos/#cna-1
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Concurso nacional de acesso: 1.ª fase
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cna-2-abre-8@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Concurso nacional de acesso: 2.ª fase
+DESCRIPTION:Normalmente aberto de agosto a setembro. Para quem não entrou
+  na 1.ª fase\, não concorreu ou quer tentar outro curso. Candidaturas a
+  seguir aos resultados da 1.ª fase\, com as vagas que sobraram e as nota
+ s da 2.ª fase de exames (em 2026 foi de 24 de agosto a 20 de setembro\, 
+ com resultados no fim de setembro).\n\nAs datas exatas mudam todos os ano
+ s: confirma sempre na página oficial.\nDGES: calendário do concurso nac
+ ional: https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacional-de-
+ acesso-0\n\nTodos os prazos: https://degrau.eu/prazos/#cna-2
+URL:https://degrau.eu/prazos/#cna-2
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Concurso nacional de acesso: 2.ª fase
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:cna-3-abre-9@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Concurso nacional de acesso: 3.ª fase
+DESCRIPTION:Normalmente aberto de setembro a outubro. A última oportunida
+ de do ano\, com poucas vagas e em cursos que nem todas as instituições 
+ abrem. Candidaturas depois dos resultados da 2.ª fase (em 2026 foi de 10
+  a 12 de outubro\, com resultados a 18 de outubro).\n\nAs datas exatas mu
+ dam todos os anos: confirma sempre na página oficial.\nDGES: calendário
+  do concurso nacional: https://www.dges.gov.pt/pt/pagina/calendario-concu
+ rso-nacional-de-acesso-0\n\nTodos os prazos: https://degrau.eu/prazos/#cn
+ a-3
+URL:https://degrau.eu/prazos/#cna-3
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Concurso nacional de acesso: 3.ª fase
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:voltar-escola-abre-9@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Voltar à escola em adulto (cursos EFA e ensino recorrente)
+DESCRIPTION:Normalmente aberto de setembro a outubro. A maior parte dos cu
+ rsos para adultos que dão o 9.º ou o 12.º ano começam em setembro e o
+ utubro. Fala com uma escola ou um Centro Qualifica no verão\, para teres
+  lugar quando as turmas abrirem.\n\nAs datas exatas mudam todos os anos: 
+ confirma sempre na página oficial.\nPrograma Qualifica: https://www.qual
+ ifica.gov.pt/\n\nTodos os prazos: https://degrau.eu/prazos/#voltar-escola
+URL:https://degrau.eu/guia/escolaridade/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Voltar à escola em adulto (cursos EFA e ensino recorren
+ te)
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:voltar-escola-preparar-6@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Voltar à escola em adulto (cursos EFA e ensino recor
+ rente)
+DESCRIPTION:Abre em breve. É altura de preparar. A maior parte dos cursos
+  para adultos que dão o 9.º ou o 12.º ano começam em setembro e outub
+ ro. Fala com uma escola ou um Centro Qualifica no verão\, para teres lug
+ ar quando as turmas abrirem.\n\nAs datas exatas mudam todos os anos: conf
+ irma sempre na página oficial.\nPrograma Qualifica: https://www.qualific
+ a.gov.pt/\n\nTodos os prazos: https://degrau.eu/prazos/#voltar-escola
+URL:https://degrau.eu/guia/escolaridade/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Voltar à escola em adulto (cursos EFA e ensino r
+ ecorrente)
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iefp-turmas-abre-9@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Turmas do IEFP a começar
+DESCRIPTION:Normalmente aberto de setembro a outubro. Muitas turmas gráti
+ s do IEFP arrancam em setembro e outubro\, e em janeiro e fevereiro. Vê 
+ já as que há perto de ti e fala com o teu centro de emprego um ou dois 
+ meses antes: as vagas preenchem-se antes de a turma começar.\n\nAs datas
+  exatas mudam todos os anos: confirma sempre na página oficial.\nIEFP On
+ line: https://iefponline.iefp.pt/\n\nTodos os prazos: https://degrau.eu/p
+ razos/#iefp-turmas
+URL:https://degrau.eu/iefp/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Turmas do IEFP a começar
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iefp-turmas-abre-1@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Turmas do IEFP a começar
+DESCRIPTION:Normalmente aberto de janeiro a fevereiro. Muitas turmas grát
+ is do IEFP arrancam em setembro e outubro\, e em janeiro e fevereiro. Vê
+  já as que há perto de ti e fala com o teu centro de emprego um ou dois
+  meses antes: as vagas preenchem-se antes de a turma começar.\n\nAs data
+ s exatas mudam todos os anos: confirma sempre na página oficial.\nIEFP O
+ nline: https://iefponline.iefp.pt/\n\nTodos os prazos: https://degrau.eu/
+ prazos/#iefp-turmas
+URL:https://degrau.eu/iefp/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Turmas do IEFP a começar
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iefp-turmas-preparar-7@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270702
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Turmas do IEFP a começar
+DESCRIPTION:Abre em breve. É altura de preparar. Muitas turmas grátis do
+  IEFP arrancam em setembro e outubro\, e em janeiro e fevereiro. Vê já 
+ as que há perto de ti e fala com o teu centro de emprego um ou dois mese
+ s antes: as vagas preenchem-se antes de a turma começar.\n\nAs datas exa
+ tas mudam todos os anos: confirma sempre na página oficial.\nIEFP Online
+ : https://iefponline.iefp.pt/\n\nTodos os prazos: https://degrau.eu/prazo
+ s/#iefp-turmas
+URL:https://degrau.eu/iefp/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Turmas do IEFP a começar
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:iefp-turmas-preparar-11@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Turmas do IEFP a começar
+DESCRIPTION:Abre em breve. É altura de preparar. Muitas turmas grátis do
+  IEFP arrancam em setembro e outubro\, e em janeiro e fevereiro. Vê já 
+ as que há perto de ti e fala com o teu centro de emprego um ou dois mese
+ s antes: as vagas preenchem-se antes de a turma começar.\n\nAs datas exa
+ tas mudam todos os anos: confirma sempre na página oficial.\nIEFP Online
+ : https://iefponline.iefp.pt/\n\nTodos os prazos: https://degrau.eu/prazo
+ s/#iefp-turmas
+URL:https://degrau.eu/iefp/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Turmas do IEFP a começar
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:empresas-plano-abre-12@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Planear a formação da equipa para o ano
+DESCRIPTION:Normalmente aberto de dezembro a janeiro. Cada trabalhador tem
+  direito a 40 horas de formação por ano. O início do ano é a altura d
+ e as planear com uma entidade formadora certificada.\n\nAs datas exatas m
+ udam todos os anos: confirma sempre na página oficial.\n\nTodos os prazo
+ s: https://degrau.eu/prazos/#empresas-plano
+URL:https://degrau.eu/guia/empresas/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Planear a formação da equipa para o ano
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

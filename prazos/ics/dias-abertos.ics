@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Degrau//Prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Degrau: Dias abertos nas universidades e politécnicos
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:dias-abertos-abre-2@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Dias abertos nas universidades e politécnicos
+DESCRIPTION:Normalmente aberto de fevereiro a abril. É a altura de visita
+ r as escolas\, falar com estudantes e ver os cursos por dentro. Cada inst
+ ituição anuncia as datas no seu site.\n\nAs datas exatas mudam todos os
+  anos: confirma sempre na página oficial.\n\nTodos os prazos: https://de
+ grau.eu/prazos/#dias-abertos
+URL:https://degrau.eu/superior/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Dias abertos nas universidades e politécnicos
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,54 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Degrau//Prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Degrau: Candidaturas aos CTeSP
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:ctesp-abre-5@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Candidaturas aos CTeSP
+DESCRIPTION:Normalmente aberto de maio a outubro. Os cursos técnicos supe
+ riores profissionais (dois anos\, nos politécnicos) não passam pelo con
+ curso nacional: candidatas-te diretamente à escola. Muitas abrem a prime
+ ira fase em maio ou junho e fazem várias fases até outubro\, mas as vag
+ as acabam. Não precisas de exames nacionais.\n\nAs datas exatas mudam to
+ dos os anos: confirma sempre na página oficial.\n\nTodos os prazos: http
+ s://degrau.eu/prazos/#ctesp
+URL:https://degrau.eu/superior/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Candidaturas aos CTeSP
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ctesp-preparar-4@degrau.eu
+DTSTAMP:20261125T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Candidaturas aos CTeSP
+DESCRIPTION:Abre em breve. É altura de preparar. Os cursos técnicos supe
+ riores profissionais (dois anos\, nos politécnicos) não passam pelo con
+ curso nacional: candidatas-te diretamente à escola. Muitas abrem a prime
+ ira fase em maio ou junho e fazem várias fases até outubro\, mas as vag
+ as acabam. Não precisas de exames nacionais.\n\nAs datas exatas mudam to
+ dos os anos: confirma sempre na página oficial.\n\nTodos os prazos: http
+ s://degrau.eu/prazos/#ctesp
+URL:https://degrau.eu/superior/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Candidaturas aos CTeSP
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
