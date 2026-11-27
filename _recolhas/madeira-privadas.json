@@ -1,0 +1,693 @@
+{
+  "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+  "descricao": "Dados dos estabelecimentos de educação e ensino da RAM (SRE/DRE), PDF de set. 2024",
+  "data_recolha": "2026-11-27",
+  "total": 32,
+  "resumo_privadas_por_concelho": {
+    "Calheta": {
+      "creche": 2,
+      "pre_escolar": 2,
+      "1c": 1,
+      "2c": 0,
+      "3c": 0,
+      "sec_prof": 0
+    },
+    "São Vicente": {
+      "creche": 1,
+      "pre_escolar": 1,
+      "1c": 0,
+      "2c": 0,
+      "3c": 0,
+      "sec_prof": 0
+    },
+    "Câmara de Lobos": {
+      "creche": 5,
+      "pre_escolar": 5,
+      "1c": 0,
+      "2c": 0,
+      "3c": 0,
+      "sec_prof": 1
+    },
+    "Funchal": {
+      "creche": 25,
+      "pre_escolar": 34,
+      "1c": 15,
+      "2c": 5,
+      "3c": 5,
+      "sec_prof": 7
+    },
+    "Machico": {
+      "creche": 1,
+      "pre_escolar": 2,
+      "1c": 1,
+      "2c": 0,
+      "3c": 0,
+      "sec_prof": 0
+    },
+    "Ponta do Sol": {
+      "creche": 1,
+      "pre_escolar": 1,
+      "1c": 0,
+      "2c": 0,
+      "3c": 0,
+      "sec_prof": 0
+    },
+    "Ribeira Brava": {
+      "creche": 1,
+      "pre_escolar": 0,
+      "1c": 0,
+      "2c": 0,
+      "3c": 0,
+      "sec_prof": 0
+    },
+    "Santa Cruz": {
+      "creche": 5,
+      "pre_escolar": 7,
+      "1c": 2,
+      "2c": 0,
+      "3c": 0,
+      "sec_prof": 0
+    },
+    "Porto Santo": {
+      "creche": 0,
+      "pre_escolar": 1,
+      "1c": 1,
+      "2c": 0,
+      "3c": 0,
+      "sec_prof": 0
+    },
+    "Porto Moniz": {
+      "creche": 0,
+      "pre_escolar": 0,
+      "1c": 0,
+      "2c": 0,
+      "3c": 0,
+      "sec_prof": 0
+    },
+    "Santana": {
+      "creche": 0,
+      "pre_escolar": 0,
+      "1c": 0,
+      "2c": 0,
+      "3c": 0,
+      "sec_prof": 0
+    }
+  },
+  "sem_niveis": 20,
+  "excluidas_so_infancia": [
+    "Jardim de Infância Apresentação de",
+    "Centro Social Paroquial de Santa Cecília (concelho sem escolas privadas do 1.º ao 3.º ciclo no quadro-resumo; secundário/profissional privado só nas escolas profissionais já incluídas)",
+    "Creche O Golfinho II",
+    "Infantário Fundação Dona Jacinta Ornelas Pereira",
+    "Infantário O Golfinho",
+    "Infantário Universo dos Traquinas",
+    "Infantário A Cidade dos Brinquedos",
+    "Infantário As Capuchinhas Dados retirados a 3 de janeiro de",
+    "Infantário do Livramento",
+    "Infantário Donamina",
+    "Infantário O Canto dos Reguilas I",
+    "Infantário O Pimpão",
+    "Infantário O Polegarzinho",
+    "Infantário Planeta das Crianças",
+    "Infantário Primaveras",
+    "Infantário Rainha Sílvia",
+    "Infantário Refúgio do Bebé I",
+    "Infantário Refúgio do Bebé II",
+    "Infantário Toca dos Traquinas",
+    "Jardim de Infância Nossa Senhora da Conceição",
+    "Jardim de Infância Patronato São Pedro",
+    "Jardim Escola João de Deus",
+    "Quinta dos Traquinas",
+    "Infantário Rainha Santa Isabel",
+    "Pirilampo Mágico",
+    "Creche Campanário",
+    "Infantário A Quinta",
+    "Infantário Academia da Fantasia",
+    "Infantário Estrelinhas do VIP",
+    "Infantário O Principezinho",
+    "Infantário Pegadas Janotas",
+    "Centro Social e Paroquial do Bom Ponta Delgada (concelho sem escolas privadas do 1.º ao 3.º ciclo no quadro-resumo; secundário/profissional privado só nas escolas profissionais já incluídas)"
+  ],
+  "escolas": [
+    {
+      "nome": "Externato São Francisco de Sales - Centros Educativos da Apresentação Maria - Prazeres",
+      "concelho": "Calheta",
+      "freguesia": "Prazeres",
+      "natureza": "privada",
+      "niveis": [
+        "3.º ciclo"
+      ],
+      "niveis_fonte": [
+        "InfoEscolas/DGEEC (entrada/escolas-atuais.json, código 1903955)"
+      ],
+      "morada": "Vereda São Francisco de Sales, nº 16 - Prazeres",
+      "codigo_postal": "9370-627 Prazeres",
+      "telefone": "291 822288",
+      "email": "escoladosprazeres@hotmail.com",
+      "site": "Facebook:escoladosprazeres@gmail.com",
+      "dirigente": "Sílvia de Teixeira Pires",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 2
+    },
+    {
+      "nome": "Escola Profissional Dr. Sérgio Teixeira",
+      "concelho": "Câmara de Lobos",
+      "freguesia": "Câmara de Lobos",
+      "natureza": "privada",
+      "niveis": [
+        "profissional"
+      ],
+      "niveis_fonte": [
+        "nome oficial"
+      ],
+      "morada": "Parque Empresarial Zona Oeste Pezo, Lote Nº 6 - Edifício O Liberal",
+      "codigo_postal": "9304-006",
+      "telefone": "291 143 052 / 291 143 053",
+      "email": "geral@epst.pt",
+      "site": "https://epst-pt.webnode.pt/",
+      "dirigente": "Sérgio de Jesus Teixeira",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 3
+    },
+    {
+      "nome": "Auxílio Maternal do Funchal",
+      "concelho": "Funchal",
+      "freguesia": "São Pedro",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Rua dos Frias, 55",
+      "codigo_postal": "9000-032 Funchal",
+      "telefone": "291 740420 t",
+      "email": "auxmatfunchal@edu.madeira.gov.p",
+      "site": null,
+      "dirigente": "Maria Moniz da Graça Ferreira da Silva Costa e Silva",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 3
+    },
+    {
+      "nome": "Centro de Reabilitação Psicopedagógica da Sagrada Família",
+      "concelho": "Funchal",
+      "freguesia": "São Roque",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Caminho da Penteada, N.º 48",
+      "codigo_postal": "9020-105 Funchal",
+      "telefone": "291 705830",
+      "email": "d.s.r.e.crpsf@irmashospitaleiras.pt",
+      "site": null,
+      "dirigente": "Irmã Albina De Lurdes Da Silva",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 3
+    },
+    {
+      "nome": "Centro Infantil Maria Eugénia de Canavial",
+      "concelho": "Funchal",
+      "freguesia": "São Pedro",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Rua da Mouraria, Nº 29, São Pedro",
+      "codigo_postal": "9000-047 Funchal",
+      "telefone": "291 220802",
+      "email": "lactario@netmadeira.com",
+      "site": "www.lactario.com",
+      "dirigente": "Alexandra Rebolo Isabel Banganho",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 3
+    },
+    {
+      "nome": "Centro Social e Paroquial da Graça",
+      "concelho": "Funchal",
+      "freguesia": "Santo António",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Caminho da Barreira, 26",
+      "codigo_postal": "9020-068 Funchal",
+      "telefone": "291 740650",
+      "email": "centrodagraca@sapo.pt",
+      "site": null,
+      "dirigente": "Sofia Raquel Franco Barreto Silva",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 3
+    },
+    {
+      "nome": "Colégio da Rochinha",
+      "concelho": "Funchal",
+      "freguesia": "Santa Maria Maior",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "R Coronel Cunha 2A",
+      "codigo_postal": "9060-082 Funchal",
+      "telefone": "291 280 410",
+      "email": "colegiorochinha@sapo.pt",
+      "site": null,
+      "dirigente": "ANA DE JESUS PEREIRA RODRIGUES",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 3
+    },
+    {
+      "nome": "Colégio de Apresentação de Maria",
+      "concelho": "Funchal",
+      "freguesia": "São Pedro",
+      "natureza": "privada",
+      "niveis": [
+        "3.º ciclo"
+      ],
+      "niveis_fonte": [
+        "InfoEscolas/DGEEC (entrada/escolas-atuais.json, código 1903955)"
+      ],
+      "morada": "Rua das Mercês nº 25",
+      "codigo_postal": "9000-224 Funchal",
+      "telefone": "291 222071",
+      "email": "administracao@externatoam.com",
+      "site": null,
+      "dirigente": "Maria Malho da Conceição Gomes",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 3
+    },
+    {
+      "nome": "Colégio de Santa Teresinha",
+      "concelho": "Funchal",
+      "freguesia": "Santa Luzia 19",
+      "natureza": "privada",
+      "niveis": [
+        "3.º ciclo"
+      ],
+      "niveis_fonte": [
+        "InfoEscolas/DGEEC (entrada/escolas-atuais.json, código 1903937)"
+      ],
+      "morada": "Rua Pedro José de Ornelas,",
+      "codigo_postal": "9050-069 Funchal",
+      "telefone": "291 229095 / 226203",
+      "email": "cstf@live.com.pt",
+      "site": "http://escolas.madeira-edu.pt/colegiosteresinha",
+      "dirigente": "Irmã Guida Paula Filipe Macedo",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 3
+    },
+    {
+      "nome": "Colégio do Marítimo",
+      "concelho": "Funchal",
+      "freguesia": "Santo António",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Complexo Desportivo do Maritimo, Rua do Campo do Marítimo",
+      "codigo_postal": "9020-208 Funchal",
+      "telefone": "967780284 / 291708300",
+      "email": "colegio@csmaritimo.pt",
+      "site": "http://escolas.madeira-edu.pt/colegiomaritimo",
+      "dirigente": "Carla Pilar Freitas Veloso Pereira",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 3
+    },
+    {
+      "nome": "Colégio Infante D. Henrique",
+      "concelho": "Funchal",
+      "freguesia": "Monte",
+      "natureza": "privada",
+      "niveis": [
+        "3.º ciclo"
+      ],
+      "niveis_fonte": [
+        "InfoEscolas/DGEEC (entrada/escolas-atuais.json, código 1903316)"
+      ],
+      "morada": "Caminho do Monte, 180",
+      "codigo_postal": "9050-288 FUNCHAL",
+      "telefone": "291 743258",
+      "email": "colegioinfantedh@gmail.com",
+      "site": "http://www.colegioinfante.net",
+      "dirigente": "Pe. Jorge André Ferreira Magalhães",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 3
+    },
+    {
+      "nome": "Colégio Salesianos Funchal",
+      "concelho": "Funchal",
+      "freguesia": "Santa Maria Maior",
+      "natureza": "privada",
+      "niveis": [
+        "3.º ciclo"
+      ],
+      "niveis_fonte": [
+        "InfoEscolas/DGEEC (entrada/escolas-atuais.json, código 1903658)"
+      ],
+      "morada": "Rua Mae dos Homens, 45",
+      "codigo_postal": "9064-508 Funchal",
+      "telefone": "291 200450 / 200451",
+      "email": "funchal@salesianos.pt",
+      "site": "funchal.salesianos.pt",
+      "dirigente": "Pe.José Jorge Gomes Morais",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 3
+    },
+    {
+      "nome": "Complexo Escolar D. Olga de Brito",
+      "concelho": "Funchal",
+      "freguesia": "São Pedro",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Caminho da Achada, 11",
+      "codigo_postal": "9000-208 Funchal",
+      "telefone": "291 741900 org.pt",
+      "email": "dmadeira.donaolga@cruzvermelha.",
+      "site": "http://escolas.madeira-edu.pt/eb1pedobrito",
+      "dirigente": "Cláudia Sofia M. G. J. Gomes",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 3
+    },
+    {
+      "nome": "Escola da APEL",
+      "concelho": "Funchal",
+      "freguesia": "Imaculado Coração de Maria",
+      "natureza": "privada",
+      "niveis": [
+        "secundário"
+      ],
+      "niveis_fonte": [
+        "InfoEscolas/DGEEC (entrada/escolas-atuais.json, código 1903465)"
+      ],
+      "morada": "Caminho dos Saltos N.º 6",
+      "codigo_postal": "9050-219",
+      "telefone": "291 740 470",
+      "email": "geral@escola-apel.com",
+      "site": "https://www.escola-apel.com",
+      "dirigente": "Pe. Fernando Rodrigues Alves Gonçalves",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 4
+    },
+    {
+      "nome": "Escola de Hotelaria e Turismo da Madeira",
+      "concelho": "Funchal",
+      "freguesia": "São São Martinho",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Travessa dos Piornais, 33 - Martinho",
+      "codigo_postal": "9000-246 Funchal",
+      "telefone": "291 764393",
+      "email": "ehtm@ehtm.madeira.gov.pt",
+      "site": "www.madeira.gov.pt/ehtm/",
+      "dirigente": "Fernando de Manuel Alves Martins Figueiredo",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 4
+    },
+    {
+      "nome": "Escola Maria Eugénia Canavial",
+      "concelho": "Funchal",
+      "freguesia": "São Pedro",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Rua da Mouraria, Nº. 29, C.P. 9000-047 Funchal-São Pedro",
+      "codigo_postal": "9000-047 Funchal",
+      "telefone": "291 220 802",
+      "email": "lactario@netmadeira.com",
+      "site": "www.lactario.com",
+      "dirigente": "Filipa Rubina Pereira Silva",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 4
+    },
+    {
+      "nome": "Escola Profissional Atlântico",
+      "concelho": "Funchal",
+      "freguesia": "Sé",
+      "natureza": "privada",
+      "niveis": [
+        "profissional"
+      ],
+      "niveis_fonte": [
+        "nome oficial"
+      ],
+      "morada": "Avenida Arriaga nº77, Edifício Marina Fórum 1 – 5.103, Funchal",
+      "codigo_postal": "9000-060 Funchal",
+      "telefone": "291229362- 962192330",
+      "email": "info@epatlantico.pt;silviamendes@epatlantico.pt",
+      "site": "https://www.epatlantico.pt",
+      "dirigente": "Sílvia Mendes",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 4
+    },
+    {
+      "nome": "Escola Profissional CELFF",
+      "concelho": "Funchal",
+      "freguesia": "Leite Sé",
+      "natureza": "privada",
+      "niveis": [
+        "profissional"
+      ],
+      "niveis_fonte": [
+        "nome oficial"
+      ],
+      "morada": "Rua Cónego Jerónimo Dias e Praça do Infante, Edf. Marina Forum, 1.º, n.º 103",
+      "codigo_postal": "9000-060 Funchal",
+      "telefone": "291229362",
+      "email": "sergio.ferreira@celff.pt",
+      "site": null,
+      "dirigente": "JOSÉ GOMES MIGUEL SAUNDERS",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 4
+    },
+    {
+      "nome": "Escola Profissional Cristovão Colombo",
+      "concelho": "Funchal",
+      "freguesia": "Sé",
+      "natureza": "privada",
+      "niveis": [
+        "profissional"
+      ],
+      "niveis_fonte": [
+        "nome oficial"
+      ],
+      "morada": "Avenida do Infante, nº 6",
+      "codigo_postal": "9000-015 Funchal",
+      "telefone": "291201770",
+      "email": "info@epcc.pt",
+      "site": "https://epcc.pt/",
+      "dirigente": "António José de Matos Belo",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 4
+    },
+    {
+      "nome": "Externato Princesa Dona Maria Amélia",
+      "concelho": "Funchal",
+      "freguesia": "Sé",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "AVENIDA DO INFANTE, 12",
+      "codigo_postal": "9004-513 FUNCHAL",
+      "telefone": "291 220358",
+      "email": "secretaria.geral@fundacao-princesaamelia.pt",
+      "site": "https://www.fundacao-princesaamelia.pt/externato.html",
+      "dirigente": "Luis Manuel Sousa de Jesus",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 4
+    },
+    {
+      "nome": "Externato Adventista",
+      "concelho": "Funchal",
+      "freguesia": "Santa Maria Maior",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Rua Conde Carvalhal, 6A",
+      "codigo_postal": "9060-011 Funchal",
+      "telefone": "291 281567",
+      "email": "externato.adventista@eaf.pt",
+      "site": null,
+      "dirigente": "Ana Isabel da Silva Magalhães",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 4
+    },
+    {
+      "nome": "Externato Júlio Dinis",
+      "concelho": "Funchal",
+      "freguesia": "São Pedro",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Calçada do Pico, 8 e 10",
+      "codigo_postal": "9000-206 Funchal",
+      "telefone": "291 742461",
+      "email": "externatojuliodinis@hotmail.com",
+      "site": "http://escolas.madeira-edu.pt/extjdinis",
+      "dirigente": "MARIA HELENA VIEIRA JARDIM GONÇALVES",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 4
+    },
+    {
+      "nome": "Externato São João",
+      "concelho": "Funchal",
+      "freguesia": "São Pedro",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Rua de São João (junto à capela)",
+      "codigo_postal": "9000-190 Funchal",
+      "telefone": "291 759273",
+      "email": "direcaoext@outlook.pt",
+      "site": "http://escolas.madeira-edu.pt/extsjoao",
+      "dirigente": "Deolinda de Jesus Marques Mendonça",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 4
+    },
+    {
+      "nome": "Fundação Santa Luisa de Marillac",
+      "concelho": "Funchal",
+      "freguesia": "Monte",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Estrada dos Marmeleiros, 242, Quinta Betânia - Monte",
+      "codigo_postal": "9050-209 Monte",
+      "telefone": "291 783499",
+      "email": "fsluisa.marillac@gmail.com",
+      "site": null,
+      "dirigente": "Irmã Maria Zita Paiva Mendes",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 4
+    },
+    {
+      "nome": "Instituto Profissional de Transportes Logística da Madeira",
+      "concelho": "Funchal",
+      "freguesia": "São Martinho",
+      "natureza": "privada",
+      "niveis": [
+        "profissional"
+      ],
+      "niveis_fonte": [
+        "nome oficial"
+      ],
+      "morada": "Rua Nova da Levada do Cavalo, nº1",
+      "codigo_postal": "9000-721 Funchal",
+      "telefone": "291 720164",
+      "email": "direcaogeral@iptl.pt",
+      "site": "www.iptl.pt",
+      "dirigente": "e José Carlos Rodrigues Pereira",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 5
+    },
+    {
+      "nome": "International Sharing School-Madeira",
+      "concelho": "Funchal",
+      "freguesia": "Imaculado Coração de Maria",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Caminho dos Saltos nº 6",
+      "codigo_postal": "9050-219 Funchal",
+      "telefone": "291 773218",
+      "email": "office@madeira.sharingschool.org",
+      "site": "www.sharingschool.org/mad-eira/",
+      "dirigente": "Júlia Ladeira Santos",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 5
+    },
+    {
+      "nome": "Semi-Internato Santa Clara",
+      "concelho": "Funchal",
+      "freguesia": "São Pedro",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Calçada de Santa Clara, nº 15",
+      "codigo_postal": "9000-036 FUNCHAL",
+      "telefone": "291 742612 / semi- 742602",
+      "email": "internato.clara@edu.madeira.gov.pt",
+      "site": null,
+      "dirigente": "Delina Catarina Gomes de Castro",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 5
+    },
+    {
+      "nome": "The International School Of Madeira",
+      "concelho": "Funchal",
+      "freguesia": "São Pedro",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Calçada do Pico, 5",
+      "codigo_postal": "9000-206 Funchal",
+      "telefone": "291 129 900",
+      "email": "info@ismadeira.com",
+      "site": null,
+      "dirigente": "Chloe Kasara Oldham",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 5
+    },
+    {
+      "nome": "Externato Sant' Ana",
+      "concelho": "Machico",
+      "freguesia": "Ana, Machico",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Caminho da Quinta de Sant' nº 31",
+      "codigo_postal": "9200-128 Machico",
+      "telefone": "291 966105",
+      "email": "escolasantaana-externato@edu.madeira.gov.pt",
+      "site": "http://escolas.madeira-edu.pt/extsana",
+      "dirigente": "Teresa Maria Rodrigues Gomes",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 6
+    },
+    {
+      "nome": "Externato Nossa Senhora da Conceição",
+      "concelho": "Porto Santo",
+      "freguesia": "Porto Santo",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Avenida Henrique Vieira de Castro, 66",
+      "codigo_postal": "9400-179 Porto Santo",
+      "telefone": "291 982320",
+      "email": "externatoconceicao@gmail.com",
+      "site": "http://escolas.madeira-edu.pt/extnsconceicao",
+      "dirigente": "Maria Lília Ferreira de Nóbrega",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 6
+    },
+    {
+      "nome": "Externato Santo Condestável",
+      "concelho": "Santa Cruz",
+      "freguesia": "Camacha",
+      "natureza": "privada",
+      "niveis": null,
+      "niveis_fonte": null,
+      "morada": "Largo Conselheiro Aires de Ornelas, 14",
+      "codigo_postal": "9135-053 Camacha",
+      "telefone": "291 923317 t",
+      "email": "escondestavel@edu.madeira.gov.p",
+      "site": "http://escolas.madeira-edu.pt/eb1pescondestavel",
+      "dirigente": "Maria Inês dos Ramos de Sousa",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 7
+    },
+    {
+      "nome": "Externato São Francisco de Sales - Centros Educativos da Apresentação Maria - Gaula",
+      "concelho": "Santa Cruz",
+      "freguesia": "Gaula",
+      "natureza": "privada",
+      "niveis": [
+        "3.º ciclo"
+      ],
+      "niveis_fonte": [
+        "InfoEscolas/DGEEC (entrada/escolas-atuais.json, código 1903955)"
+      ],
+      "morada": "Caminho Embaixador Armando Castro e Abreu, nº 2 Sítio do Povo Gaula",
+      "codigo_postal": "9100-070 Santa Cruz",
+      "telefone": "291 526315",
+      "email": "apresentacaogaula@gmail.com",
+      "site": "http://escolas.madeira-edu.pt/ceamariagaula",
+      "dirigente": "Maria de da Graça Dias de Nóbrega",
+      "fonte": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+      "fonte_pagina_pdf": 7
+    }
+  ]
+}

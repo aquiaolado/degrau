@@ -1,0 +1,32 @@
+{
+  "existe": true,
+  "ativa": true,
+  "nome_oficial": "Escola Profissional Projeto Plural",
+  "nome_anterior": "Escola Profissional de Torredeita",
+  "entidade_proprietaria": "Fundação Joaquim dos Santos",
+  "natureza": "Privado",
+  "concelho": "Viseu",
+  "distrito": "Viseu",
+  "morada": "Rua Alexandre Herculano nº 452",
+  "codigo_postal": "3510-035",
+  "localidade": "Viseu",
+  "latitude": 40.639618,
+  "longitude": -8.01958,
+  "telefone": "232990200",
+  "email": "projetoplural@fjs.pt",
+  "site": "https://www.eptorredeita.pt/",
+  "site_entidade": "http://www.fjs.pt",
+  "codigo_dgeec": "1823825",
+  "codigo_igefe": "802779",
+  "id_oferta_formativa": 16107631,
+  "cursos_atuais": [
+    "Curso Profissional de Técnico/a de Serviços Jurídicos"
+  ],
+  "fontes": [
+    "https://www.ofertaformativa.gov.pt/api/providers/16107631",
+    "https://www.ofertaformativa.gov.pt/api/providers/providersSearch?modalidade=CP (listada com oferta CP em 27/11/2026)",
+    "http://infoescolas.mec.pt/?code=1823825&nivel=4",
+    "https://www.eptorredeita.pt/"
+  ],
+  "observacoes": "A escola mudou de nome para Escola Profissional Projeto Plural (aviso no site eptorredeita.pt). Morada da API é Rua Alexandre Herculano, Viseu (pode ser a da Fundação); as coordenadas da API (40.6396, -8.0196) ficam na zona de Torredeita. Curso atual confirmado na API e no site: Técnico/a de Serviços Jurídicos. Email do site da escola."
+}

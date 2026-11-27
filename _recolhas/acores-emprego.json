@@ -1,0 +1,209 @@
+{
+  "fonte": "DRQPE: emprego.azores.gov.pt/contactos e portal.azores.gov.pt/web/drqpe",
+  "data_recolha": "2026-11-27",
+  "total": 9,
+  "servicos": [
+    {
+      "nome": "Direção Regional de Qualificação Profissional e Emprego (Centro de Qualificação e Emprego / Direção de Serviços do Emprego)",
+      "tipo": "Centro de Qualificação e Emprego (sede)",
+      "rede": "Açores",
+      "entidade": "DRQPE - Direção Regional de Qualificação Profissional e Emprego",
+      "ilha": "São Miguel",
+      "concelho": "Ponta Delgada",
+      "morada": "Rua Dr. José Bruno Tavares Carreiro, S/N",
+      "codigo_postal": "9500-119",
+      "localidade": "Ponta Delgada",
+      "telefone": "296 308 000",
+      "email": "emprego@azores.gov.pt",
+      "horario": "Direção de Serviços do Emprego: 08h30–16h00; restantes serviços DRQPE: 08h30–16h30",
+      "ilhas_servidas": [
+        "São Miguel",
+        "Santa Maria"
+      ],
+      "fontes": [
+        "https://emprego.azores.gov.pt/contactos/",
+        "https://portal.azores.gov.pt/web/drqpe/hor%C3%A1rio-atendimento",
+        "https://portal.azores.gov.pt/web/drqpe/informa%C3%A7%C3%A3o-sobre-a-d.s.e."
+      ],
+      "observacoes": "A DSE integra o Centro de Qualificação e Emprego (CQE), que dirige os serviços de emprego da Região. Área de São Miguel/Santa Maria deduzida por exclusão dos Núcleos Operacionais; a fonte não a escreve."
+    },
+    {
+      "nome": "Núcleo Operacional da Terceira",
+      "tipo": "Núcleo Operacional do CQE",
+      "rede": "Açores",
+      "entidade": "DRQPE - Direção Regional de Qualificação Profissional e Emprego",
+      "ilha": "Terceira",
+      "concelho": "Angra do Heroísmo",
+      "morada": "Rua Frei Diogo das Chagas, n.º 14-16",
+      "codigo_postal": "9700-182",
+      "localidade": "Angra do Heroísmo",
+      "telefone": "296 308 000",
+      "email": "emprego@azores.gov.pt",
+      "horario": "08h30–16h00",
+      "ilhas_servidas": [
+        "Terceira",
+        "São Jorge",
+        "Graciosa"
+      ],
+      "fontes": [
+        "https://emprego.azores.gov.pt/contactos/",
+        "https://portal.azores.gov.pt/web/drqpe/hor%C3%A1rio-atendimento",
+        "https://portal.azores.gov.pt/web/drqpe/informa%C3%A7%C3%A3o-sobre-a-d.s.e."
+      ],
+      "observacoes": null
+    },
+    {
+      "nome": "Núcleo Operacional do Faial",
+      "tipo": "Núcleo Operacional do CQE",
+      "rede": "Açores",
+      "entidade": "DRQPE - Direção Regional de Qualificação Profissional e Emprego",
+      "ilha": "Faial",
+      "concelho": "Horta",
+      "morada": "Rua Conselheiro Medeiros, n.º 18",
+      "codigo_postal": "9900-044",
+      "localidade": "Horta",
+      "telefone": "296 308 000",
+      "email": "emprego@azores.gov.pt",
+      "horario": "08h30–16h00",
+      "ilhas_servidas": [
+        "Faial",
+        "Flores",
+        "Corvo"
+      ],
+      "fontes": [
+        "https://emprego.azores.gov.pt/contactos/",
+        "https://portal.azores.gov.pt/web/drqpe/hor%C3%A1rio-atendimento",
+        "https://portal.azores.gov.pt/web/drqpe/informa%C3%A7%C3%A3o-sobre-a-d.s.e."
+      ],
+      "observacoes": null
+    },
+    {
+      "nome": "Núcleo Operacional do Pico",
+      "tipo": "Núcleo Operacional do CQE",
+      "rede": "Açores",
+      "entidade": "DRQPE - Direção Regional de Qualificação Profissional e Emprego",
+      "ilha": "Pico",
+      "concelho": "São Roque do Pico",
+      "morada": "Rua do Cais, n.º 5 - Fração AB",
+      "codigo_postal": "9940-355",
+      "localidade": "São Roque do Pico",
+      "telefone": "296 308 000",
+      "email": "emprego@azores.gov.pt",
+      "horario": "08h30–16h00",
+      "ilhas_servidas": [
+        "Pico"
+      ],
+      "fontes": [
+        "https://emprego.azores.gov.pt/contactos/",
+        "https://portal.azores.gov.pt/web/drqpe/hor%C3%A1rio-atendimento",
+        "https://portal.azores.gov.pt/web/drqpe/informa%C3%A7%C3%A3o-sobre-a-d.s.e."
+      ],
+      "observacoes": "Morada divergente entre fontes oficiais: emprego.azores.gov.pt indica \"Rua do Cais, n.º 5 - Fração AB\"; portal.azores.gov.pt (Horário de Atendimento) indica \"Rua José Cristiano de Sousa, n.º 5 - AD\". Mesmo código postal."
+    },
+    {
+      "nome": "Rede Integrada de Apoio ao Empresário - Santa Maria",
+      "tipo": "Ponto de atendimento (RIAE)",
+      "rede": "Açores",
+      "entidade": "DRQPE - Direção Regional de Qualificação Profissional e Emprego",
+      "ilha": "Santa Maria",
+      "concelho": "Vila do Porto",
+      "morada": "Rua Dr. Luís Bettencourt, 92 R/C DTO",
+      "codigo_postal": "9580-529",
+      "localidade": "Vila do Porto",
+      "telefone": "296 308 000",
+      "email": "emprego@azores.gov.pt",
+      "horario": null,
+      "ilhas_servidas": [
+        "Santa Maria"
+      ],
+      "fontes": [
+        "https://emprego.azores.gov.pt/contactos/"
+      ],
+      "observacoes": "Indicado como contacto da DRQPE para a ilha em emprego.azores.gov.pt/contactos; horário não publicado."
+    },
+    {
+      "nome": "Rede Integrada de Apoio ao Empresário - São Jorge",
+      "tipo": "Ponto de atendimento (RIAE)",
+      "rede": "Açores",
+      "entidade": "DRQPE - Direção Regional de Qualificação Profissional e Emprego",
+      "ilha": "São Jorge",
+      "concelho": "Velas",
+      "morada": "Rua Dr. Manuel de Arriaga, 21",
+      "codigo_postal": "9800-549",
+      "localidade": "Velas de São Jorge",
+      "telefone": "296 308 000",
+      "email": "emprego@azores.gov.pt",
+      "horario": null,
+      "ilhas_servidas": [
+        "São Jorge"
+      ],
+      "fontes": [
+        "https://emprego.azores.gov.pt/contactos/"
+      ],
+      "observacoes": "Horário não publicado."
+    },
+    {
+      "nome": "Rede Integrada de Apoio ao Empresário - Graciosa",
+      "tipo": "Ponto de atendimento (RIAE)",
+      "rede": "Açores",
+      "entidade": "DRQPE - Direção Regional de Qualificação Profissional e Emprego",
+      "ilha": "Graciosa",
+      "concelho": "Santa Cruz da Graciosa",
+      "morada": "Rua do Castilho, n.º 7",
+      "codigo_postal": "9880-355",
+      "localidade": "Santa Cruz da Graciosa",
+      "telefone": "296 308 000",
+      "email": "emprego@azores.gov.pt",
+      "horario": null,
+      "ilhas_servidas": [
+        "Graciosa"
+      ],
+      "fontes": [
+        "https://emprego.azores.gov.pt/contactos/"
+      ],
+      "observacoes": "Horário não publicado."
+    },
+    {
+      "nome": "Rede Integrada de Apoio ao Empresário - Flores",
+      "tipo": "Ponto de atendimento (RIAE)",
+      "rede": "Açores",
+      "entidade": "DRQPE - Direção Regional de Qualificação Profissional e Emprego",
+      "ilha": "Flores",
+      "concelho": "Santa Cruz das Flores",
+      "morada": "Rua Dr. Armas da Silveira, n.º 1-B",
+      "codigo_postal": "9970-331",
+      "localidade": "Santa Cruz das Flores",
+      "telefone": "296 308 000",
+      "email": "emprego@azores.gov.pt",
+      "horario": null,
+      "ilhas_servidas": [
+        "Flores"
+      ],
+      "fontes": [
+        "https://emprego.azores.gov.pt/contactos/"
+      ],
+      "observacoes": "Horário não publicado."
+    },
+    {
+      "nome": "Rede Integrada de Apoio ao Empresário - Corvo",
+      "tipo": "Ponto de atendimento (RIAE)",
+      "rede": "Açores",
+      "entidade": "DRQPE - Direção Regional de Qualificação Profissional e Emprego",
+      "ilha": "Corvo",
+      "concelho": "Corvo",
+      "morada": "Rua Joaquim Pedro Coelho, S/N",
+      "codigo_postal": "9980-037",
+      "localidade": "Corvo",
+      "telefone": "296 308 000",
+      "email": "emprego@azores.gov.pt",
+      "horario": null,
+      "ilhas_servidas": [
+        "Corvo"
+      ],
+      "fontes": [
+        "https://emprego.azores.gov.pt/contactos/"
+      ],
+      "observacoes": "Horário não publicado."
+    }
+  ]
+}
