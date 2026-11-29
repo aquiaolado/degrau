@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Degrau//Prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Degrau: Renovação da matrícula no 5.º e no 7.º ano
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:renovacao-5-7-abre-6@degrau.eu
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Renovação da matrícula no 5.º e no 7.º ano
+DESCRIPTION:Normalmente aberto de junho a julho. Quem passa para o 5.º ou
+  para o 7.º ano tem de pedir a renovação da matrícula no Portal das M
+ atrículas\, e pode aproveitar para mudar de escola. Para 2026/27: 7.º a
+ no de 16 a 29 de junho\, 5.º ano de 1 a 13 de julho. Nos outros anos at
+ é ao 9.º a renovação é automática.\n\nAs datas exatas mudam todos o
+ s anos: confirma sempre na página oficial.\nPortal das Matrículas: http
+ s://portaldasmatriculas.edu.gov.pt/\n\nTodos os prazos: https://degrau.eu
+ /prazos/#renovacao-5-7
+URL:https://degrau.eu/guia/matriculas-ase/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Renovação da matrícula no 5.º e no 7.º ano
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:renovacao-5-7-preparar-5@degrau.eu
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Renovação da matrícula no 5.º e no 7.º ano
+DESCRIPTION:Abre em breve. É altura de preparar. Quem passa para o 5.º o
+ u para o 7.º ano tem de pedir a renovação da matrícula no Portal das 
+ Matrículas\, e pode aproveitar para mudar de escola. Para 2026/27: 7.º 
+ ano de 16 a 29 de junho\, 5.º ano de 1 a 13 de julho. Nos outros anos at
+ é ao 9.º a renovação é automática.\n\nAs datas exatas mudam todos o
+ s anos: confirma sempre na página oficial.\nPortal das Matrículas: http
+ s://portaldasmatriculas.edu.gov.pt/\n\nTodos os prazos: https://degrau.eu
+ /prazos/#renovacao-5-7
+URL:https://degrau.eu/guia/matriculas-ase/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Renovação da matrícula no 5.º e no 7.º ano
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

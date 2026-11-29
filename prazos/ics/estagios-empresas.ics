@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Degrau//Prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Degrau: Empresas: candidatura aos estágios INICIAR e +Talent
+ o
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:estagios-empresas-abre-11@degrau.eu
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Empresas: candidatura aos estágios INICIAR e +Talento
+DESCRIPTION:Normalmente aberto de novembro a dezembro. Nos estágios do IE
+ FP quem se candidata é a empresa ou instituição\, que depois escolhe o
+  estagiário inscrito no centro de emprego. Em 2026 as candidaturas das e
+ mpresas estão abertas até 7 de dezembro (ou até acabar a verba). Se es
+ tás desempregado\, inscreve-te já e fala com empresas que te interessem
+ .\n\nAs datas exatas mudam todos os anos: confirma sempre na página ofic
+ ial.\nIEFP Online: https://iefponline.iefp.pt/\n\nTodos os prazos: https:
+ //degrau.eu/prazos/#estagios-empresas
+URL:https://degrau.eu/guia/desempregado/#estagios
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Empresas: candidatura aos estágios INICIAR e +Talento
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,56 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Degrau//Prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Degrau: Matrícula no pré-escolar e no 1.º ano
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:matricula-1-ano-abre-4@degrau.eu
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Matrícula no pré-escolar e no 1.º ano
+DESCRIPTION:Normalmente aberto de abril a junho. Quem entra no pré-escola
+ r ou no 1.º ano faz a matrícula no Portal das Matrículas\, com o Cart
+ ão de Cidadão\, a Chave Móvel Digital ou as credenciais das Finanças.
+  Indicas as escolas que preferes\, por ordem. Para 2026/27 o prazo foi de
+  22 de abril a 1 de junho.\n\nAs datas exatas mudam todos os anos: confir
+ ma sempre na página oficial.\nPortal das Matrículas: https://portaldasm
+ atriculas.edu.gov.pt/\n\nTodos os prazos: https://degrau.eu/prazos/#matri
+ cula-1-ano
+URL:https://degrau.eu/guia/matriculas-ase/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Matrícula no pré-escolar e no 1.º ano
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:matricula-1-ano-preparar-3@degrau.eu
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Matrícula no pré-escolar e no 1.º ano
+DESCRIPTION:Abre em breve. É altura de preparar. Quem entra no pré-escol
+ ar ou no 1.º ano faz a matrícula no Portal das Matrículas\, com o Cart
+ ão de Cidadão\, a Chave Móvel Digital ou as credenciais das Finanças.
+  Indicas as escolas que preferes\, por ordem. Para 2026/27 o prazo foi de
+  22 de abril a 1 de junho.\n\nAs datas exatas mudam todos os anos: confir
+ ma sempre na página oficial.\nPortal das Matrículas: https://portaldasm
+ atriculas.edu.gov.pt/\n\nTodos os prazos: https://degrau.eu/prazos/#matri
+ cula-1-ano
+URL:https://degrau.eu/guia/matriculas-ase/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Matrícula no pré-escolar e no 1.º ano
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
