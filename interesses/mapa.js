@@ -167,12 +167,14 @@
     voltar.hidden = false;
     marcarChips();
     abrirPainel(i);
+    try { document.dispatchEvent(new CustomEvent('degrau:interesse', { detail: { id: d.id, n: d.n } })); } catch (e) {}
   }
   function desfocar() {
     foco = null; areaFil = null; sat.forEach(function (s) { s.g.remove(); }); sat = [];
     animar(nos.map(function (o) { o.small = false; return { o: o, x: o.hx, y: o.hy, r: o.r0, op: 1 }; }), 550);
     svg.classList.remove('focado'); voltar.hidden = true; marcarChips(); calor();
     painel.innerHTML = '<p class="vazio">Toca num interesse no mapa ou escreve uma coisa de que gostas.</p>';
+    try { document.dispatchEvent(new CustomEvent('degrau:interesse', { detail: null })); } catch (e) {}
   }
   function filtrarArea(c) {
     areaFil = areaFil === c ? null : c;
