@@ -23,7 +23,10 @@ cabeleireira:['cabeleireir'],barbeiro:['barbeiro','cabeleireir'],online:['distan
 psicologo:['psicologia'],psicologa:['psicologia'],advogado:['direito'],medico:['medicina'],professor:['educacao','ensino'],engenheiro:['engenharia']};
 const STOP=new Set(['de','da','do','das','dos','e','em','no','na','nos','nas','a','o','as','os','para','com','um','uma','curso','cursos','formacao','perto','quero','tirar','fazer']);
 // Atalhos para os guias: aparecem primeiro quando a pesquisa é sobre uma situação
-const GUIAS=[[['sistema de qualificacoes','sistema de ensino','sistema educativo','niveis de qualificacao','nivel de qualificacao','qnq','qeq','quadro nacional de qualificacoes','quadro europeu de qualificacoes','dupla certificacao','nivel 4','nivel 5','que nivel tenho'],'Como funciona o ensino e as qualificações','/sistema-de-qualificacoes/',1],
+const GUIAS=[[['teste de interesses','teste vocacional','teste de orientacao','orientacao vocacional','que curso escolher','que profissao','nao sei o que quero','o que gosto','perfil','holland','riasec'],'Teste: o que te dá gosto fazer?','/interesses/teste/',1],
+[['isto ou aquilo','jogo','jogo de interesses','descobrir o que gosto'],'Jogo: isto ou aquilo','/interesses/isto-ou-aquilo/',1],
+[['comparar profissoes','comparar profissao','comparador','diferenca entre profissoes'],'Comparar duas profissões','/interesses/comparar/',1],
+[['sistema de qualificacoes','sistema de ensino','sistema educativo','niveis de qualificacao','nivel de qualificacao','qnq','qeq','quadro nacional de qualificacoes','quadro europeu de qualificacoes','dupla certificacao','nivel 4','nivel 5','que nivel tenho'],'Como funciona o ensino e as qualificações','/sistema-de-qualificacoes/',1],
 [['servico de emprego','servicos de emprego','centro de emprego','centros de emprego','inscrever no iefp','inscricao no iefp','iefp perto','fundo de desemprego'],'Serviço de emprego do teu concelho','/servicos-de-emprego/',1],
 [[' media ',' medias '],'Calcula a tua média do secundário','/media-do-secundario/'],
 [[' media ',' medias '],'Que cursos dá a minha média','/que-cursos-da-a-minha-media/'],
