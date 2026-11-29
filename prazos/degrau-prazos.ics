@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P7D
 X-PUBLISHED-TTL:P7D
 BEGIN:VEVENT
 UID:maiores-23-abre-11@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 RRULE:FREQ=YEARLY
@@ -33,7 +33,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:maiores-23-preparar-9@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 RRULE:FREQ=YEARLY
@@ -45,7 +45,7 @@ DESCRIPTION:Abre em breve. É altura de preparar. Se tens 23 anos ou mais\
   matrículas no verão. Cada instituição tem o seu calendário: vê já
   o da tua\, porque as inscrições fecham meses antes do ano letivo.\n\nA
  s datas exatas mudam todos os anos: confirma sempre na página oficial.\n
- IES: Maiores de 23 anos: https://www.dges.gov.pt/pt/pagina/maiores-de-23
+ DGES: Maiores de 23 anos: https://www.dges.gov.pt/pt/pagina/maiores-de-23
  -anos\n\nTodos os prazos: https://degrau.eu/prazos/#maiores-23
 URL:https://degrau.eu/superior/
 TRANSP:TRANSPARENT
@@ -57,7 +57,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dias-abertos-abre-2@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 RRULE:FREQ=YEARLY
@@ -77,7 +77,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:exames-inscricao-abre-2@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 RRULE:FREQ=YEARLY
@@ -101,7 +101,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:exames-inscricao-preparar-11@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 RRULE:FREQ=YEARLY
@@ -125,7 +125,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:matricula-10-abre-6@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 RRULE:FREQ=YEARLY
@@ -148,7 +148,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:matricula-10-preparar-3@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270302
 RRULE:FREQ=YEARLY
@@ -172,7 +172,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ctesp-abre-5@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 RRULE:FREQ=YEARLY
@@ -194,7 +194,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ctesp-preparar-4@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 RRULE:FREQ=YEARLY
@@ -216,7 +216,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:exames-realizacao-abre-6@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 RRULE:FREQ=YEARLY
@@ -237,17 +237,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bolsas-abre-6@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 RRULE:FREQ=YEARLY
 SUMMARY:Abre: Bolsa de estudo do ensino superior
 DESCRIPTION:Normalmente aberto de junho a outubro. A candidatura à bolsa 
- da IES abre no fim de junho e faz-se online. Pede-a logo\, mesmo antes d
+ da DGES abre no fim de junho e faz-se online. Pede-a logo\, mesmo antes d
  e saberes onde entraste: quanto mais cedo\, mais cedo recebes. Também h
  á complemento de alojamento para quem estuda longe de casa.\n\nAs datas 
  exatas mudam todos os anos: confirma sempre na página oficial.\nDGES: Bo
- lsas de estudo: https://iesuperior.pt/bolsas-de-estudo/\n\nTod
+ lsas de estudo: https://www.dges.gov.pt/pt/pagina/bolsas-de-estudo\n\nTod
  os os prazos: https://degrau.eu/prazos/#bolsas
 URL:https://degrau.eu/prazos/#bolsas
 TRANSP:TRANSPARENT
@@ -259,17 +259,17 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bolsas-preparar-5@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 RRULE:FREQ=YEARLY
 SUMMARY:Prepara já: Bolsa de estudo do ensino superior
 DESCRIPTION:Abre em breve. É altura de preparar. A candidatura à bolsa d
- a IES abre no fim de junho e faz-se online. Pede-a logo\, mesmo antes de
+ a DGES abre no fim de junho e faz-se online. Pede-a logo\, mesmo antes de
   saberes onde entraste: quanto mais cedo\, mais cedo recebes. Também há
   complemento de alojamento para quem estuda longe de casa.\n\nAs datas ex
  atas mudam todos os anos: confirma sempre na página oficial.\nDGES: Bols
- as de estudo: https://iesuperior.pt/bolsas-de-estudo/\n\nTodos
+ as de estudo: https://www.dges.gov.pt/pt/pagina/bolsas-de-estudo\n\nTodos
   os prazos: https://degrau.eu/prazos/#bolsas
 URL:https://degrau.eu/prazos/#bolsas
 TRANSP:TRANSPARENT
@@ -281,7 +281,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:concursos-especiais-abre-6@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 RRULE:FREQ=YEARLY
@@ -304,7 +304,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:concursos-especiais-preparar-4@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270401
 DTEND;VALUE=DATE:20270402
 RRULE:FREQ=YEARLY
@@ -327,7 +327,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cna-1-abre-7@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 RRULE:FREQ=YEARLY
@@ -335,7 +335,7 @@ SUMMARY:Abre: Concurso nacional de acesso: 1.ª fase
 DESCRIPTION:Normalmente aberto de julho a agosto. A candidatura é online\
  , do fim de julho ao início de agosto\, e os resultados saem no fim de a
  gosto (em 2026\, a 23 de agosto). Antes disso pede a senha de candidatura
-  à IES e escolhe até seis pares de curso e instituição\, por ordem d
+  à DGES e escolhe até seis pares de curso e instituição\, por ordem d
  e preferência. É a fase com mais vagas.\n\nAs datas exatas mudam todos 
  os anos: confirma sempre na página oficial.\nDGES: calendário do concur
  so nacional: https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacion
@@ -350,7 +350,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cna-1-preparar-5@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 RRULE:FREQ=YEARLY
@@ -358,7 +358,7 @@ SUMMARY:Prepara já: Concurso nacional de acesso: 1.ª fase
 DESCRIPTION:Abre em breve. É altura de preparar. A candidatura é online\
  , do fim de julho ao início de agosto\, e os resultados saem no fim de a
  gosto (em 2026\, a 23 de agosto). Antes disso pede a senha de candidatura
-  à IES e escolhe até seis pares de curso e instituição\, por ordem d
+  à DGES e escolhe até seis pares de curso e instituição\, por ordem d
  e preferência. É a fase com mais vagas.\n\nAs datas exatas mudam todos 
  os anos: confirma sempre na página oficial.\nDGES: calendário do concur
  so nacional: https://www.dges.gov.pt/pt/pagina/calendario-concurso-nacion
@@ -373,7 +373,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cna-2-abre-8@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270801
 DTEND;VALUE=DATE:20270802
 RRULE:FREQ=YEARLY
@@ -396,7 +396,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cna-3-abre-9@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 RRULE:FREQ=YEARLY
@@ -419,7 +419,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:voltar-escola-abre-9@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 RRULE:FREQ=YEARLY
@@ -441,7 +441,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:voltar-escola-preparar-6@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 RRULE:FREQ=YEARLY
@@ -464,7 +464,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iefp-turmas-abre-9@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270901
 DTEND;VALUE=DATE:20270902
 RRULE:FREQ=YEARLY
@@ -486,7 +486,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iefp-turmas-abre-1@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 RRULE:FREQ=YEARLY
@@ -508,7 +508,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iefp-turmas-preparar-7@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20270701
 DTEND;VALUE=DATE:20270702
 RRULE:FREQ=YEARLY
@@ -530,7 +530,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:iefp-turmas-preparar-11@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 RRULE:FREQ=YEARLY
@@ -552,7 +552,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:empresas-plano-abre-12@degrau.eu
-DTSTAMP:20261125T000000Z
+DTSTAMP:20261129T000000Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 RRULE:FREQ=YEARLY
@@ -567,6 +567,168 @@ TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Abre: Planear a formação da equipa para o ano
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:estagios-empresas-abre-11@degrau.eu
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Empresas: candidatura aos estágios INICIAR e +Talento
+DESCRIPTION:Normalmente aberto de novembro a dezembro. Nos estágios do IE
+ FP quem se candidata é a empresa ou instituição\, que depois escolhe o
+  estagiário inscrito no centro de emprego. Em 2026 as candidaturas das e
+ mpresas estão abertas até 7 de dezembro (ou até acabar a verba). Se es
+ tás desempregado\, inscreve-te já e fala com empresas que te interessem
+ .\n\nAs datas exatas mudam todos os anos: confirma sempre na página ofic
+ ial.\nIEFP Online: https://iefponline.iefp.pt/\n\nTodos os prazos: https:
+ //degrau.eu/prazos/#estagios-empresas
+URL:https://degrau.eu/guia/desempregado/#estagios
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Empresas: candidatura aos estágios INICIAR e +Talento
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:matricula-1-ano-abre-4@degrau.eu
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Matrícula no pré-escolar e no 1.º ano
+DESCRIPTION:Normalmente aberto de abril a junho. Quem entra no pré-escola
+ r ou no 1.º ano faz a matrícula no Portal das Matrículas\, com o Cart
+ ão de Cidadão\, a Chave Móvel Digital ou as credenciais das Finanças.
+  Indicas as escolas que preferes\, por ordem. Para 2026/27 o prazo foi de
+  22 de abril a 1 de junho.\n\nAs datas exatas mudam todos os anos: confir
+ ma sempre na página oficial.\nPortal das Matrículas: https://portaldasm
+ atriculas.edu.gov.pt/\n\nTodos os prazos: https://degrau.eu/prazos/#matri
+ cula-1-ano
+URL:https://degrau.eu/guia/matriculas-ase/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Matrícula no pré-escolar e no 1.º ano
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:matricula-1-ano-preparar-3@degrau.eu
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Matrícula no pré-escolar e no 1.º ano
+DESCRIPTION:Abre em breve. É altura de preparar. Quem entra no pré-escol
+ ar ou no 1.º ano faz a matrícula no Portal das Matrículas\, com o Cart
+ ão de Cidadão\, a Chave Móvel Digital ou as credenciais das Finanças.
+  Indicas as escolas que preferes\, por ordem. Para 2026/27 o prazo foi de
+  22 de abril a 1 de junho.\n\nAs datas exatas mudam todos os anos: confir
+ ma sempre na página oficial.\nPortal das Matrículas: https://portaldasm
+ atriculas.edu.gov.pt/\n\nTodos os prazos: https://degrau.eu/prazos/#matri
+ cula-1-ano
+URL:https://degrau.eu/guia/matriculas-ase/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Matrícula no pré-escolar e no 1.º ano
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:renovacao-5-7-abre-6@degrau.eu
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Renovação da matrícula no 5.º e no 7.º ano
+DESCRIPTION:Normalmente aberto de junho a julho. Quem passa para o 5.º ou
+  para o 7.º ano tem de pedir a renovação da matrícula no Portal das M
+ atrículas\, e pode aproveitar para mudar de escola. Para 2026/27: 7.º a
+ no de 16 a 29 de junho\, 5.º ano de 1 a 13 de julho. Nos outros anos at
+ é ao 9.º a renovação é automática.\n\nAs datas exatas mudam todos o
+ s anos: confirma sempre na página oficial.\nPortal das Matrículas: http
+ s://portaldasmatriculas.edu.gov.pt/\n\nTodos os prazos: https://degrau.eu
+ /prazos/#renovacao-5-7
+URL:https://degrau.eu/guia/matriculas-ase/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Renovação da matrícula no 5.º e no 7.º ano
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:renovacao-5-7-preparar-5@degrau.eu
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Renovação da matrícula no 5.º e no 7.º ano
+DESCRIPTION:Abre em breve. É altura de preparar. Quem passa para o 5.º o
+ u para o 7.º ano tem de pedir a renovação da matrícula no Portal das 
+ Matrículas\, e pode aproveitar para mudar de escola. Para 2026/27: 7.º 
+ ano de 16 a 29 de junho\, 5.º ano de 1 a 13 de julho. Nos outros anos at
+ é ao 9.º a renovação é automática.\n\nAs datas exatas mudam todos o
+ s anos: confirma sempre na página oficial.\nPortal das Matrículas: http
+ s://portaldasmatriculas.edu.gov.pt/\n\nTodos os prazos: https://degrau.eu
+ /prazos/#renovacao-5-7
+URL:https://degrau.eu/guia/matriculas-ase/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Renovação da matrícula no 5.º e no 7.º ano
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:artistico-admissao-abre-4@degrau.eu
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Provas de admissão ao ensino artístico (música e dança)
+DESCRIPTION:Normalmente aberto de abril a junho. Para estudar música ou d
+ ança no ensino artístico (articulado a partir do 5.º ano\, ou no secun
+ dário) faz-se uma prova de admissão no conservatório ou na escola art
+ ística. Cada escola marca as suas datas\, normalmente na primavera\, e a
+ s vagas são limitadas: pergunta cedo na escola mais perto.\n\nAs datas e
+ xatas mudam todos os anos: confirma sempre na página oficial.\n\nTodos o
+ s prazos: https://degrau.eu/prazos/#artistico-admissao
+URL:https://degrau.eu/ciclos/1-e-2-ciclo/#artistico
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Provas de admissão ao ensino artístico (música e dan
+ ça)
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:artistico-admissao-preparar-2@degrau.eu
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Provas de admissão ao ensino artístico (música e d
+ ança)
+DESCRIPTION:Abre em breve. É altura de preparar. Para estudar música ou 
+ dança no ensino artístico (articulado a partir do 5.º ano\, ou no secu
+ ndário) faz-se uma prova de admissão no conservatório ou na escola art
+ ística. Cada escola marca as suas datas\, normalmente na primavera\, e a
+ s vagas são limitadas: pergunta cedo na escola mais perto.\n\nAs datas e
+ xatas mudam todos os anos: confirma sempre na página oficial.\n\nTodos o
+ s prazos: https://degrau.eu/prazos/#artistico-admissao
+URL:https://degrau.eu/ciclos/1-e-2-ciclo/#artistico
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Provas de admissão ao ensino artístico (música
+  e dança)
 TRIGGER;RELATED=START:PT9H
 END:VALARM
 END:VEVENT

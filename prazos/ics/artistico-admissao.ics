@@ -1,0 +1,58 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Degrau//Prazos//PT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Degrau: Provas de admissão ao ensino artístico (música e d
+ ança)
+X-WR-TIMEZONE:Europe/Lisbon
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+BEGIN:VEVENT
+UID:artistico-admissao-abre-4@degrau.eu
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+RRULE:FREQ=YEARLY
+SUMMARY:Abre: Provas de admissão ao ensino artístico (música e dança)
+DESCRIPTION:Normalmente aberto de abril a junho. Para estudar música ou d
+ ança no ensino artístico (articulado a partir do 5.º ano\, ou no secun
+ dário) faz-se uma prova de admissão no conservatório ou na escola art
+ ística. Cada escola marca as suas datas\, normalmente na primavera\, e a
+ s vagas são limitadas: pergunta cedo na escola mais perto.\n\nAs datas e
+ xatas mudam todos os anos: confirma sempre na página oficial.\n\nTodos o
+ s prazos: https://degrau.eu/prazos/#artistico-admissao
+URL:https://degrau.eu/ciclos/1-e-2-ciclo/#artistico
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Abre: Provas de admissão ao ensino artístico (música e dan
+ ça)
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:artistico-admissao-preparar-2@degrau.eu
+DTSTAMP:20261129T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+RRULE:FREQ=YEARLY
+SUMMARY:Prepara já: Provas de admissão ao ensino artístico (música e d
+ ança)
+DESCRIPTION:Abre em breve. É altura de preparar. Para estudar música ou 
+ dança no ensino artístico (articulado a partir do 5.º ano\, ou no secu
+ ndário) faz-se uma prova de admissão no conservatório ou na escola art
+ ística. Cada escola marca as suas datas\, normalmente na primavera\, e a
+ s vagas são limitadas: pergunta cedo na escola mais perto.\n\nAs datas e
+ xatas mudam todos os anos: confirma sempre na página oficial.\n\nTodos o
+ s prazos: https://degrau.eu/prazos/#artistico-admissao
+URL:https://degrau.eu/ciclos/1-e-2-ciclo/#artistico
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Prepara já: Provas de admissão ao ensino artístico (música
+  e dança)
+TRIGGER;RELATED=START:PT9H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
