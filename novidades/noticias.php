@@ -1,5 +1,8 @@
 <?php
-// Degrau: notícias de educação das fontes oficiais, universidades e politécnicos.
+// Degrau: notícias de educação das fontes oficiais e avisos de TODAS as universidades, politécnicos e escolas
+// (públicas, privadas e não integradas). 29 Nov 2026: fontes do superior em fontes.json (gerado por superior_durante.py
+// a partir da recolha das ligações oficiais), páginas de mobilidade e de ação social, pedidos em paralelo, recolha por
+// partes com limite de tempo (continua no dia seguinte onde parou) e cada aviso arrumado por tema com palavras-chave (sem IA).
 // Recolha: corre uma vez por dia, chamada no fim do cron diário dos avisos (avisos/enviar.php), no próprio servidor.
 // Guarda só título, data, fonte e ligação, fora da pasta pública (../../degrau-noticias/noticias.json).
 // Uma fonte que falhe não para as outras e não apaga o que já havia dela.
@@ -45,10 +48,24 @@ const DN_FONTES = [ // [nome, página, tipo] tipo o = oficial, s = ensino superi
     ['Politécnico de Beja', 'https://www.ipbeja.pt/', 's'],
     ['Politécnico de Setúbal', 'https://www.ips.pt/', 's'],
 ];
-const DN_POR_FONTE = 5;   // no máximo, por recolha
+const DN_POR_FONTE = 6;   // no máximo, por recolha e por página
 const DN_DIAS = 60;       // notícias mais antigas saem
-const DN_MAX = 200;
-const DN_PALAVRAS = '~(noticia|news|destaque|atualidade|actualidade|comunicado|agenda/[^/]+/.)~i';
+const DN_MAX = 2500;
+const DN_TEMPO = 240;     // segundos por chamada; o resto fica para a chamada seguinte
+const DN_PARALELO = 12;
+const DN_PALAVRAS = '~(noticia|news|destaque|atualidade|actualidade|comunicado|aviso|edital|agenda/[^/]+/.|evento/[^/]+|eventos/[^/]+/?.)~i';
+// páginas de tema (mobilidade, ação social): só ligações cujo texto é um aviso
+const DN_AVISO = '~(candidatura|edital|aviso|concurso|sess[aã]o|prazo|inscri[cç]|abert|resultados|seria[cç][aã]o|202\\d/2\\d|202\\d)~iu';
+// temas (título e endereço); o primeiro que bater ganha
+const DN_TEMAS = [
+    'mobilidade' => '~erasmus|mobilidade|almeida garrett|vasco da gama|interc[aâ]mbio|outgoing|incoming|estudar no estrangeiro|semestre (no|l[aá]) fora|\\bfulbright\\b~iu',
+    'bolsas' => '~\\bbolsas?\\b|a[cç][aã]o social|\\bsas\\b|propina|resid[eê]ncias? (de )?estudantes|alojamento|m[eé]rito|\\bfct\\b|financiamento|scholarship|pr[eé]mio~iu',
+    'emprego' => '~emprego|est[aá]gio|feira|recrutamento|carreira|career|job|empregabilidade|sa[ií]das profissionais|empresas?\\b|alumni|internship~iu',
+    'mudanca' => '~mudan[cç]a de (par|curso)|reingresso|transfer[eê]ncia|unidades curriculares isoladas|cadeiras isoladas|regimes? especia|concursos? especia|maiores de 23|\\bm23\\b~iu',
+    'candidaturas' => '~mestrado|doutoramento|p[oó]s.gradua|\\bctesp\\b|candidatura|\\bacesso\\b|ingresso|matr[ií]cula|inscri[cç][oõ]es|admiss|vagas|\\bphd\\b|master~iu',
+    'apoios' => '~trabalhador.estudante|estatuto|necessidades (educativas )?especiais|inclus[aã]o|psicol[oó]g|sa[uú]de mental|bem.estar|provedor|acessibilidade|defici[eê]ncia~iu',
+    'sessoes' => '~sess[aã]o|sess[oõ]es|webinar|workshop|open day|dia aberto|semin[aá]rio|confer[eê]ncia|palestra|jornadas|semana|aula aberta~iu',
+];
 const DN_MESES = ['janeiro'=>1,'fevereiro'=>2,'março'=>3,'marco'=>3,'abril'=>4,'maio'=>5,'junho'=>6,'julho'=>7,'agosto'=>8,'setembro'=>9,'outubro'=>10,'novembro'=>11,'dezembro'=>12,
     'jan'=>1,'fev'=>2,'mar'=>3,'abr'=>4,'mai'=>5,'jun'=>6,'jul'=>7,'ago'=>8,'set'=>9,'out'=>10,'nov'=>11,'dez'=>12];
 
@@ -119,8 +136,8 @@ function dn_feed(string $xml, string $nome, string $tipo): array {
     return $its;
 }
 
-function dn_da_fonte(string $nome, string $url, string $tipo): array {
-    $html = dn_buscar($url);
+function dn_da_fonte(string $nome, string $url, string $tipo, string $html = '', string $modo = 'p'): array {
+    if ($html === '') $html = dn_buscar($url);
     if (!preg_match('~charset=["\']?utf-8~i', substr($html, 0, 3000)) && !mb_check_encoding($html, 'UTF-8')) $html = mb_convert_encoding($html, 'UTF-8', 'ISO-8859-1');
     $doc = new DOMDocument();
     libxml_use_internal_errors(true);
@@ -128,6 +145,7 @@ function dn_da_fonte(string $nome, string $url, string $tipo): array {
     libxml_clear_errors();
     $xp = new DOMXPath($doc);
     foreach ($xp->query('//link[@rel="alternate"][contains(@type,"rss+xml") or contains(@type,"atom+xml")]/@href') as $h) {
+        if ($modo !== 'p') break;
         try { $its = dn_feed(dn_buscar(dn_abs($h->value, $url)), $nome, $tipo); if ($its) return [$its, 'feed']; } catch (Throwable $e) {}
         break;
     }
@@ -137,10 +155,12 @@ function dn_da_fonte(string $nome, string $url, string $tipo): array {
         $u = strtok(dn_abs(trim($a->getAttribute('href')), $url), '#');
         $t = trim(preg_replace('~\s+~u', ' ', $a->textContent));
         if (dn_dominio($u) !== $dom || rtrim($u, '/') === rtrim($url, '/') || isset($vistos[$u])) continue;
-        if (!preg_match(DN_PALAVRAS, parse_url($u, PHP_URL_PATH) . '?' . parse_url($u, PHP_URL_QUERY))) continue;
+        $cam = parse_url($u, PHP_URL_PATH) . '?' . parse_url($u, PHP_URL_QUERY);
+        if ($modo === 't') { if (!preg_match(DN_AVISO, $t) || preg_match('~\\.(jpe?g|png)$~i', $cam)) continue; }
+        elseif (!preg_match(DN_PALAVRAS, $cam)) continue;
         if (preg_match('~[?&](page|pagina)=~', $u) || preg_match('~/(noticias|news|destaques|agenda)/?$~i', $u)) continue;
         $len = mb_strlen($t, 'UTF-8');
-        if ($len < 30 || $len > 220 || preg_match('~^(ver|ler|saber) mais|todas as not~iu', $t)) continue;
+        if ($len < 30 || $len > 220 || preg_match('~^(ver|ler|saber) mais|todas as not|cookies|pol[ií]tica de privacidade~iu', $t)) continue;
         // a data costuma estar no bloco à volta da ligação
         $d = ''; $n = $a;
         for ($k = 0; $k < 4 && $n && !$d; $k++) {
@@ -156,45 +176,106 @@ function dn_da_fonte(string $nome, string $url, string $tipo): array {
     return [$its, 'página'];
 }
 
+function dn_tema(array $n): string {
+    $t = ($n['titulo'] ?? '') . ' ' . rawurldecode(str_replace(['-', '_'], ' ', (string)parse_url($n['url'] ?? '', PHP_URL_PATH)));
+    foreach (DN_TEMAS as $k => $rx) if (preg_match($rx, $t)) return $k;
+    return '';
+}
+
+// Fontes: oficiais (acima) + superior de fontes.json (todas as instituições). Sem fontes.json, fica a lista antiga.
+function dn_fontes(): array {
+    $f = __DIR__ . '/fontes.json';
+    $J = is_file($f) ? (json_decode((string)file_get_contents($f), true) ?: []) : [];
+    $L = [];
+    foreach (DN_FONTES as $x) if ($x[2] === 'o' || !$J) $L[] = ['nome' => $x[0], 'url' => $x[1], 'tipo' => $x[2], 'modo' => 'p'];
+    foreach ($J['fontes'] ?? [] as $x) $L[] = $x;
+    return $L;
+}
+
 function dn_ler(): array {
     $f = dn_dir() . '/noticias.json';
     return is_file($f) ? (json_decode((string)file_get_contents($f), true) ?: []) : [];
 }
 
+// Vários pedidos ao mesmo tempo (curl_multi). Devolve [url => html ou Exception].
+function dn_buscar_varios(array $urls): array {
+    $out = [];
+    if (!function_exists('curl_multi_init')) { foreach ($urls as $u) { try { $out[$u] = dn_buscar($u); } catch (Throwable $e) { $out[$u] = $e; } } return $out; }
+    $mh = curl_multi_init(); $hs = [];
+    foreach ($urls as $u) {
+        $c = curl_init($u);
+        curl_setopt_array($c, [CURLOPT_RETURNTRANSFER => true, CURLOPT_FOLLOWLOCATION => true, CURLOPT_MAXREDIRS => 4,
+            CURLOPT_CONNECTTIMEOUT => 6, CURLOPT_TIMEOUT => 15, CURLOPT_ENCODING => '',
+            CURLOPT_USERAGENT => 'Mozilla/5.0 (compatible; DegrauNoticias/1.1; +https://degrau.eu/)',
+            CURLOPT_HTTPHEADER => ['Accept-Language: pt-PT,pt;q=0.9']]);
+        curl_multi_add_handle($mh, $c); $hs[$u] = $c;
+    }
+    do { $st = curl_multi_exec($mh, $corre); if ($corre) curl_multi_select($mh, 1.0); } while ($corre && $st == CURLM_OK);
+    foreach ($hs as $u => $c) {
+        $r = curl_multi_getcontent($c); $code = curl_getinfo($c, CURLINFO_HTTP_CODE);
+        $out[$u] = ($r === null || $r === '' || $code >= 400 || $code == 0) ? new Exception("HTTP $code") : (string)$r;
+        curl_multi_remove_handle($mh, $c); curl_close($c);
+    }
+    curl_multi_close($mh);
+    return $out;
+}
+
+// Uma volta completa a todas as fontes por dia. Cada chamada trabalha no máximo DN_TEMPO segundos e guarda onde parou
+// (cursor); a chamada seguinte continua. Só recomeça a volta quando a anterior acabou há mais de 20 horas.
 function dn_recolher(bool $forcar = false): array {
     date_default_timezone_set('Europe/Lisbon');
     $D = dn_ler();
-    if (!$forcar && isset($D['quando']) && strtotime($D['quando']) > time() - 20 * 3600) return ['ok' => true, 'saltado' => 'já recolhido hoje'];
-    @set_time_limit(600);
+    $F = dn_fontes();
+    $cur = (int)($D['cursor'] ?? 0);
+    if ($cur >= count($F)) $cur = 0;
+    if ($cur === 0 && !$forcar && isset($D['volta']) && strtotime($D['volta']) > time() - 20 * 3600) return ['ok' => true, 'saltado' => 'volta de hoje já feita'];
+    @set_time_limit(DN_TEMPO + 120);
+    $t0 = time();
     $hoje = date('Y-m-d');
     $por = [];
     foreach ($D['noticias'] ?? [] as $n) $por[$n['url']] = $n;
-    $resumo = [];
-    foreach (DN_FONTES as [$nome, $url, $tipo]) {
-        try {
-            [$its, $como] = dn_da_fonte($nome, $url, $tipo);
-            $novas = 0;
-            foreach ($its as $n) {
-                if ($n['data'] && $n['data'] > $hoje) $n['data'] = '';
-                if (isset($por[$n['url']])) { $por[$n['url']]['titulo'] = $n['titulo']; if ($n['data']) $por[$n['url']]['data'] = $n['data']; }
-                else { $n['visto'] = $hoje; $por[$n['url']] = $n; $novas++; }
+    $resumo = $cur ? ($D['fontes'] ?? []) : [];
+    while ($cur < count($F) && time() - $t0 < DN_TEMPO) {
+        $lote = array_slice($F, $cur, DN_PARALELO);
+        $pags = dn_buscar_varios(array_values(array_unique(array_column($lote, 'url'))));
+        foreach ($lote as $x) {
+            $chave = $x['nome'] . ($x['modo'] === 't' ? ' (' . ($x['tema'] ?? 'tema') . ')' : '');
+            try {
+                $h = $pags[$x['url']] ?? new Exception('sem resposta');
+                if ($h instanceof Throwable) throw $h;
+                [$its, $como] = dn_da_fonte($x['nome'], $x['url'], $x['tipo'], $h, $x['modo'] ?? 'p');
+                $novas = 0;
+                foreach ($its as $n) {
+                    if ($n['data'] && $n['data'] > $hoje) $n['data'] = '';
+                    $n['d'] = $x['d'] ?? dn_dominio($x['url']);
+                    if (!empty($x['setor'])) $n['setor'] = $x['setor'];
+                    $n['tema'] = dn_tema($n) ?: ($x['tema'] ?? '');
+                    if (isset($por[$n['url']])) { $por[$n['url']]['titulo'] = $n['titulo']; if ($n['data']) $por[$n['url']]['data'] = $n['data']; $por[$n['url']] += $n; }
+                    else { $n['visto'] = $hoje; $por[$n['url']] = $n; $novas++; }
+                }
+                $resumo[$chave] = count($its) . " ($como), $novas novas";
+            } catch (Throwable $e) {
+                $resumo[$chave] = 'falhou: ' . $e->getMessage();
             }
-            $resumo[$nome] = count($its) . " ($como), $novas novas";
-        } catch (Throwable $e) {
-            $resumo[$nome] = 'falhou: ' . $e->getMessage();
         }
+        $cur += count($lote);
     }
+    $acabou = $cur >= count($F);
     $lim = date('Y-m-d', time() - DN_DIAS * 86400);
     $lista = array_values(array_filter($por, fn($n) => ($n['data'] ?: $n['visto']) >= $lim));
+    foreach ($lista as &$n) if (!isset($n['tema'])) $n['tema'] = dn_tema($n);
+    unset($n);
     usort($lista, fn($a, $b) => strcmp(($b['data'] ?: $b['visto']) . $b['visto'], ($a['data'] ?: $a['visto']) . $a['visto']));
-    $D = ['quando' => date('c'), 'noticias' => array_slice($lista, 0, DN_MAX), 'fontes' => $resumo];
+    $D = ['quando' => date('c'), 'volta' => $acabou ? date('c') : ($D['volta'] ?? null), 'cursor' => $acabou ? 0 : $cur,
+          'total_fontes' => count($F), 'noticias' => array_slice($lista, 0, DN_MAX), 'fontes' => $resumo];
     $f = dn_dir() . '/noticias.json';
     file_put_contents("$f.tmp", json_encode($D, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES));
     rename("$f.tmp", $f);
-    return ['ok' => true, 'noticias' => count($D['noticias']), 'fontes' => $resumo];
+    return ['ok' => true, 'noticias' => count($D['noticias']), 'fontes_nesta_chamada' => count($resumo), 'cursor' => $D['cursor'], 'de' => count($F), 'acabou' => $acabou];
 }
 
 // Pedido direto: linha de comandos recolhe; pela web devolve o que está guardado.
+// Filtros pela web: ?d=dominio (avisos de uma instituição), ?tema=mobilidade, ?n=40 (quantos), ?estado=1 (resumo das fontes).
 if (realpath($_SERVER['SCRIPT_FILENAME'] ?? '') === realpath(__FILE__)) {
     if (PHP_SAPI === 'cli') {
         echo json_encode(dn_recolher(in_array('--forcar', $argv ?? [], true)), JSON_UNESCAPED_UNICODE | JSON_PRETTY_PRINT), "\n";
@@ -202,6 +283,16 @@ if (realpath($_SERVER['SCRIPT_FILENAME'] ?? '') === realpath(__FILE__)) {
         header('Content-Type: application/json; charset=utf-8');
         header('Cache-Control: public, max-age=3600');
         $D = dn_ler();
-        echo json_encode(['quando' => $D['quando'] ?? null, 'noticias' => $D['noticias'] ?? []], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+        $L = $D['noticias'] ?? [];
+        foreach ($L as &$n) if (!isset($n['tema'])) $n['tema'] = dn_tema($n);
+        unset($n);
+        $dd = strtolower(preg_replace('~[^a-z0-9.-]~i', '', (string)($_GET['d'] ?? '')));
+        $tm = preg_replace('~[^a-z]~', '', (string)($_GET['tema'] ?? ''));
+        if ($dd !== '') $L = array_values(array_filter($L, fn($n) => ($n['d'] ?? dn_dominio($n['url'])) === $dd));
+        if ($tm !== '') $L = array_values(array_filter($L, fn($n) => ($n['tema'] ?? '') === $tm));
+        $max = max(1, min(DN_MAX, (int)($_GET['n'] ?? DN_MAX)));
+        $R = ['quando' => $D['volta'] ?? ($D['quando'] ?? null), 'noticias' => array_slice($L, 0, $max)];
+        if (!empty($_GET['estado'])) $R = ['quando' => $D['quando'] ?? null, 'volta' => $D['volta'] ?? null, 'cursor' => $D['cursor'] ?? 0, 'total_fontes' => $D['total_fontes'] ?? null, 'fontes' => $D['fontes'] ?? []];
+        echo json_encode($R, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
     }
 }
