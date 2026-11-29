@@ -585,3 +585,14 @@ footer nav.rod3 b{font-size:12.5px;letter-spacing:.06em;text-transform:uppercase
 @media print{footer nav.rod3{display:none!important}}
 /* fim rodapé 3 colunas */
 /*sd*/.sd-esc input{width:100%;max-width:560px;font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg);margin:6px 0 10px}.sd-esc label{display:block;font-weight:600}.sd-lig{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px 16px;padding-left:18px}.sd-btn{font:inherit;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--fg);cursor:pointer}.sd-mais{margin-top:8px}.jea-av h3{margin-top:14px}/*/sd*/
+/* 29/11: conta no IEFP Online */
+main[data-ct] .ct-id .iefp-conta{margin:10px 0 0;font-size:14px;color:rgba(255,255,255,.82);max-width:62ch}
+.iefp-conta summary{cursor:pointer;list-style:none}
+.iefp-conta summary::-webkit-details-marker{display:none}
+.iefp-conta summary span{color:#F2B705;text-decoration:underline;white-space:nowrap}
+.iefp-conta summary span::after{content:" ▾"}
+.iefp-conta[open] summary span::after{content:" ▴"}
+.iefp-conta ol{margin:8px 0 6px;padding-left:20px}
+.iefp-conta li{margin:3px 0}
+.iefp-conta p{margin:4px 0 0;font-size:13px}
+main[data-ct] .ct-id .iefp-conta a{color:#fff;text-decoration:underline}
