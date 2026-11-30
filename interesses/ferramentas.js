@@ -31,7 +31,25 @@
     E: ['Convencer outras pessoas a seguir uma ideia tua', 'Vender um produto ou negociar um preço', 'Liderar uma equipa ou um grupo de trabalho', 'Abrir e gerir o teu próprio negócio', 'Falar em público ou apresentar um projeto', 'Organizar um evento e decidir quem faz o quê', 'Defender uma posição num debate ou numa reunião'],
     C: ['Manter uma lista, um arquivo ou uma tabela bem arrumados', 'Fazer contas e controlar um orçamento', 'Rever documentos e encontrar erros', 'Seguir procedimentos com passos certos', 'Organizar horários, stocks ou inventários', 'Tratar de papelada e formulários com cuidado', 'Usar o computador para tratar dados e tabelas']
   };
-  var PERG = []; for (var j = 0; j < 7; j++) 'RIASEC'.split('').forEach(function (k, i) { PERG.push({ t: k, f: FR[k][(j + i) % 7] }); });
+  // Banco alargado (30/11/2026): mais 14 frases por tipo. Cada vez sai uma combinação diferente.
+  var FR2 = {
+    R: ['Montar uma estante seguindo as instruções', 'Pintar as paredes de uma casa', 'Trabalhar numa oficina de automóveis', 'Plantar árvores e cuidar de um jardim', 'Pilotar um drone ou um barco', 'Soldar peças de metal', 'Combater incêndios no terreno', 'Fazer a manutenção de painéis solares', 'Treinar um cão ou cuidar de cavalos', 'Montar o palco e as luzes de um concerto', 'Pescar ou trabalhar num barco', 'Arranjar um telemóvel ou um computador por dentro', 'Fazer trabalhos de carpintaria', 'Fazer desporto ao ar livre como trabalho'],
+    I: ['Estudar o corpo humano e como funciona', 'Descobrir como se formaram as rochas e as montanhas', 'Programar um robô para resolver um problema', 'Investigar uma doença das plantas', 'Ler um artigo científico e tirar conclusões', 'Testar se um medicamento funciona', 'Observar animais e anotar o que fazem', 'Calcular a trajetória de um satélite', 'Perceber porque é que os preços sobem', 'Estudar o cérebro e a memória', 'Fazer perguntas até chegar ao fundo de um assunto', 'Analisar a água de um rio para ver se está poluída', 'Resolver um quebra-cabeças difícil', 'Investigar a história de um lugar antigo'],
+    A: ['Criar a banda desenhada de uma história', 'Compor uma música no computador', 'Fazer cerâmica ou esculturas', 'Escrever o guião de um filme', 'Maquilhar atores para uma peça', 'Inventar personagens para um jogo', 'Desenhar joias ou acessórios', 'Fazer o cenário de uma peça de teatro', 'Escrever crónicas para um jornal', 'Tirar fotografias de moda', 'Criar a decoração de uma festa', 'Animar desenhos no computador', 'Cozinhar pratos com uma apresentação original', 'Transformar uma peça de roupa velha numa nova'],
+    S: ['Acompanhar uma criança com dificuldades', 'Treinar uma equipa de jovens', 'Ajudar uma família a resolver um problema', 'Ensinar um adulto a ler', 'Prestar os primeiros socorros a alguém', 'Ajudar dois colegas zangados a entenderem-se', 'Apoiar pessoas que chegaram de outro país', 'Fazer companhia a quem está sozinho', 'Ajudar alguém a encontrar emprego', 'Explicar a um doente o seu tratamento', 'Animar atividades num lar de idosos', 'Ensinar uma pessoa a usar o telemóvel', 'Orientar jovens que não sabem o que fazer', 'Trabalhar num jardim de infância'],
+    E: ['Convencer uma empresa a apoiar um projeto', 'Gerir uma loja ou um restaurante', 'Ser delegado de turma ou representante', 'Lançar uma marca nas redes sociais', 'Negociar com fornecedores', 'Angariar dinheiro para uma causa', 'Dirigir uma reunião', 'Criar uma empresa com amigos', 'Candidatar-te a um cargo e fazer campanha', 'Vender bilhetes para um espetáculo', 'Tomar decisões quando há pouco tempo', 'Representar um clube ou uma associação', 'Organizar uma feira ou um mercado', 'Gerir o dinheiro e os lucros de um projeto'],
+    C: ['Registar as entradas e saídas de um armazém', 'Verificar se as contas de uma empresa batem certo', 'Arrumar fotografias e ficheiros em pastas', 'Preencher declarações de impostos', 'Fazer um plano de estudo semanal e cumpri-lo', 'Controlar prazos e datas de entrega', 'Conferir encomendas antes de saírem', 'Organizar a biblioteca da escola', 'Escrever as atas das reuniões', 'Gerir a agenda de outra pessoa', 'Classificar documentos por assunto', 'Calcular salários e descontos', 'Manter uma base de dados atualizada', 'Fazer listas de verificação para não falhar nada']
+  };
+  'RIASEC'.split('').forEach(function (k) { FR[k] = FR[k].concat(FR2[k]); });
+  function baralha(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  // n frases por tipo, tiradas à sorte do banco, intercaladas para não aparecerem seguidas do mesmo tipo
+  function sorteia(n, banco) {
+    banco = banco || FR; var s = {}, out = [];
+    'RIASEC'.split('').forEach(function (k) { s[k] = baralha(banco[k].slice()).slice(0, n); });
+    for (var j = 0; j < n; j++) baralha('RIASEC'.split('')).forEach(function (k) { out.push({ t: k, f: s[k][j] }); });
+    return out;
+  }
+  var PERG = sorteia(7);
   var RESP = [['Nada', 0], ['Pouco', 1], ['Gosto', 2], ['Adoro', 3]];
 
   // Jogo: os 15 pares possíveis entre os seis tipos, cada tipo aparece 5 vezes.
@@ -83,13 +101,42 @@
   function cartao(p, pct, extra) {
     var o = ordem(p.r);
     return '<a class="fi-prof" href="' + esc(p.u) + '">' + (p.img ? '<img loading="lazy" src="' + esc(p.img) + '" alt="">' : '<span class="fi-sem"></span>') +
-      '<span class="fi-pt">' + (pct != null ? '<i class="fi-pct" style="--p:' + pct + '">' + pct + '%</i>' : '') + '<b>' + esc(p.n) + '</b><small>' + esc(p.d) + '</small>' +
+      '<span class="fi-pt">' + (pct != null ? '<i class="fi-pct" style="--p:' + pct + '" title="' + banda(pct) + '">' + pct + '%</i>' : '') + '<b>' + esc(p.n) + '</b><small>' + esc(p.d) + '</small>' +
       '<em>' + [o[0], o[1]].map(function (k) { return '<u style="--c:' + T[k].c + '">' + T[k].e + ' ' + esc(T[k].n) + '</u>'; }).join('') + '</em>' + (extra || '') + '</span></a>';
   }
 
   // ---------- resultado (teste e jogo) ----------
-  function resultado(app, v, max, origem) {
-    if (origem.indexOf('partilhado') < 0) lsSet('degrau-perfil', JSON.stringify({ v: v.map(function (x) { return Math.round(x / max * 9); }), o: origem, d: new Date().toISOString().slice(0, 10) }));
+  // ---------- quadro para ler o resultado (fixo) ----------
+  function banda(p) { return p >= 85 ? 'Muito parecida contigo' : p >= 70 ? 'Parecida contigo' : p >= 55 ? 'Algumas coisas em comum' : 'Pouco a ver contigo'; }
+  function forca(v, max) {
+    var s = v.map(function (x) { return x / max; }).sort(function (a, b) { return b - a; });
+    if (s[0] < 0.35) return ['baixo', 'Quase tudo baixo', 'Disseste que não a quase tudo. Pode ser cansaço, ou ainda não encontraste o que te puxa. Experimenta outra ferramenta noutro dia.'];
+    if (s[0] - s[5] < 0.2) return ['equil', 'Equilibrado', 'Os teus gostos estão espalhados. É normal, sobretudo antes dos 18 anos: vale a pena explorar várias áreas antes de fechar portas.'];
+    if (s[1] - s[2] >= 0.12 && s[0] - s[5] >= 0.3) return ['def', 'Bem definido', 'Dois tipos ficam claramente à frente dos outros. As profissões do topo da lista são um bom sítio para começar.'];
+    return ['meio', 'A meio', 'Há tipos à frente, mas sem grande distância. Olha para as profissões do topo e também para as seguintes.'];
+  }
+  function quadro(v, max) {
+    var f = forca(v, max);
+    return '<details class="fi-quadro"><summary>Como ler este resultado</summary><div class="fi-quadro-g">' +
+      '<div><h4>As barras dos seis tipos</h4><p>100 % quer dizer que respondeste o máximo em tudo o que era desse tipo. Conta mais a <b>ordem</b> dos tipos do que o número.</p>' +
+      '<p class="fi-forca fi-forca-' + f[0] + '"><b>O teu perfil: ' + f[1] + '.</b> ' + f[2] + '</p></div>' +
+      '<div><h4>A percentagem das profissões</h4><ul class="fi-bandas"><li><i style="--p:92"></i><b>85 a 100 %</b> muito parecida contigo</li><li><i style="--p:77"></i><b>70 a 84 %</b> parecida</li><li><i style="--p:62"></i><b>55 a 69 %</b> algumas coisas em comum</li><li><i style="--p:40"></i><b>abaixo de 55 %</b> pouco a ver</li></ul>' +
+      '<p>Compara a <b>forma</b> dos teus gostos com a dos gostos que a profissão pede. Não mede o jeito, as notas nem se há emprego.</p></div>' +
+      '<div><h4>Quanto podes confiar</h4><p>Uma ferramenta sozinha é só uma pista. Faz duas ou três diferentes: se derem parecido, a pista é forte. Vê tudo junto em <a href="/interesses/resultados/">O meu painel</a>.</p></div>' +
+      '</div></details>';
+  }
+  // todos os resultados ficam só neste aparelho: { ferramenta: { v: [0..9 x6], d: data } }
+  function guarda(origem, v, max) {
+    var base = origem.replace('-partilhado', ''), R = {};
+    try { R = JSON.parse(lsGet('degrau-resultados') || '{}') || {}; } catch (e) {}
+    var n = v.map(function (x) { return Math.max(0, Math.min(9, Math.round(x / max * 9))); });
+    R[base] = { v: n, d: new Date().toISOString().slice(0, 10) };
+    lsSet('degrau-resultados', JSON.stringify(R));
+    lsSet('degrau-perfil', JSON.stringify({ v: n, o: base, d: R[base].d }));
+    return Object.keys(R).length;
+  }
+  function resultado(app, v, max, origem, extra) {
+    var feitas = origem.indexOf('partilhado') < 0 ? guarda(origem, v, max) : 0;
     conta('resultado-' + origem);
     var o = ordem(v), a = T[o[0]], b = T[o[1]], cod = cod2(v.map(function (x) { return x / max * 9; }));
     try { history.replaceState(null, '', '#r=' + cod); } catch (e) {}
@@ -98,14 +145,16 @@
       '<p>' + esc(a.d) + '</p><p>' + esc(b.d) + '</p>' +
       '<ul class="fi-barras">' + o.map(function (k) { var pc = Math.round(v[k] / max * 100); return '<li><span>' + T[k].e + ' ' + esc(T[k].n) + '</span><i style="--p:' + pc + '%;--c:' + T[k].c + '"></i><b>' + pc + '%</b></li>'; }).join('') + '</ul>' +
       '<p class="fi-acoes"><button type="button" class="btn" id="fi-partilha">Partilhar o resultado</button> <button type="button" class="ligacao" id="fi-denovo">Fazer de novo</button></p></div></div>' +
+      quadro(v, max) + (extra || '') +
+      (feitas ? '<a class="fi-painel-lig" href="/interesses/resultados/"><b>O meu painel</b><span>' + (feitas > 1 ? 'Já fizeste ' + feitas + ' ferramentas. Vê onde concordam e onde não.' : 'Fizeste 1 de 11 ferramentas. Faz mais duas para veres se dão o mesmo.') + '</span></a>' : '') +
       '<div id="fi-profs"></div><div class="fi-mais-int"><h3>Explora também no mapa</h3><p>' +
       uniq(a.int.concat(b.int)).map(function (i) { return '<a class="chip" href="/interesses/#' + i + '">' + esc(INT[i]) + '</a>'; }).join(' ') + '</p></div>' +
-      (origem.indexOf('partilhado') >= 0 ? '<p class="fi-nota">Este é um resultado partilhado. <a href="' + location.pathname + '">Faz tu também</a>.</p>' : '<p class="fi-nota">Guardámos este resultado só neste aparelho, para o mapa te mostrar as profissões mais parecidas contigo. <button type="button" class="ligacao" id="fi-apaga">Apagar</button>. Os gostos mudam: volta a fazer daqui a uns meses.</p>') + '</div>';
+      (origem.indexOf('partilhado') >= 0 ? '<p class="fi-nota">Este é um resultado partilhado. <a href="' + location.pathname + '">Faz tu também</a>.</p>' : '<p class="fi-nota">Guardámos este resultado só neste aparelho (não vai para lado nenhum), para o mapa, o painel e as páginas de profissão te mostrarem o que é mais parecido contigo. <button type="button" class="ligacao" id="fi-apaga">Apagar tudo</button>. Os gostos mudam: volta a fazer daqui a uns meses.</p>') + '</div>';
     app.innerHTML = h;
     app.scrollIntoView({ behavior: 'smooth', block: 'start' });
     listaProfs(document.getElementById('fi-profs'), v);
     document.getElementById('fi-denovo').onclick = function () { try { history.replaceState(null, '', location.pathname); } catch (e) {} iniciar(); };
-    var ap = document.getElementById('fi-apaga'); if (ap) ap.onclick = function () { lsSet('degrau-perfil', null); this.parentNode.textContent = 'Apagado. Este aparelho já não guarda o teu resultado.'; };
+    var ap = document.getElementById('fi-apaga'); if (ap) ap.onclick = function () { lsSet('degrau-perfil', null); lsSet('degrau-resultados', null); this.parentNode.textContent = 'Apagado. Este aparelho já não guarda o teu resultado.'; };
     document.getElementById('fi-partilha').onclick = function () {
       var url = location.origin + location.pathname + '#r=' + cod, t = 'O meu perfil no Degrau: ' + a.n + ' com ' + b.n;
       if (navigator.share) navigator.share({ title: t, url: url }).catch(function () {});
@@ -146,7 +195,7 @@
 
   // ---------- teste ----------
   function teste(app) {
-    var resp = [], i = 0;
+    var resp = [], i = 0; PERG = sorteia(7);
     function passo() {
       if (i >= PERG.length) {
         var v = [0, 0, 0, 0, 0, 0]; PERG.forEach(function (q, k) { v['RIASEC'.indexOf(q.t)] += resp[k]; });
@@ -306,13 +355,18 @@
   }
 
   // ---------- arranque ----------
-  var app = document.getElementById('fi-app'), modo = app && app.dataset.modo;
-  function iniciar() { if (modo === 'teste') teste(app); else if (modo === 'jogo') jogo(app); }
+  var app = document.getElementById('fi-app'), modo = app && app.dataset.modo, M = window.DegrauM || {};
+  // métodos novos (metodos.js) recebem estas peças
+  var API = { T: T, INT: INT, FR: FR, esc: esc, get: get, conta: conta, lsGet: lsGet, lsSet: lsSet, baralha: baralha, sorteia: sorteia, ordem: ordem, corr: corr, afin: afin,
+    hexagono: hexagono, cartao: cartao, banda: banda, forca: forca, quadro: quadro, resultado: function (a, v, m, o, x) { resultado(a, v, m, o, x); }, uniq: uniq };
+  window.DegrauFI = API;
+  function iniciar() { if (modo === 'teste') teste(app); else if (modo === 'jogo') jogo(app); else if (M[modo]) M[modo](app, API); }
   if (app) {
     if (modo === 'comparar') comparar(app);
+    else if (modo === 'painel') { if (M.painel) M.painel(app, API); }
     else {
       var r = (location.hash.match(/^#r=(\d{6})$/) || [])[1];
-      if (r) resultado(app, lerCod(r), 9, modo === 'jogo' ? 'jogo-partilhado' : 'teste-partilhado'); else iniciar();
+      if (r) resultado(app, lerCod(r), 9, (modo === 'jogo' ? 'jogo' : modo) + '-partilhado'); else iniciar();
     }
   }
   var v = document.getElementById('vivo'); if (v) vivo(v);
