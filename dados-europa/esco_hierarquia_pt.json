@@ -1,0 +1,6781 @@
+{
+"http://data.europa.eu/esco/skill/L": {
+"nivel": 0,
+"pt": "competências e conhecimentos linguísticos",
+"en": "language skills and knowledge",
+"code": "L"
+},
+"http://data.europa.eu/esco/skill/A": {
+"nivel": 0,
+"pt": "atitudes e valores",
+"en": "attitudes and values",
+"code": "A"
+},
+"http://data.europa.eu/esco/skill/K": {
+"nivel": 0,
+"pt": "conhecimentos ",
+"en": "knowledge",
+"code": "K"
+},
+"http://data.europa.eu/esco/skill/S": {
+"nivel": 0,
+"pt": "aptidões",
+"en": "skills",
+"code": "S"
+},
+"http://data.europa.eu/esco/concept-scheme/skills": {
+"nivel": 1,
+"pt": "Competências ESCO",
+"en": "ESCO skills",
+"code": null
+},
+"http://data.europa.eu/esco/concept-scheme/skills-hierarchy": {
+"nivel": 1,
+"pt": "ESCO skills hierarchy",
+"en": "ESCO skills hierarchy",
+"code": null
+},
+"http://data.europa.eu/esco/skill/L1": {
+"nivel": 1,
+"pt": "Línguas",
+"en": "languages",
+"code": "L1"
+},
+"http://data.europa.eu/esco/skill/L2": {
+"nivel": 1,
+"pt": "Línguas clássicas",
+"en": "classical languages",
+"code": "L2"
+},
+"http://data.europa.eu/esco/skill/A2": {
+"nivel": 1,
+"pt": "valores",
+"en": "values",
+"code": "A2"
+},
+"http://data.europa.eu/esco/skill/A1": {
+"nivel": 1,
+"pt": "atitudes",
+"en": "attitudes",
+"code": "A1"
+},
+"http://data.europa.eu/esco/isced-f/04": {
+"nivel": 1,
+"pt": "ciências empresariais, administração e direito",
+"en": "business, administration and law",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/02": {
+"nivel": 1,
+"pt": "artes e humanidades",
+"en": "arts and humanities",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/99": {
+"nivel": 1,
+"pt": "área desconhecida",
+"en": "field unknown",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/06": {
+"nivel": 1,
+"pt": "tecnologias da informação e comunicação (tic)",
+"en": "information and communication technologies (icts)",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/07": {
+"nivel": 1,
+"pt": "engenharia, indústrias transformadoras e construção",
+"en": "engineering, manufacturing and construction",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/05": {
+"nivel": 1,
+"pt": "ciências naturais, matemática e estatística",
+"en": "natural sciences, mathematics and statistics",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/01": {
+"nivel": 1,
+"pt": "educação",
+"en": "education",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/08": {
+"nivel": 1,
+"pt": "agricultura, silvicultura, pescas e ciências veterinárias",
+"en": "agriculture, forestry, fisheries and veterinary",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/03": {
+"nivel": 1,
+"pt": "ciências sociais, jornalismo e informação",
+"en": "social sciences, journalism and information",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/00": {
+"nivel": 1,
+"pt": "programas e qualificações genéricos",
+"en": "generic programmes and qualifications",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/09": {
+"nivel": 1,
+"pt": "saúde e proteção social",
+"en": "health and welfare",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/10": {
+"nivel": 1,
+"pt": "serviços",
+"en": "services",
+"code": null
+},
+"http://data.europa.eu/esco/skill/S4": {
+"nivel": 1,
+"pt": "competências de gestão",
+"en": "management skills",
+"code": "S4"
+},
+"http://data.europa.eu/esco/skill/S2": {
+"nivel": 1,
+"pt": "competências em informação",
+"en": "information skills",
+"code": "S2"
+},
+"http://data.europa.eu/esco/skill/S8": {
+"nivel": 1,
+"pt": "trabalhar com máquinas e equipamento especializado",
+"en": "working with machinery and specialised equipment",
+"code": "S8"
+},
+"http://data.europa.eu/esco/skill/S5": {
+"nivel": 1,
+"pt": "trabalhar com computadores",
+"en": "working with computers",
+"code": "S5"
+},
+"http://data.europa.eu/esco/skill/S7": {
+"nivel": 1,
+"pt": "trabalhos de construção",
+"en": "constructing",
+"code": "S7"
+},
+"http://data.europa.eu/esco/skill/S1": {
+"nivel": 1,
+"pt": "comunicação, colaboração e criatividade",
+"en": "communication, collaboration and creativity",
+"code": "S1"
+},
+"http://data.europa.eu/esco/skill/S6": {
+"nivel": 1,
+"pt": "manusear e movimentar",
+"en": "handling and moving",
+"code": "S6"
+},
+"http://data.europa.eu/esco/skill/S3": {
+"nivel": 1,
+"pt": "prestar assistência e cuidados",
+"en": "assisting and caring",
+"code": "S3"
+},
+"http://data.europa.eu/esco/skill/ede98e07-f07d-41bc-99b0-f88bf0dad438": {
+"nivel": 2,
+"pt": "bengali",
+"en": "Bengali",
+"code": null
+},
+"http://data.europa.eu/esco/skill/4812a4ea-dc55-4dc6-b9b0-4a59bba2c647": {
+"nivel": 2,
+"pt": "alemão",
+"en": "German",
+"code": null
+},
+"http://data.europa.eu/esco/skill/4b9f1ae5-0ee6-4738-8999-9b8191fba808": {
+"nivel": 2,
+"pt": "romeno",
+"en": "Romanian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/a9fdd2c9-4295-4407-ba3c-1547cbce40a2": {
+"nivel": 2,
+"pt": "bósnio",
+"en": "Bosnian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/aa66a033-8522-40e9-a5c0-ff2593e2669c": {
+"nivel": 2,
+"pt": "turco",
+"en": "Turkish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/33859d93-987c-4caa-a0a9-6159ea7bbc2a": {
+"nivel": 2,
+"pt": "árabe",
+"en": "Arabic",
+"code": null
+},
+"http://data.europa.eu/esco/skill/39c675c4-af13-49db-bbed-cf762102f85e": {
+"nivel": 2,
+"pt": "japonês",
+"en": "Japanese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/bf60009d-8afb-4306-9b0d-cfe2f66ab08f": {
+"nivel": 2,
+"pt": "vietnamita",
+"en": "Vietnamese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/5b8cac19-0767-43a2-b36c-8091a2cee923": {
+"nivel": 2,
+"pt": "falar o dialeto local",
+"en": "speak dialect",
+"code": null
+},
+"http://data.europa.eu/esco/skill/b3950b87-a980-4cd4-a795-be8a9b63661d": {
+"nivel": 2,
+"pt": "lituano",
+"en": "Lithuanian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/9b0baaa7-fed3-41b7-b74e-9d459f11acfe": {
+"nivel": 2,
+"pt": "guzerate",
+"en": "Gujarati",
+"code": null
+},
+"http://data.europa.eu/esco/skill/1b7e6f56-bc73-4bcc-81ae-09252175d418": {
+"nivel": 2,
+"pt": "estónio",
+"en": "Estonian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/cad4f44b-28a8-4448-86e5-7389e5ebf3eb": {
+"nivel": 2,
+"pt": "neerlandês",
+"en": "Dutch",
+"code": null
+},
+"http://data.europa.eu/esco/skill/cb50f9cd-3638-409b-8f93-befaf17d313e": {
+"nivel": 2,
+"pt": "maltês",
+"en": "Maltese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/15f261e6-4379-437e-b137-b0c473ae3e74": {
+"nivel": 2,
+"pt": "macedónio",
+"en": "Macedonian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/8ef3eccc-a847-430e-b828-cf178803b8c1": {
+"nivel": 2,
+"pt": "romani",
+"en": "Romani",
+"code": null
+},
+"http://data.europa.eu/esco/skill/1f90c205-f869-4dcf-a374-c4fdeded9cbc": {
+"nivel": 2,
+"pt": "malaio",
+"en": "Malay",
+"code": null
+},
+"http://data.europa.eu/esco/skill/15ea7b6b-1b93-4ed8-b58a-5c54777e0832": {
+"nivel": 2,
+"pt": "biari",
+"en": "Bihari",
+"code": null
+},
+"http://data.europa.eu/esco/skill/6d3edede-8951-4621-a835-e04323300fa0": {
+"nivel": 2,
+"pt": "inglês",
+"en": "English",
+"code": null
+},
+"http://data.europa.eu/esco/skill/584c13e8-fd06-4ca3-a45b-cca5b2f147a7": {
+"nivel": 2,
+"pt": "português",
+"en": "Portuguese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/a28fa5f1-be5b-4608-8376-acea8c2f8cb1": {
+"nivel": 2,
+"pt": "basco",
+"en": "Basque",
+"code": null
+},
+"http://data.europa.eu/esco/skill/cf5b3ca0-a844-42b9-b9cd-bd15465b9cac": {
+"nivel": 2,
+"pt": "limburguês",
+"en": "Limburgish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/66212ff2-34b9-4812-be58-f53a0b751863": {
+"nivel": 2,
+"pt": "galego",
+"en": "Galician",
+"code": null
+},
+"http://data.europa.eu/esco/skill/7ee51257-8947-4b69-9bdf-322baf0a6398": {
+"nivel": 2,
+"pt": "sueco",
+"en": "Swedish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/1fe42b38-cd42-4fc7-ae77-14e4c9e96295": {
+"nivel": 2,
+"pt": "chinês",
+"en": "Chinese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/bc546a09-1103-4184-b757-3508ef5f8490": {
+"nivel": 2,
+"pt": "urdu",
+"en": "Urdu",
+"code": null
+},
+"http://data.europa.eu/esco/skill/f3e9b964-0c2d-46c4-a895-8b3583054d69": {
+"nivel": 2,
+"pt": "polaco",
+"en": "Polish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/24f4993f-9d86-42d1-8671-b6ec8b728956": {
+"nivel": 2,
+"pt": "utilizar códigos para comunicar com condutores de táxi",
+"en": "use codes to communicate with taxi drivers",
+"code": null
+},
+"http://data.europa.eu/esco/skill/2358a146-6e8f-43cb-872f-a12ac9c57d60": {
+"nivel": 2,
+"pt": "montenegrino",
+"en": "Montenegrin",
+"code": null
+},
+"http://data.europa.eu/esco/skill/f9bc2890-d1f2-4a83-bd7b-b150a7679c79": {
+"nivel": 2,
+"pt": "coreano",
+"en": "Korean",
+"code": null
+},
+"http://data.europa.eu/esco/skill/58cabf75-2520-4358-a210-2cbc628f4aa2": {
+"nivel": 2,
+"pt": "persa",
+"en": "Persian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/6f34bd05-1297-4913-92ff-85a604242b2f": {
+"nivel": 2,
+"pt": "berbere",
+"en": "Berber",
+"code": null
+},
+"http://data.europa.eu/esco/skill/6bc58e91-1827-4dc7-a9cf-2311edcba0ec": {
+"nivel": 2,
+"pt": "croata",
+"en": "Croatian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/6f55e44d-4494-4079-9b8d-01ac6912529e": {
+"nivel": 2,
+"pt": "bielorrusso",
+"en": "Belarusian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/87219dfe-a21c-4160-8cc8-1eabf9b16b44": {
+"nivel": 2,
+"pt": "italiano",
+"en": "Italian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/0e3493f4-0cad-4fbc-8e02-025f169b8114": {
+"nivel": 2,
+"pt": "finlandês",
+"en": "Finnish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/f1a08ec9-32d2-4e52-ba4a-66e049019be8": {
+"nivel": 2,
+"pt": "albanês",
+"en": "Albanian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/1627c1b9-31e1-4742-bf5c-cfec2ce33cfc": {
+"nivel": 2,
+"pt": "sardo",
+"en": "Sardinian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/8813bf9b-86f3-47d1-849d-399121e6d429": {
+"nivel": 2,
+"pt": "comunicar através de linguagem não verbal",
+"en": "communicate using non-verbal language",
+"code": null
+},
+"http://data.europa.eu/esco/skill/5de39924-769c-4301-82a5-525358dffe50": {
+"nivel": 2,
+"pt": "letão",
+"en": "Latvian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/829f6eb5-0b26-4152-8eb3-82dd32b2b6f2": {
+"nivel": 2,
+"pt": "norueguês",
+"en": "Norwegian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/2874065e-6ca3-430c-912a-467da3c23704": {
+"nivel": 2,
+"pt": "curdo",
+"en": "Kurdish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/fcbcdf4c-d079-4010-ab4b-8356fbfa5096": {
+"nivel": 2,
+"pt": "arménio",
+"en": "Armenian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/6891bbce-20bf-4afc-bd5e-75bdf54c0165": {
+"nivel": 2,
+"pt": "russo",
+"en": "Russian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/e747e77e-0ea1-4001-8b07-1d11946b5f1b": {
+"nivel": 2,
+"pt": "francês",
+"en": "French",
+"code": null
+},
+"http://data.europa.eu/esco/skill/8dbd15c6-ecf0-468c-8ae1-f6eb360743dd": {
+"nivel": 2,
+"pt": "galês",
+"en": "Welsh",
+"code": null
+},
+"http://data.europa.eu/esco/skill/14ee9f76-3524-43d5-8a1a-5ba8283f8bd7": {
+"nivel": 2,
+"pt": "espanhol",
+"en": "Spanish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/946034bf-be2b-4568-b3d5-5988735e26e8": {
+"nivel": 2,
+"pt": "apresentar uma boa dicção",
+"en": "manage a good diction",
+"code": null
+},
+"http://data.europa.eu/esco/skill/b2c1f90a-72ce-4499-ab9a-a9a5c9355d5b": {
+"nivel": 2,
+"pt": "georgiano",
+"en": "Georgian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/273a28d6-1bd3-4d13-a906-3d75c1cfdfc1": {
+"nivel": 2,
+"pt": "dinamarquês",
+"en": "Danish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/d54d7c00-87c4-4f78-af8d-e84577372974": {
+"nivel": 2,
+"pt": "valão",
+"en": "Walloon",
+"code": null
+},
+"http://data.europa.eu/esco/skill/9ace3aae-aeae-4ed6-b625-26bc58345554": {
+"nivel": 2,
+"pt": "esloveno",
+"en": "Slovenian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/8f4c0fe6-10c7-409e-92d6-245f46728209": {
+"nivel": 2,
+"pt": "irlandês",
+"en": "Irish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/354b948c-7eef-4ebc-bfd6-f60d7d5acb62": {
+"nivel": 2,
+"pt": "ucraniano",
+"en": "Ukrainian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/d93a7370-bf56-43f5-be54-e108f8ec3107": {
+"nivel": 2,
+"pt": "hindi",
+"en": "Hindi",
+"code": null
+},
+"http://data.europa.eu/esco/skill/8ee2b6f2-7017-4b9a-9de2-4dedf0711394": {
+"nivel": 2,
+"pt": "catalão",
+"en": "Catalan",
+"code": null
+},
+"http://data.europa.eu/esco/skill/5bfce8e7-6f22-4e67-9018-0e4161620f3a": {
+"nivel": 2,
+"pt": "azeri",
+"en": "Azerbaijani",
+"code": null
+},
+"http://data.europa.eu/esco/skill/64fe09ac-f419-4c04-8997-d1dde2e31bfc": {
+"nivel": 2,
+"pt": "télugo",
+"en": "Telugu",
+"code": null
+},
+"http://data.europa.eu/esco/skill/3481d400-2eaa-4ab3-bb06-5f45b4380052": {
+"nivel": 2,
+"pt": "utilizar linguagem corporal",
+"en": "use body language",
+"code": null
+},
+"http://data.europa.eu/esco/skill/2080075c-0488-4fbf-a786-734dbbef31ce": {
+"nivel": 2,
+"pt": "marati",
+"en": "Marathi",
+"code": null
+},
+"http://data.europa.eu/esco/skill/8a45f04a-cd28-4ac1-8e8b-ecfd21be0b18": {
+"nivel": 2,
+"pt": "hebreu",
+"en": "Hebrew",
+"code": null
+},
+"http://data.europa.eu/esco/skill/e9e9b625-f59f-4bda-952d-1f9831e6dfda": {
+"nivel": 2,
+"pt": "tâmul",
+"en": "Tamil",
+"code": null
+},
+"http://data.europa.eu/esco/skill/da0795a7-6866-4afc-81ed-5e3aa398f058": {
+"nivel": 2,
+"pt": "checo",
+"en": "Czech",
+"code": null
+},
+"http://data.europa.eu/esco/skill/57cc6587-7efe-4ba5-982f-ac15ce1617ac": {
+"nivel": 2,
+"pt": "occitano",
+"en": "Occitan",
+"code": null
+},
+"http://data.europa.eu/esco/skill/f37dbb3c-dafc-4835-86d1-de9615626f9b": {
+"nivel": 2,
+"pt": "cazaque",
+"en": "Kazakh",
+"code": null
+},
+"http://data.europa.eu/esco/skill/d59ef10f-ad20-4791-957d-b315196ecdc2": {
+"nivel": 2,
+"pt": "iídiche",
+"en": "Yiddish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/e05b9e06-d298-4646-b762-acbd485a20e9": {
+"nivel": 2,
+"pt": "panjabi",
+"en": "Punjabi",
+"code": null
+},
+"http://data.europa.eu/esco/skill/d5fd4958-4ca6-4d06-845f-713e2c459612": {
+"nivel": 2,
+"pt": "búlgaro",
+"en": "Bulgarian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/c5cb0cc1-c40b-4544-a21c-8472f0b5c14a": {
+"nivel": 2,
+"pt": "sérvio",
+"en": "Serbian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/7a86907d-1fd5-4e8f-b0f1-f366a14f6f6d": {
+"nivel": 2,
+"pt": "javanês",
+"en": "Javanese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/a18e3090-6afb-4afb-a055-1f83bbe498e3": {
+"nivel": 2,
+"pt": "islandês",
+"en": "Icelandic",
+"code": null
+},
+"http://data.europa.eu/esco/skill/246980fe-6222-4852-ade8-b372f7e0fd20": {
+"nivel": 2,
+"pt": "eslovaco",
+"en": "Slovak",
+"code": null
+},
+"http://data.europa.eu/esco/skill/ddd3596a-43f3-402e-960a-5f79362a8609": {
+"nivel": 2,
+"pt": "húngaro",
+"en": "Hungarian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/ea4ebfa1-e17a-4416-ac54-955f33e6ade7": {
+"nivel": 2,
+"pt": "grego",
+"en": "Greek",
+"code": null
+},
+"http://data.europa.eu/esco/skill/896b0b7f-e793-4b3f-a7a6-4ab1d237f695": {
+"nivel": 2,
+"pt": "grego antigo",
+"en": "Ancient Greek",
+"code": null
+},
+"http://data.europa.eu/esco/skill/96e70743-6a84-4fee-b226-fe10cddb266e": {
+"nivel": 2,
+"pt": "latim",
+"en": "Latin",
+"code": null
+},
+"http://data.europa.eu/esco/skill/45289df8-d02d-4f08-9802-2c7deae944ad": {
+"nivel": 2,
+"pt": "sânscrito",
+"en": "Sanskrit",
+"code": null
+},
+"http://data.europa.eu/esco/skill/A2.2": {
+"nivel": 2,
+"pt": "demonstrar boas maneiras",
+"en": "demonstrate good manners",
+"code": "A2.2"
+},
+"http://data.europa.eu/esco/skill/A2.1": {
+"nivel": 2,
+"pt": "demonstrar consideração",
+"en": "demonstrate consideration",
+"code": "A2.1"
+},
+"http://data.europa.eu/esco/skill/A2.3": {
+"nivel": 2,
+"pt": "respeitar o código de conduta",
+"en": "follow ethical code of conduct",
+"code": "A2.3"
+},
+"http://data.europa.eu/esco/skill/A2.0": {
+"nivel": 2,
+"pt": "valores",
+"en": "values",
+"code": "A2.0"
+},
+"http://data.europa.eu/esco/skill/A1.16": {
+"nivel": 2,
+"pt": "trabalhar de forma independente",
+"en": "work independently",
+"code": "A1.16"
+},
+"http://data.europa.eu/esco/skill/A1.7": {
+"nivel": 2,
+"pt": "demonstrar entusiasmo",
+"en": "demonstrate enthusiasm",
+"code": "A1.7"
+},
+"http://data.europa.eu/esco/skill/A1.6": {
+"nivel": 2,
+"pt": "demonstrar curiosidade",
+"en": "demonstrate curiosity",
+"code": "A1.6"
+},
+"http://data.europa.eu/esco/skill/A1.9": {
+"nivel": 2,
+"pt": "trabalhar arduamente",
+"en": "make an effort",
+"code": "A1.9"
+},
+"http://data.europa.eu/esco/skill/A1.0": {
+"nivel": 2,
+"pt": "atitudes",
+"en": "attitudes",
+"code": "A1.0"
+},
+"http://data.europa.eu/esco/skill/A1.3": {
+"nivel": 2,
+"pt": "dar atenção à higiene",
+"en": "attend to hygiene",
+"code": "A1.3"
+},
+"http://data.europa.eu/esco/skill/A1.13": {
+"nivel": 2,
+"pt": "honrar compromissos",
+"en": "meet commitments",
+"code": "A1.13"
+},
+"http://data.europa.eu/esco/skill/A1.14": {
+"nivel": 2,
+"pt": "demonstrar persistência",
+"en": "persist",
+"code": "A1.14"
+},
+"http://data.europa.eu/esco/skill/A1.12": {
+"nivel": 2,
+"pt": "gerir critérios qualidade",
+"en": "manage quality",
+"code": "A1.12"
+},
+"http://data.europa.eu/esco/skill/A1.8": {
+"nivel": 2,
+"pt": "demonstrar disponibilidade para aprender",
+"en": "demonstrate willingness to learn",
+"code": "A1.8"
+},
+"http://data.europa.eu/esco/skill/A1.4": {
+"nivel": 2,
+"pt": "funcionar capazmente sob pressão",
+"en": "cope with pressure",
+"code": "A1.4"
+},
+"http://data.europa.eu/esco/skill/A1.1": {
+"nivel": 2,
+"pt": "adaptar-se à mudança",
+"en": "adapt to change",
+"code": "A1.1"
+},
+"http://data.europa.eu/esco/skill/A1.10": {
+"nivel": 2,
+"pt": "gerir situações geradoras de frustração",
+"en": "manage frustration",
+"code": "A1.10"
+},
+"http://data.europa.eu/esco/skill/A1.2": {
+"nivel": 2,
+"pt": "dar atenção ao pormenor",
+"en": "attend to detail",
+"code": "A1.2"
+},
+"http://data.europa.eu/esco/skill/A1.5": {
+"nivel": 2,
+"pt": "funcionar capazmente em situações de incerteza",
+"en": "deal with uncertainty",
+"code": "A1.5"
+},
+"http://data.europa.eu/esco/skill/A1.15": {
+"nivel": 2,
+"pt": "trabalhar eficazmente",
+"en": "work efficiently",
+"code": "A1.15"
+},
+"http://data.europa.eu/esco/concept-scheme/isced-f": {
+"nivel": 2,
+"pt": "International standard classification of education: fields of education and training 2013",
+"en": "International standard classification of education: fields of education and training 2013",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/041": {
+"nivel": 2,
+"pt": "ciências empresariais e administração",
+"en": "business and administration",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/049": {
+"nivel": 2,
+"pt": "programas de ciências empresariais, administração e direito não classificados noutras áreas",
+"en": "business, administration and law not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/042": {
+"nivel": 2,
+"pt": "direito",
+"en": "law",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/040": {
+"nivel": 2,
+"pt": "ciências empresariais, administração e direito sem definição precisa",
+"en": "business, administration and law not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/048": {
+"nivel": 2,
+"pt": "programas e qualificações interdisciplinares que envolvem as ciências empresariais, administração e direito",
+"en": "inter-disciplinary programmes and qualifications involving business, administration and law",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/028": {
+"nivel": 2,
+"pt": "programas e qualificações interdisciplinares que envolvem as artes e as humanidades",
+"en": "inter-disciplinary programmes and qualifications involving arts and humanities",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/022": {
+"nivel": 2,
+"pt": "humanidades (exceto línguas)",
+"en": "humanities (except languages)",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/023": {
+"nivel": 2,
+"pt": "línguas",
+"en": "languages",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/020": {
+"nivel": 2,
+"pt": "artes e humanidades sem definição precisa",
+"en": "arts and humanities not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/021": {
+"nivel": 2,
+"pt": "artes",
+"en": "arts",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/029": {
+"nivel": 2,
+"pt": "programas de artes e humanidades não classificados noutras áreas",
+"en": "arts and humanities not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/999": {
+"nivel": 2,
+"pt": "área desconhecida",
+"en": "field unknown",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/068": {
+"nivel": 2,
+"pt": "programas e qualificações interdisciplinares que envolvem as tecnologias da informação e da comunicação (tic)",
+"en": "inter-disciplinary programmes and qualifications involving information and communication technologies (icts)",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/061": {
+"nivel": 2,
+"pt": "tecnologias da informação e comunicação (tic)",
+"en": "information and communication technologies (icts)",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/073": {
+"nivel": 2,
+"pt": "arquitetura e construção",
+"en": "architecture and construction",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/071": {
+"nivel": 2,
+"pt": "engenharia e tecnologias afins",
+"en": "engineering and engineering trades",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/072": {
+"nivel": 2,
+"pt": "indústrias transformadoras",
+"en": "manufacturing and processing",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/079": {
+"nivel": 2,
+"pt": "programas de engenharia, indústrias transformadoras e construção não classificados noutras áreas",
+"en": "engineering, manufacturing and construction not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/078": {
+"nivel": 2,
+"pt": "programas e qualificações interdisciplinares que envolvem a engenharia, indústrias transformadoras e construção",
+"en": "inter-disciplinary programmes and qualifications involving engineering, manufacturing and construction",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/070": {
+"nivel": 2,
+"pt": "engenharia, indústrias transformadoras e construção sem definição precisa",
+"en": "engineering, manufacturing and construction not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/050": {
+"nivel": 2,
+"pt": "ciências naturais, matemática e estatística sem definição precisa",
+"en": "natural sciences, mathematics and statistics not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/058": {
+"nivel": 2,
+"pt": "programas e qualificações interdisciplinares que envolvem as ciências naturais, matemática e estatística",
+"en": "inter-disciplinary programmes and qualifications involving natural sciences, mathematics and statistics",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/052": {
+"nivel": 2,
+"pt": "ambiente",
+"en": "environment",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/059": {
+"nivel": 2,
+"pt": "programas de ciências naturais, matemática e estatística não classificados noutras áreas",
+"en": "natural sciences, mathematics and statistics not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/054": {
+"nivel": 2,
+"pt": "matemática e estatística",
+"en": "mathematics and statistics",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/053": {
+"nivel": 2,
+"pt": "ciências físicas",
+"en": "physical sciences",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/051": {
+"nivel": 2,
+"pt": "ciências biológicas e ciências afins",
+"en": "biological and related sciences",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/018": {
+"nivel": 2,
+"pt": "programas e qualificações interdisciplinares que envolvem a educação",
+"en": "inter-disciplinary programmes and qualifications involving education",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/011": {
+"nivel": 2,
+"pt": "educação",
+"en": "education",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/082": {
+"nivel": 2,
+"pt": "silvicultura",
+"en": "forestry",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/083": {
+"nivel": 2,
+"pt": "pescas",
+"en": "fisheries",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/084": {
+"nivel": 2,
+"pt": "ciências veterinárias",
+"en": "veterinary",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/089": {
+"nivel": 2,
+"pt": "programas de agricultura, silvicultura, pescas e ciências veterinárias não classificados noutras áreas",
+"en": "agriculture, forestry, fisheries and veterinary not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/088": {
+"nivel": 2,
+"pt": "programas e qualificações interdisciplinares que envolvem a agricultura, silvicultura, pescas e ciências veterinárias",
+"en": "inter-disciplinary programmes and qualifications involving  agriculture, forestry, fisheries and veterinary",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/081": {
+"nivel": 2,
+"pt": "agricultura",
+"en": "agriculture",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/080": {
+"nivel": 2,
+"pt": "agricultura, silvicultura, pescas e ciências veterinárias sem definição precisa",
+"en": "agriculture, forestry, fisheries and veterinary not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/030": {
+"nivel": 2,
+"pt": "ciências sociais, jornalismo e informação sem definição precisa",
+"en": "social sciences, journalism and information not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/039": {
+"nivel": 2,
+"pt": "programas das ciências sociais, jornalismo e informação não classificados noutras áreas",
+"en": "social sciences, journalism and information not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/038": {
+"nivel": 2,
+"pt": "programas e qualificações interdisciplinares que envolvem as ciências sociais, jornalismo e informação",
+"en": "inter-disciplinary programmes and qualifications involving social sciences, journalism and information",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/031": {
+"nivel": 2,
+"pt": "ciências sociais e comportamentais",
+"en": "social and behavioural sciences",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/032": {
+"nivel": 2,
+"pt": "jornalismo e informação",
+"en": "journalism and information",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/003": {
+"nivel": 2,
+"pt": "competências pessoais e desenvolvimento pessoal",
+"en": "personal skills and development",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/001": {
+"nivel": 2,
+"pt": "programas e qualificações de base",
+"en": "basic programmes and qualifications",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/000": {
+"nivel": 2,
+"pt": "programas e qualificações genéricos sem definição precisa",
+"en": "generic programmes and qualifications not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/002": {
+"nivel": 2,
+"pt": "literacia e numeracia",
+"en": "literacy and numeracy",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/009": {
+"nivel": 2,
+"pt": "programas e qualificações genéricos não classificados noutras áreas",
+"en": "generic programmes and qualifications not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/092": {
+"nivel": 2,
+"pt": "proteção social",
+"en": "welfare",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/098": {
+"nivel": 2,
+"pt": "programas e qualificações interdisciplinares que envolvem a saúde e a proteção social",
+"en": "inter-disciplinary programmes and qualifications involving health and welfare",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/091": {
+"nivel": 2,
+"pt": "saúde",
+"en": "health",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/099": {
+"nivel": 2,
+"pt": "programas de saúde e proteção social não classificados noutras áreas",
+"en": "health and welfare not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/090": {
+"nivel": 2,
+"pt": "saúde e proteção social sem definição precisa",
+"en": "health and welfare not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/104": {
+"nivel": 2,
+"pt": "serviços de transporte",
+"en": "transport services",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/102": {
+"nivel": 2,
+"pt": "serviços de higiene e saúde ocupacional",
+"en": "hygiene and occupational health services",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/108": {
+"nivel": 2,
+"pt": "programas e qualificações interdisciplinares que envolvem os serviços",
+"en": "inter-disciplinary programmes and qualifications involving services",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/100": {
+"nivel": 2,
+"pt": "serviços sem definição precisa",
+"en": "services not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/109": {
+"nivel": 2,
+"pt": "programas de serviços não classificados noutras áreas",
+"en": "services not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/101": {
+"nivel": 2,
+"pt": "serviços pessoais",
+"en": "personal services",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/103": {
+"nivel": 2,
+"pt": "serviços de segurança",
+"en": "security services",
+"code": null
+},
+"http://data.europa.eu/esco/skill/S4.6": {
+"nivel": 2,
+"pt": "criar e desenvolver equipas",
+"en": "building and developing teams",
+"code": "S4.6"
+},
+"http://data.europa.eu/esco/skill/S4.4": {
+"nivel": 2,
+"pt": "executar tarefas administrativas",
+"en": "performing administrative activities",
+"code": "S4.4"
+},
+"http://data.europa.eu/esco/skill/S4.0": {
+"nivel": 2,
+"pt": "competências de gestão",
+"en": "management skills",
+"code": "S4.0"
+},
+"http://data.europa.eu/esco/skill/S4.8": {
+"nivel": 2,
+"pt": "supervisionar pessoal",
+"en": "supervising people",
+"code": "S4.8"
+},
+"http://data.europa.eu/esco/skill/S4.7": {
+"nivel": 2,
+"pt": "recrutar e contratar",
+"en": "recruiting and hiring",
+"code": "S4.7"
+},
+"http://data.europa.eu/esco/skill/S4.5": {
+"nivel": 2,
+"pt": "liderar e motivar",
+"en": "leading and motivating",
+"code": "S4.5"
+},
+"http://data.europa.eu/esco/skill/S4.3": {
+"nivel": 2,
+"pt": "afetar e controlar recursos",
+"en": "allocating and controlling resources",
+"code": "S4.3"
+},
+"http://data.europa.eu/esco/skill/S4.1": {
+"nivel": 2,
+"pt": "desenvolver objetivos e estratégias",
+"en": "developing objectives and strategies",
+"code": "S4.1"
+},
+"http://data.europa.eu/esco/skill/S4.9": {
+"nivel": 2,
+"pt": "tomar decisões",
+"en": "making decisions",
+"code": "S4.9"
+},
+"http://data.europa.eu/esco/skill/S4.2": {
+"nivel": 2,
+"pt": "organizar, planear e programar o trabalho e as atividades",
+"en": "organising, planning and scheduling work and activities",
+"code": "S4.2"
+},
+"http://data.europa.eu/esco/skill/S2.2": {
+"nivel": 2,
+"pt": "documentar e registar informação",
+"en": "documenting and recording information",
+"code": "S2.2"
+},
+"http://data.europa.eu/esco/skill/S2.5": {
+"nivel": 2,
+"pt": "medir propriedades físicas",
+"en": "measuring physical properties",
+"code": "S2.5"
+},
+"http://data.europa.eu/esco/skill/S2.8": {
+"nivel": 2,
+"pt": "monitorizar, inspecionar e testar",
+"en": "monitoring, inspecting and testing",
+"code": "S2.8"
+},
+"http://data.europa.eu/esco/skill/S2.9": {
+"nivel": 2,
+"pt": "monitorizar os desenvolvimentos no domínio de especialização",
+"en": "monitoring developments in area of expertise",
+"code": "S2.9"
+},
+"http://data.europa.eu/esco/skill/S2.4": {
+"nivel": 2,
+"pt": "processar informação",
+"en": "processing information",
+"code": "S2.4"
+},
+"http://data.europa.eu/esco/skill/S2.7": {
+"nivel": 2,
+"pt": "analisar e avaliar informações e dados",
+"en": "analysing and evaluating information and data",
+"code": "S2.7"
+},
+"http://data.europa.eu/esco/skill/S2.3": {
+"nivel": 2,
+"pt": "gerir informação",
+"en": "managing information",
+"code": "S2.3"
+},
+"http://data.europa.eu/esco/skill/S2.1": {
+"nivel": 2,
+"pt": "conduzir estudos, pesquisas e análises",
+"en": "conducting studies, investigations and examinations",
+"code": "S2.1"
+},
+"http://data.europa.eu/esco/skill/S2.0": {
+"nivel": 2,
+"pt": "competências em informação",
+"en": "information skills",
+"code": "S2.0"
+},
+"http://data.europa.eu/esco/skill/S2.6": {
+"nivel": 2,
+"pt": "calcular e estimar",
+"en": "calculating and estimating",
+"code": "S2.6"
+},
+"http://data.europa.eu/esco/skill/S8.4": {
+"nivel": 2,
+"pt": "operar máquinas de extração e tratamento de matérias-primas",
+"en": "operating machinery for the extraction and processing of raw materials",
+"code": "S8.4"
+},
+"http://data.europa.eu/esco/skill/S8.9": {
+"nivel": 2,
+"pt": "operar aeronaves",
+"en": "operating aircraft",
+"code": "S8.9"
+},
+"http://data.europa.eu/esco/skill/S8.1": {
+"nivel": 2,
+"pt": "operar equipamento móvel",
+"en": "operating mobile plant",
+"code": "S8.1"
+},
+"http://data.europa.eu/esco/skill/S8.2": {
+"nivel": 2,
+"pt": "conduzir veículos",
+"en": "driving vehicles",
+"code": "S8.2"
+},
+"http://data.europa.eu/esco/skill/S8.0": {
+"nivel": 2,
+"pt": "trabalhar com máquinas e equipamento especializado",
+"en": "working with machinery and specialised equipment",
+"code": "S8.0"
+},
+"http://data.europa.eu/esco/skill/S8.6": {
+"nivel": 2,
+"pt": "utilizar instrumentos e equipamento de precisão",
+"en": "using precision instrumentation and equipment",
+"code": "S8.6"
+},
+"http://data.europa.eu/esco/skill/S8.3": {
+"nivel": 2,
+"pt": "operar embarcações",
+"en": "operating watercraft",
+"code": "S8.3"
+},
+"http://data.europa.eu/esco/skill/S8.7": {
+"nivel": 2,
+"pt": "instalar, fazer a manutenção e reparar equipamento mecânico",
+"en": "installing, maintaining and repairing mechanical equipment",
+"code": "S8.7"
+},
+"http://data.europa.eu/esco/skill/S8.8": {
+"nivel": 2,
+"pt": "instalar, fazer a manutenção e reparar equipamento elétrico, eletrónico e de precisão",
+"en": "installing, maintaining and repairing electrical, electronic and precision equipment",
+"code": "S8.8"
+},
+"http://data.europa.eu/esco/skill/S8.5": {
+"nivel": 2,
+"pt": "operar máquinas de fabrico de produtos",
+"en": "operating machinery for the manufacture of products",
+"code": "S8.5"
+},
+"http://data.europa.eu/esco/skill/S5.2": {
+"nivel": 2,
+"pt": "criar e proteger sistemas de computador",
+"en": "setting up and protecting computer systems",
+"code": "S5.2"
+},
+"http://data.europa.eu/esco/skill/S5.0": {
+"nivel": 2,
+"pt": "trabalhar com computadores",
+"en": "working with computers",
+"code": "S5.0"
+},
+"http://data.europa.eu/esco/skill/S5.7": {
+"nivel": 2,
+"pt": "utilizar ferramentas digitais para controlar máquinas",
+"en": "using digital tools to control machinery",
+"code": "S5.7"
+},
+"http://data.europa.eu/esco/skill/S5.1": {
+"nivel": 2,
+"pt": "programar sistemas de computador",
+"en": "programming computer systems",
+"code": "S5.1"
+},
+"http://data.europa.eu/esco/skill/S5.6": {
+"nivel": 2,
+"pt": "utilizar ferramentas digitais para colaboração, criação de conteúdos e resolução de problemas",
+"en": "using digital tools for collaboration, content creation and problem solving",
+"code": "S5.6"
+},
+"http://data.europa.eu/esco/skill/S5.5": {
+"nivel": 2,
+"pt": "aceder a dados digitais e analisá-los",
+"en": "accessing and analysing digital data",
+"code": "S5.5"
+},
+"http://data.europa.eu/esco/skill/S7.1": {
+"nivel": 2,
+"pt": "construir e reparar estruturas",
+"en": "building and repairing structures",
+"code": "S7.1"
+},
+"http://data.europa.eu/esco/skill/S7.3": {
+"nivel": 2,
+"pt": "acabamento de interior ou exterior de estruturas",
+"en": "finishing interior or exterior of structures",
+"code": "S7.3"
+},
+"http://data.europa.eu/esco/skill/S7.2": {
+"nivel": 2,
+"pt": "instalar infraestruturas interiores e exteriores",
+"en": "installing interior or exterior infrastructure",
+"code": "S7.2"
+},
+"http://data.europa.eu/esco/skill/S7.0": {
+"nivel": 2,
+"pt": "trabalhos de construção",
+"en": "constructing",
+"code": "S7.0"
+},
+"http://data.europa.eu/esco/skill/S1.4": {
+"nivel": 2,
+"pt": "apresentar informação",
+"en": "presenting information",
+"code": "S1.4"
+},
+"http://data.europa.eu/esco/skill/S1.6": {
+"nivel": 2,
+"pt": "promover, vender e adquirir",
+"en": "promoting, selling and purchasing",
+"code": "S1.6"
+},
+"http://data.europa.eu/esco/skill/S1.12": {
+"nivel": 2,
+"pt": "criar materiais artísticos, visuais ou instrutivos",
+"en": "creating artistic, visual or instructive materials",
+"code": "S1.12"
+},
+"http://data.europa.eu/esco/skill/S1.5": {
+"nivel": 2,
+"pt": "fornecer aconselhamento e consultoria",
+"en": "advising and consulting",
+"code": "S1.5"
+},
+"http://data.europa.eu/esco/skill/S1.8": {
+"nivel": 2,
+"pt": "trabalhar com outros",
+"en": "working with others",
+"code": "S1.8"
+},
+"http://data.europa.eu/esco/skill/S1.13": {
+"nivel": 2,
+"pt": "redigir e compor",
+"en": "writing and composing",
+"code": "S1.13"
+},
+"http://data.europa.eu/esco/skill/S1.0": {
+"nivel": 2,
+"pt": "comunicação, colaboração e criatividade",
+"en": "communication, collaboration and creativity",
+"code": "S1.0"
+},
+"http://data.europa.eu/esco/skill/S1.11": {
+"nivel": 2,
+"pt": "conceber sistemas e produtos",
+"en": "designing systems and products",
+"code": "S1.11"
+},
+"http://data.europa.eu/esco/skill/S1.14": {
+"nivel": 2,
+"pt": "representar e entreter",
+"en": "performing and entertaining",
+"code": "S1.14"
+},
+"http://data.europa.eu/esco/skill/S1.7": {
+"nivel": 2,
+"pt": "obter informações verbalmente",
+"en": "obtaining information verbally",
+"code": "S1.7"
+},
+"http://data.europa.eu/esco/skill/S1.1": {
+"nivel": 2,
+"pt": "negociar",
+"en": "negotiating",
+"code": "S1.1"
+},
+"http://data.europa.eu/esco/skill/S1.3": {
+"nivel": 2,
+"pt": "ensinar e dar formação",
+"en": "teaching and training",
+"code": "S1.3"
+},
+"http://data.europa.eu/esco/skill/S1.15": {
+"nivel": 2,
+"pt": "utilizar mais de uma língua",
+"en": "using more than one language",
+"code": "S1.15"
+},
+"http://data.europa.eu/esco/skill/S1.2": {
+"nivel": 2,
+"pt": "manter contactos e criar redes",
+"en": "liaising and networking",
+"code": "S1.2"
+},
+"http://data.europa.eu/esco/skill/S1.9": {
+"nivel": 2,
+"pt": "resolver problemas",
+"en": "solving problems",
+"code": "S1.9"
+},
+"http://data.europa.eu/esco/skill/S6.13": {
+"nivel": 2,
+"pt": "manusear e eliminar resíduos e materiais perigosos",
+"en": "handling and disposing of waste and hazardous materials",
+"code": "S6.13"
+},
+"http://data.europa.eu/esco/skill/S6.7": {
+"nivel": 2,
+"pt": "usar ferramentas manuais",
+"en": "using hand tools",
+"code": "S6.7"
+},
+"http://data.europa.eu/esco/skill/S6.8": {
+"nivel": 2,
+"pt": "posicionar materiais, ferramentas ou equipamentos",
+"en": "positioning materials, tools or equipment",
+"code": "S6.8"
+},
+"http://data.europa.eu/esco/skill/S6.9": {
+"nivel": 2,
+"pt": "manusear animais",
+"en": "handling animals",
+"code": "S6.9"
+},
+"http://data.europa.eu/esco/skill/S6.12": {
+"nivel": 2,
+"pt": "lavar e cuidar de têxteis e vestuário",
+"en": "washing and maintaining textiles and clothing",
+"code": "S6.12"
+},
+"http://data.europa.eu/esco/skill/S6.3": {
+"nivel": 2,
+"pt": "transformar e misturar materiais",
+"en": "transforming and blending materials",
+"code": "S6.3"
+},
+"http://data.europa.eu/esco/skill/S6.11": {
+"nivel": 2,
+"pt": "limpar",
+"en": "cleaning",
+"code": "S6.11"
+},
+"http://data.europa.eu/esco/skill/S6.0": {
+"nivel": 2,
+"pt": "manusear e movimentar",
+"en": "handling and moving",
+"code": "S6.0"
+},
+"http://data.europa.eu/esco/skill/S6.5": {
+"nivel": 2,
+"pt": "montar e fabricar produtos",
+"en": "assembling and fabricating products",
+"code": "S6.5"
+},
+"http://data.europa.eu/esco/skill/S6.6": {
+"nivel": 2,
+"pt": "fabricar moldes, moldes de fundição, modelos e padrões",
+"en": "making moulds, casts, models and patterns",
+"code": "S6.6"
+},
+"http://data.europa.eu/esco/skill/S6.2": {
+"nivel": 2,
+"pt": "movimentar e elevar",
+"en": "moving and lifting",
+"code": "S6.2"
+},
+"http://data.europa.eu/esco/skill/S6.1": {
+"nivel": 2,
+"pt": "triar e embalar produtos e materiais",
+"en": "sorting and packaging goods and materials",
+"code": "S6.1"
+},
+"http://data.europa.eu/esco/skill/S6.4": {
+"nivel": 2,
+"pt": "tratar de plantas e culturas",
+"en": "tending plants and crops",
+"code": "S6.4"
+},
+"http://data.europa.eu/esco/skill/S3.1": {
+"nivel": 2,
+"pt": "prestar consultoria",
+"en": "counselling",
+"code": "S3.1"
+},
+"http://data.europa.eu/esco/skill/S3.0": {
+"nivel": 2,
+"pt": "prestar assistência e cuidados",
+"en": "assisting and caring",
+"code": "S3.0"
+},
+"http://data.europa.eu/esco/skill/S3.3": {
+"nivel": 2,
+"pt": "proteger e fazer aplicar as regrar",
+"en": "protecting and enforcing",
+"code": "S3.3"
+},
+"http://data.europa.eu/esco/skill/S3.5": {
+"nivel": 2,
+"pt": "preparar e servir alimentos e bebidas",
+"en": "preparing and serving food and drinks",
+"code": "S3.5"
+},
+"http://data.europa.eu/esco/skill/S3.2": {
+"nivel": 2,
+"pt": "prestar cuidados de saúde ou tratamentos médicos",
+"en": "providing health care or medical treatments",
+"code": "S3.2"
+},
+"http://data.europa.eu/esco/skill/S3.4": {
+"nivel": 2,
+"pt": "prestar informações e apoio ao público e a clientes",
+"en": "providing information and support to the public and clients",
+"code": "S3.4"
+},
+"http://data.europa.eu/esco/skill/S3.6": {
+"nivel": 2,
+"pt": "prestar assistência geral aos cuidados pessoais",
+"en": "providing general personal care",
+"code": "S3.6"
+},
+"http://data.europa.eu/esco/concept-scheme/member-skills": {
+"nivel": 3,
+"pt": "Competências individuais ESCO",
+"en": "ESCO member skills",
+"code": null
+},
+"http://data.europa.eu/esco/concept-scheme/skill-language-groups": {
+"nivel": 3,
+"pt": "Language",
+"en": "Language",
+"code": null
+},
+"http://data.europa.eu/esco/skill/e5dbcfcf-3139-40e2-87ed-f7154a0a70a4": {
+"nivel": 3,
+"pt": "compreender bengali escrito",
+"en": "understand written Bengali",
+"code": null
+},
+"http://data.europa.eu/esco/skill/eb19f00b-62c1-493b-bd75-1e90718ac04a": {
+"nivel": 3,
+"pt": "comunicar verbalmente em bengali",
+"en": "interact verbally in Bengali",
+"code": null
+},
+"http://data.europa.eu/esco/skill/8024130b-1359-485d-b40f-9b31e25d7c17": {
+"nivel": 3,
+"pt": "compreender bengali falado",
+"en": "understand spoken Bengali",
+"code": null
+},
+"http://data.europa.eu/esco/skill/9f3e3f27-1f27-4b77-9bc8-4ec33e33b8b1": {
+"nivel": 3,
+"pt": "escrever em bengali",
+"en": "write Bengali",
+"code": null
+},
+"http://data.europa.eu/esco/skill/2abb9db5-350c-444c-8292-0e0b2ce00f9a": {
+"nivel": 3,
+"pt": "comunicar verbalmente em alemão",
+"en": "interact verbally in German",
+"code": null
+},
+"http://data.europa.eu/esco/skill/52894650-9077-40f0-96d6-6f07d1a6cafa": {
+"nivel": 3,
+"pt": "escrever em alemão",
+"en": "write German",
+"code": null
+},
+"http://data.europa.eu/esco/skill/1d5526b3-f17b-46fc-ba7d-f4a32d908a7e": {
+"nivel": 3,
+"pt": "compreender alemão falado",
+"en": "understand spoken German",
+"code": null
+},
+"http://data.europa.eu/esco/skill/486e4f39-e968-41f4-955e-56e9eba96ef5": {
+"nivel": 3,
+"pt": "compreender alemão escrito",
+"en": "understand written German",
+"code": null
+},
+"http://data.europa.eu/esco/skill/ae72f370-469d-44fa-9f09-408b1c994d2e": {
+"nivel": 3,
+"pt": "compreender romeno escrito",
+"en": "understand written Romanian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/1d3c5ca3-e154-4a43-883e-7496e8886cd6": {
+"nivel": 3,
+"pt": "escrever em romeno",
+"en": "write Romanian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/c8c283af-3d77-4212-93ab-1b3de6a79e96": {
+"nivel": 3,
+"pt": "compreender romeno falado",
+"en": "understand spoken Romanian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/4dfda994-f9a2-4cbd-b224-0ab036e69d6e": {
+"nivel": 3,
+"pt": "comunicar verbalmente em romeno",
+"en": "interact verbally in Romanian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/047218cf-3974-4148-86f8-31464253aa08": {
+"nivel": 3,
+"pt": "comunicar verbalmente em bósnio",
+"en": "interact verbally in Bosnian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/d88d546f-c06d-40f0-9810-3a914abb5444": {
+"nivel": 3,
+"pt": "compreender bósnio escrito",
+"en": "understand written Bosnian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/0efbd0a0-0272-445d-90a8-ebb2a9b5058b": {
+"nivel": 3,
+"pt": "compreender bósnio falado",
+"en": "understand spoken Bosnian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/0a35de65-e51d-4862-a425-2f4dd5c4a982": {
+"nivel": 3,
+"pt": "escrever em bósnio",
+"en": "write Bosnian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/d974d81a-a8db-430d-a3fe-b064bd6a374f": {
+"nivel": 3,
+"pt": "compreender turco falado",
+"en": "understand spoken Turkish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/29c954f2-ed17-4900-bba5-4cfd294f3680": {
+"nivel": 3,
+"pt": "comunicar verbalmente em turco",
+"en": "interact verbally in Turkish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/2704b00a-5d70-40ad-997d-212b323fb32d": {
+"nivel": 3,
+"pt": "compreender turco escrito",
+"en": "understand written Turkish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/20d51474-58e1-4fb3-aec3-57bdc187c5ce": {
+"nivel": 3,
+"pt": "escrever em turco",
+"en": "write Turkish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/b22ab5e7-11e1-435e-bdab-0f8decd6a6f4": {
+"nivel": 3,
+"pt": "compreender árabe falado",
+"en": "understand spoken Arabic",
+"code": null
+},
+"http://data.europa.eu/esco/skill/227accd5-5e70-4cc3-8f1c-3f7b52eb6848": {
+"nivel": 3,
+"pt": "comunicar verbalmente em árabe",
+"en": "interact verbally in Arabic",
+"code": null
+},
+"http://data.europa.eu/esco/skill/b0964159-d7b2-4f1e-a0d1-5d100445fcdb": {
+"nivel": 3,
+"pt": "compreender árabe escrito",
+"en": "understand written Arabic",
+"code": null
+},
+"http://data.europa.eu/esco/skill/cf9e867f-08d7-48a8-8d11-c63bd8a65f89": {
+"nivel": 3,
+"pt": "escrever em árabe",
+"en": "write Arabic",
+"code": null
+},
+"http://data.europa.eu/esco/skill/7077db13-08c2-4482-918c-e6291e04f82b": {
+"nivel": 3,
+"pt": "compreender japonês escrito",
+"en": "understand written Japanese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/4b873879-6d5e-46b6-80e2-1ef313b4e0ac": {
+"nivel": 3,
+"pt": "escrever em japonês",
+"en": "write Japanese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/dd5cb6ea-3818-4734-816d-821a67a3684e": {
+"nivel": 3,
+"pt": "comunicar verbalmente em japonês",
+"en": "interact verbally in Japanese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/16af0cae-57a8-478b-9095-13d3a170c9e7": {
+"nivel": 3,
+"pt": "compreender japonês falado",
+"en": "understand spoken Japanese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/d6dbc6ea-9bb6-4a8f-9bc2-e9299d74fff9": {
+"nivel": 3,
+"pt": "comunicar verbalmente em vietnamita",
+"en": "interact verbally in Vietnamese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/d4956f26-d8e3-4cca-9114-a3098f4fafbf": {
+"nivel": 3,
+"pt": "compreender vietnamita escrito",
+"en": "understand written Vietnamese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/416ca9da-3a58-4522-89a2-5746576feddd": {
+"nivel": 3,
+"pt": "escrever em vietnamita",
+"en": "write Vietnamese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/237420c1-1882-4ce0-aa48-41a8e61977e5": {
+"nivel": 3,
+"pt": "compreender vietnamita falado",
+"en": "understand spoken Vietnamese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/19b04a30-2e1d-4893-a86c-bde277765c7f": {
+"nivel": 3,
+"pt": "escrever em lituano",
+"en": "write Lithuanian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/99933cd7-7868-4f83-8bb3-d747433159d3": {
+"nivel": 3,
+"pt": "compreender lituano falado",
+"en": "understand spoken Lithuanian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/ae5d27b1-7298-4dce-836c-3bb26c2fafda": {
+"nivel": 3,
+"pt": "comunicar verbalmente em lituano",
+"en": "interact verbally in Lithuanian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/4c6fe11c-f912-4c81-b74c-2e72943abeb6": {
+"nivel": 3,
+"pt": "compreender lituano escrito",
+"en": "understand written Lithuanian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/5f81f163-7c84-4254-962f-69257cfa9ef5": {
+"nivel": 3,
+"pt": "compreender guzerate escrito",
+"en": "understand written Gujarati",
+"code": null
+},
+"http://data.europa.eu/esco/skill/b7385197-5481-4b91-9628-56dadb648f69": {
+"nivel": 3,
+"pt": "compreender guzerate falado",
+"en": "understand spoken Gujarati",
+"code": null
+},
+"http://data.europa.eu/esco/skill/8d09f7c2-d10c-4818-a91d-d2f1b8ec7973": {
+"nivel": 3,
+"pt": "escrever em guzerate",
+"en": "write Gujarati",
+"code": null
+},
+"http://data.europa.eu/esco/skill/59ac89d7-12bb-470d-818b-222963d1c357": {
+"nivel": 3,
+"pt": "comunicar verbalmente em guzerate",
+"en": "interact verbally in Gujarati",
+"code": null
+},
+"http://data.europa.eu/esco/skill/abadaacb-5751-4f52-96b7-c9bbc070f9de": {
+"nivel": 3,
+"pt": "escrever em estónio",
+"en": "write Estonian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/c6b70785-fce7-4089-8250-21c97ca0ad8f": {
+"nivel": 3,
+"pt": "compreender estónio escrito",
+"en": "understand written Estonian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/1408a267-21e1-479e-bd40-197fa14b3024": {
+"nivel": 3,
+"pt": "compreender estónio falado",
+"en": "understand spoken Estonian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/c0d6eb4a-636c-43d8-9bec-69f6586c415a": {
+"nivel": 3,
+"pt": "comunicar verbalmente em estónio",
+"en": "interact verbally in Estonian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/e35cfb6e-ea8e-4aef-aab9-3cbc7d79647b": {
+"nivel": 3,
+"pt": "escrever em neerlandês",
+"en": "write Dutch",
+"code": null
+},
+"http://data.europa.eu/esco/skill/347d33a8-3698-4549-a7de-722a0216ee40": {
+"nivel": 3,
+"pt": "compreender neerlandês falado",
+"en": "understand spoken Dutch",
+"code": null
+},
+"http://data.europa.eu/esco/skill/c44b765b-76fb-4a16-be7e-9925beee072c": {
+"nivel": 3,
+"pt": "comunicar verbalmente em neerlandês",
+"en": "interact verbally in Dutch",
+"code": null
+},
+"http://data.europa.eu/esco/skill/96ab25a3-c89b-43ea-833b-26b637c3b6ed": {
+"nivel": 3,
+"pt": "compreender neerlandês escrito",
+"en": "understand written Dutch",
+"code": null
+},
+"http://data.europa.eu/esco/skill/741ef95e-f1cf-4cf4-a021-b293e25eb005": {
+"nivel": 3,
+"pt": "comunicar verbalmente em maltês",
+"en": "interact verbally in Maltese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/88778b48-d8dd-4c7e-8154-6f45fab4b0e9": {
+"nivel": 3,
+"pt": "compreender maltês falado",
+"en": "understand spoken Maltese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/2edc3686-dc8b-498d-a174-a1f91917f86d": {
+"nivel": 3,
+"pt": "compreender maltês escrito",
+"en": "understand written Maltese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/8ff32017-9a19-400c-8de5-8a93198864be": {
+"nivel": 3,
+"pt": "escrever em maltês",
+"en": "write Maltese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/214da014-b85e-4bb5-961d-1198a05e6b67": {
+"nivel": 3,
+"pt": "compreender macedónio escrito",
+"en": "understand written Macedonian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/bad8da46-ec16-48da-b717-e9b9616e3c91": {
+"nivel": 3,
+"pt": "compreender macedónio falado",
+"en": "understand spoken Macedonian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/5b9694a6-58b0-4179-a1bd-4bcda0352ca1": {
+"nivel": 3,
+"pt": "escrever em macedónio",
+"en": "write Macedonian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/dcdff38c-01b1-4e44-bc2f-f69b889d45bb": {
+"nivel": 3,
+"pt": "comunicar verbalmente em macedónio",
+"en": "interact verbally in Macedonian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/894f3286-ae58-4a13-a8ed-9aa7c5c77c18": {
+"nivel": 3,
+"pt": "comunicar verbalmente em romani",
+"en": "interact verbally in Romani",
+"code": null
+},
+"http://data.europa.eu/esco/skill/6b99d4ad-f0aa-44bb-a75e-a65c32fc5d2f": {
+"nivel": 3,
+"pt": "compreender romani escrito",
+"en": "understand written Romani",
+"code": null
+},
+"http://data.europa.eu/esco/skill/222bf50b-6739-48b1-a655-658306c3529f": {
+"nivel": 3,
+"pt": "escrever em romani",
+"en": "write Romani",
+"code": null
+},
+"http://data.europa.eu/esco/skill/66120d64-6f0f-4b89-8c4f-cd271f8cb7ca": {
+"nivel": 3,
+"pt": "compreender romani falado",
+"en": "understand spoken Romani",
+"code": null
+},
+"http://data.europa.eu/esco/skill/2eac15c1-fe9a-4b53-9f4e-b74747d665e5": {
+"nivel": 3,
+"pt": "compreender malaio escrito",
+"en": "understand written Malay",
+"code": null
+},
+"http://data.europa.eu/esco/skill/6d4feb44-401c-480d-a05b-02ca8b38d7cd": {
+"nivel": 3,
+"pt": "escrever em malaio",
+"en": "write Malay",
+"code": null
+},
+"http://data.europa.eu/esco/skill/2adb5796-fe66-4971-a57b-b9936a7cab68": {
+"nivel": 3,
+"pt": "compreender malaio falado",
+"en": "understand spoken Malay",
+"code": null
+},
+"http://data.europa.eu/esco/skill/fb299aca-b999-4829-9a40-f8379ac006f4": {
+"nivel": 3,
+"pt": "comunicar verbalmente em malaio",
+"en": "interact verbally in Malay",
+"code": null
+},
+"http://data.europa.eu/esco/skill/b4d8c494-4318-42e4-ba6e-0039390a2d7a": {
+"nivel": 3,
+"pt": "comunicar verbalmente em biari",
+"en": "interact verbally in Bihari",
+"code": null
+},
+"http://data.europa.eu/esco/skill/e3332a83-c688-4838-bd19-e66f6da2201e": {
+"nivel": 3,
+"pt": "compreender biari falado",
+"en": "understand spoken Bihari",
+"code": null
+},
+"http://data.europa.eu/esco/skill/50d8a1ff-659a-4671-be48-369242b2a3be": {
+"nivel": 3,
+"pt": "escrever em biari",
+"en": "write Bihari",
+"code": null
+},
+"http://data.europa.eu/esco/skill/7ed08054-550c-4206-a991-1718dcb68658": {
+"nivel": 3,
+"pt": "compreender biari escrito",
+"en": "understand written Bihari",
+"code": null
+},
+"http://data.europa.eu/esco/skill/0ee9e985-0ee5-4a73-8a12-78b53b261bb2": {
+"nivel": 3,
+"pt": "comunicar verbalmente em inglês",
+"en": "interact verbally in English",
+"code": null
+},
+"http://data.europa.eu/esco/skill/adc76417-47f8-4f3d-8037-3c5c5ce9d9b2": {
+"nivel": 3,
+"pt": "utilizar terminologia marítima em inglês",
+"en": "use maritime English",
+"code": null
+},
+"http://data.europa.eu/esco/skill/64ff8d5f-58a8-4efb-af5a-e161854b3e9a": {
+"nivel": 3,
+"pt": "compreender inglês falado",
+"en": "understand spoken English",
+"code": null
+},
+"http://data.europa.eu/esco/skill/3993c87c-7719-4186-811b-8ddfb40e76be": {
+"nivel": 3,
+"pt": "escrever em inglês",
+"en": "write English",
+"code": null
+},
+"http://data.europa.eu/esco/skill/7ee20fe2-facd-4cc5-837b-927429e0e7ac": {
+"nivel": 3,
+"pt": "compreender inglês escrito",
+"en": "understand written English",
+"code": null
+},
+"http://data.europa.eu/esco/skill/1d7855f1-e7a9-42ad-bf0a-971591801831": {
+"nivel": 3,
+"pt": "inglês aeronáutico",
+"en": "aviation English",
+"code": null
+},
+"http://data.europa.eu/esco/skill/ff85b268-d74c-44ae-be8f-949e1614eb5d": {
+"nivel": 3,
+"pt": "comunicar em inglês de nível avançado",
+"en": "communicate in English in a competent way",
+"code": null
+},
+"http://data.europa.eu/esco/skill/befd434f-bb74-4144-8aa6-28b903b792a0": {
+"nivel": 3,
+"pt": "comunicar verbalmente em português",
+"en": "interact verbally in Portuguese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/9ef06b7c-991c-46a5-9dbc-82506031e8f9": {
+"nivel": 3,
+"pt": "compreender português escrito",
+"en": "understand written Portuguese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/6b7968ae-34fc-44cf-bbe4-28bded032004": {
+"nivel": 3,
+"pt": "compreender português falado",
+"en": "understand spoken Portuguese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/4264f3aa-037e-44f4-bb08-90d2337953ee": {
+"nivel": 3,
+"pt": "escrever em português",
+"en": "write Portuguese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/13fc11d0-d35f-4a2c-9115-b0e2ed372523": {
+"nivel": 3,
+"pt": "compreender basco escrito",
+"en": "understand written Basque",
+"code": null
+},
+"http://data.europa.eu/esco/skill/3cc1fa63-1b28-44df-a93c-d09b12389a2f": {
+"nivel": 3,
+"pt": "comunicar verbalmente em basco",
+"en": "interact verbally in Basque",
+"code": null
+},
+"http://data.europa.eu/esco/skill/99b3532b-2f47-47f5-b194-708957acf0a8": {
+"nivel": 3,
+"pt": "compreender basco falado",
+"en": "understand spoken Basque",
+"code": null
+},
+"http://data.europa.eu/esco/skill/d21bcba8-ecf5-4ac3-9a6c-25a5afa42ea2": {
+"nivel": 3,
+"pt": "escrever em basco",
+"en": "write Basque",
+"code": null
+},
+"http://data.europa.eu/esco/skill/f739ca36-437c-4f87-83bb-7a1933768d26": {
+"nivel": 3,
+"pt": "compreender limburguês escrito",
+"en": "understand written Limburgish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/e29c14e1-60c7-444c-b3d0-43d6bee04340": {
+"nivel": 3,
+"pt": "escrever em limburguês",
+"en": "write Limburgish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/9ce34147-6618-4f1b-bbe3-f46e9aa17211": {
+"nivel": 3,
+"pt": "comunicar verbalmente em limburguês",
+"en": "interact verbally in Limburgish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/e3a22d2c-2b2e-4eda-b756-2a1908be79b7": {
+"nivel": 3,
+"pt": "compreender limburguês falado",
+"en": "understand spoken Limburgish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/f7d66f52-6ea4-4ed4-a5b1-318c8eff6f47": {
+"nivel": 3,
+"pt": "comunicar verbalmente em galego",
+"en": "interact verbally in Galician",
+"code": null
+},
+"http://data.europa.eu/esco/skill/a3e0c23e-db44-43f5-af4b-7e1b60deb6d8": {
+"nivel": 3,
+"pt": "compreender galego falado",
+"en": "understand spoken Galician",
+"code": null
+},
+"http://data.europa.eu/esco/skill/a61e9686-7e8f-44ec-967b-d6445f90230b": {
+"nivel": 3,
+"pt": "compreender galego escrito",
+"en": "understand written Galician",
+"code": null
+},
+"http://data.europa.eu/esco/skill/5ec5c4f7-1b6d-4642-8470-567e666952a8": {
+"nivel": 3,
+"pt": "escrever em galego",
+"en": "write Galician",
+"code": null
+},
+"http://data.europa.eu/esco/skill/cd6484a2-bfa2-4371-8e2f-1ffa2a22dac4": {
+"nivel": 3,
+"pt": "compreender sueco falado",
+"en": "understand spoken Swedish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/bdf14dfe-437d-4fb6-95f4-72da1a593384": {
+"nivel": 3,
+"pt": "comunicar verbalmente em sueco",
+"en": "interact verbally in Swedish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/9bccf172-587b-489b-84b7-5e1c8cc91520": {
+"nivel": 3,
+"pt": "compreender sueco escrito",
+"en": "understand written Swedish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/69eb9999-814b-4293-8d6c-633e49f64de4": {
+"nivel": 3,
+"pt": "escrever em sueco",
+"en": "write Swedish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/b5ff2ded-a91d-468b-afed-f9737f929e86": {
+"nivel": 3,
+"pt": "escrever em chinês",
+"en": "write Chinese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/26f0eeee-512b-4357-84f7-17d11b16007e": {
+"nivel": 3,
+"pt": "medicina tradicional chinesa",
+"en": "traditional Chinese medicine",
+"code": null
+},
+"http://data.europa.eu/esco/skill/d16bc537-ede5-440e-a921-7e9c5e995633": {
+"nivel": 3,
+"pt": "compreender chinês escrito",
+"en": "understand written Chinese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/702d3840-308a-4d4a-ab61-f40f87d47fff": {
+"nivel": 3,
+"pt": "comunicar verbalmente em chinês",
+"en": "interact verbally in Chinese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/4c92020a-110b-4daf-b1ec-c4e17c3b9b2c": {
+"nivel": 3,
+"pt": "compreender chinês falado",
+"en": "understand spoken Chinese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/c34a8faa-b543-45eb-b088-39baf21c5146": {
+"nivel": 3,
+"pt": "comunicar verbalmente em urdu",
+"en": "interact verbally in Urdu",
+"code": null
+},
+"http://data.europa.eu/esco/skill/f018c29a-e837-4c4e-ac7c-aea212e0fc48": {
+"nivel": 3,
+"pt": "compreender urdu falado",
+"en": "understand spoken Urdu",
+"code": null
+},
+"http://data.europa.eu/esco/skill/37992d18-8d7e-4122-ad52-fa5d2d52ebde": {
+"nivel": 3,
+"pt": "compreender urdu escrito",
+"en": "understand written Urdu",
+"code": null
+},
+"http://data.europa.eu/esco/skill/b6422189-45f6-4e87-8a9e-7e4aabddf069": {
+"nivel": 3,
+"pt": "escrever em urdu",
+"en": "write Urdu",
+"code": null
+},
+"http://data.europa.eu/esco/skill/7e2c0de4-240d-4c6f-9336-56c0ac349212": {
+"nivel": 3,
+"pt": "compreender polaco escrito",
+"en": "understand written Polish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/fa8ee260-64dc-42db-a5c7-9d3b232767df": {
+"nivel": 3,
+"pt": "escrever em polaco",
+"en": "write Polish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/dc052a4f-fb8e-4edb-a575-3a63ddd5b94b": {
+"nivel": 3,
+"pt": "comunicar verbalmente em polaco",
+"en": "interact verbally in Polish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/f5e51369-45c6-42b1-8ccc-d1826112e555": {
+"nivel": 3,
+"pt": "compreender polaco falado",
+"en": "understand spoken Polish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/1495fc80-05c1-4f5b-82ae-9abc612364cc": {
+"nivel": 3,
+"pt": "compreender montenegrino falado",
+"en": "understand spoken Montenegrin",
+"code": null
+},
+"http://data.europa.eu/esco/skill/7f030a50-030e-429e-8f50-02186b27f7ea": {
+"nivel": 3,
+"pt": "compreender montenegrino escrito",
+"en": "understand written Montenegrin",
+"code": null
+},
+"http://data.europa.eu/esco/skill/15db81bb-7ee6-4a5f-838f-0e8a731b1fb7": {
+"nivel": 3,
+"pt": "comunicar verbalmente em montenegrino",
+"en": "interact verbally in Montenegrin",
+"code": null
+},
+"http://data.europa.eu/esco/skill/4aaa3e87-2b29-4a83-bdff-cbe51db03fc5": {
+"nivel": 3,
+"pt": "escrever em montenegrino",
+"en": "write Montenegrin",
+"code": null
+},
+"http://data.europa.eu/esco/skill/02d68c2b-1722-4440-8e25-376650e123c8": {
+"nivel": 3,
+"pt": "compreender coreano escrito",
+"en": "understand written Korean",
+"code": null
+},
+"http://data.europa.eu/esco/skill/81192ed1-cabc-48c5-bbc3-9ff06d3f2958": {
+"nivel": 3,
+"pt": "compreender coreano falado",
+"en": "understand spoken Korean",
+"code": null
+},
+"http://data.europa.eu/esco/skill/2f7f7a05-88ec-4c8a-937f-381dce6b00fd": {
+"nivel": 3,
+"pt": "escrever em coreano",
+"en": "write Korean",
+"code": null
+},
+"http://data.europa.eu/esco/skill/be5c6fb4-d257-4c98-b5e2-d3866fd0f2c2": {
+"nivel": 3,
+"pt": "comunicar verbalmente em coreano",
+"en": "interact verbally in Korean",
+"code": null
+},
+"http://data.europa.eu/esco/skill/0f775d62-d543-40dd-aaaf-56195c2bfd80": {
+"nivel": 3,
+"pt": "compreender persa falado",
+"en": "understand spoken Persian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/ec4855b5-84a5-4c59-812e-8e4319d7bf8d": {
+"nivel": 3,
+"pt": "escrever em persa",
+"en": "write Persian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/2b7b97d3-9d77-45d4-a254-bb6c3047de78": {
+"nivel": 3,
+"pt": "comunicar verbalmente em persa",
+"en": "interact verbally in Persian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/585824c4-ef01-49fd-9b14-be00162a2387": {
+"nivel": 3,
+"pt": "compreender persa escrito",
+"en": "understand written Persian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/c445a2f0-9f97-432d-a1be-f2b54a53576e": {
+"nivel": 3,
+"pt": "compreender berbere falado",
+"en": "understand spoken Berber",
+"code": null
+},
+"http://data.europa.eu/esco/skill/41253322-dc32-4d79-941c-3a8c230a1d85": {
+"nivel": 3,
+"pt": "escrever em berbere",
+"en": "write Berber",
+"code": null
+},
+"http://data.europa.eu/esco/skill/c2cc1a0a-356e-4634-bfd8-94c5d84324ba": {
+"nivel": 3,
+"pt": "comunicar verbalmente em berbere",
+"en": "interact verbally in Berber",
+"code": null
+},
+"http://data.europa.eu/esco/skill/78001945-0117-4dc7-ae8e-6c6800f1ffd8": {
+"nivel": 3,
+"pt": "compreender berbere escrito",
+"en": "understand written Berber",
+"code": null
+},
+"http://data.europa.eu/esco/skill/1778faed-42eb-4aba-a41a-83989cb6bc6b": {
+"nivel": 3,
+"pt": "compreender croata falado",
+"en": "understand spoken Croatian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/e0f20875-de6a-4795-9788-6a32be41512f": {
+"nivel": 3,
+"pt": "compreender croata escrito",
+"en": "understand written Croatian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/7c2e97a5-ac3d-4c01-9a3b-2e395f45d34a": {
+"nivel": 3,
+"pt": "escrever em croata",
+"en": "write Croatian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/fcd4892f-486f-4e86-b78b-146a95c546a1": {
+"nivel": 3,
+"pt": "comunicar verbalmente em croata",
+"en": "interact verbally in Croatian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/f2d14962-e378-4df4-87ce-f1786df2b015": {
+"nivel": 3,
+"pt": "compreender bielorrusso falado",
+"en": "understand spoken Belarusian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/c5ef5813-ef1d-4a22-8fce-16b1dcf93ea1": {
+"nivel": 3,
+"pt": "escrever em bielorrusso",
+"en": "write Belarusian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/7c946ebd-21de-4b08-af66-dff0356b5ad1": {
+"nivel": 3,
+"pt": "compreender bielorusso escrito",
+"en": "understand written Belarusian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/7da256db-ea36-43e3-ba4c-286b598628d5": {
+"nivel": 3,
+"pt": "comunicar verbalmente em bielorusso",
+"en": "interact verbally in Belarusian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/b45f87e9-66ce-4212-82eb-3a55765bc512": {
+"nivel": 3,
+"pt": "comunicar verbalmente em italiano",
+"en": "interact verbally in Italian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/5f1e9642-588c-4882-8c90-20c33cc78bc1": {
+"nivel": 3,
+"pt": "compreender italiano falado",
+"en": "understand spoken Italian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/bb691baa-c7c2-41c3-af69-4dc901d22d2f": {
+"nivel": 3,
+"pt": "compreender italiano escrito",
+"en": "understand written Italian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/ca81a475-f76c-4318-bdd7-4f1f3605e798": {
+"nivel": 3,
+"pt": "escrever em italiano",
+"en": "write Italian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/049de1f6-34ec-46f9-a0b1-8fc6f0199413": {
+"nivel": 3,
+"pt": "escrever em finlandês",
+"en": "write Finnish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/7bd84008-afc2-4f72-8b49-a1dc4723d479": {
+"nivel": 3,
+"pt": "compreender finlandês falado",
+"en": "understand spoken Finnish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/3a0814b1-5851-43f9-b886-1e496fefcf9c": {
+"nivel": 3,
+"pt": "compreender finlandês escrito",
+"en": "understand written Finnish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/3048bf6d-27c7-4dc6-ae4b-e55094cec090": {
+"nivel": 3,
+"pt": "comunicar verbalmente em finlandês",
+"en": "interact verbally in Finnish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/5885fe45-0fd8-4eea-ac55-f46d46a44e6c": {
+"nivel": 3,
+"pt": "comunicar verbalmente em albanês",
+"en": "interact verbally in Albanian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/a28c2024-0fa6-43fd-a848-1a7ec7fe28b0": {
+"nivel": 3,
+"pt": "compreender albanês escrito",
+"en": "understand written Albanian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/97ca0f19-c53f-4c38-b983-398345cba227": {
+"nivel": 3,
+"pt": "escrever em albanês",
+"en": "write Albanian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/a6aa3c44-b4d7-4db6-9a84-329e5ca9c64d": {
+"nivel": 3,
+"pt": "compreender albanês falado",
+"en": "understand spoken Albanian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/b4a5d258-4fe7-4fa5-b58f-d2f8769eb15b": {
+"nivel": 3,
+"pt": "escrever em sardo",
+"en": "write Sardinian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/e396053a-7820-4c4d-9ba9-20d66753f50e": {
+"nivel": 3,
+"pt": "compreender sardo falado",
+"en": "understand spoken Sardinian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/0dc4ee3d-3e51-4765-bc1c-996707beeea1": {
+"nivel": 3,
+"pt": "compreender sardo escrito",
+"en": "understand written Sardinian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/ea4d26de-df11-464f-940f-d63f0f5848f1": {
+"nivel": 3,
+"pt": "comunicar verbalmente em sardo",
+"en": "interact verbally in Sardinian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/bc65ec0c-cdf0-4af3-b79e-c9bfa5abd758": {
+"nivel": 3,
+"pt": "compreender letão falado",
+"en": "understand spoken Latvian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/6be5f174-9b46-4b76-9aa1-177f3845b615": {
+"nivel": 3,
+"pt": "comunicar verbalmente em letão",
+"en": "interact verbally in Latvian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/61c14f06-9edf-44c3-96af-dcecda598853": {
+"nivel": 3,
+"pt": "escrever em letão",
+"en": "write Latvian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/049b5d37-aab3-4b6a-a505-bf254a434b5d": {
+"nivel": 3,
+"pt": "compreender letão escrito",
+"en": "understand written Latvian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/67e9583d-621a-42bd-8381-4e85c9e0923a": {
+"nivel": 3,
+"pt": "comunicar verbalmente em norueguês",
+"en": "interact verbally in Norwegian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/b694bab7-6ece-48a8-8a65-2f6d8fd62df2": {
+"nivel": 3,
+"pt": "compreender norueguês escrito",
+"en": "understand written Norwegian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/ff52e69a-8873-4827-b140-958dee5a62bb": {
+"nivel": 3,
+"pt": "compreender norueguês falado",
+"en": "understand spoken Norwegian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/76506870-aeac-4bc2-96b2-cbc6702601ea": {
+"nivel": 3,
+"pt": "escrever em norueguês",
+"en": "write Norwegian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/db751c12-2062-477b-b2b2-6be80daa1ff8": {
+"nivel": 3,
+"pt": "comunicar verbalmente em curdo",
+"en": "interact verbally in Kurdish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/d687187f-9f8f-4c3f-b0a0-230595b7f3af": {
+"nivel": 3,
+"pt": "compreender curdo escrito",
+"en": "understand written Kurdish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/49edb5ac-b80c-4c02-8509-d0e05889031e": {
+"nivel": 3,
+"pt": "compreender curdo falado",
+"en": "understand spoken Kurdish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/efa7943e-28b8-4657-bccb-f04e86ba058b": {
+"nivel": 3,
+"pt": "escrever em curdo",
+"en": "write Kurdish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/edd82d34-0ab5-45cb-9997-360e177ced27": {
+"nivel": 3,
+"pt": "comunicar verbalmente em arménio",
+"en": "interact verbally in Armenian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/08ee9a78-5eb5-426c-b34e-9ef0e0f88cc5": {
+"nivel": 3,
+"pt": "compreender arménio escrito",
+"en": "understand written Armenian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/614dcf69-dc56-4cab-bcb1-5bed1b389516": {
+"nivel": 3,
+"pt": "compreender arménio falado",
+"en": "understand spoken Armenian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/1988ce17-ce7a-44b9-9fce-5aaea5f811f5": {
+"nivel": 3,
+"pt": "escrever em arménio",
+"en": "write Armenian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/895b3eab-d1e7-443d-8ba3-745f67462207": {
+"nivel": 3,
+"pt": "comunicar verbalmente em russo",
+"en": "interact verbally in Russian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/d0898934-7335-480f-a986-b9b05b54c718": {
+"nivel": 3,
+"pt": "compreender russo falado",
+"en": "understand spoken Russian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/ca58a2d3-b901-42b2-b85f-b2b83aeadbea": {
+"nivel": 3,
+"pt": "compreender russo escrito",
+"en": "understand written Russian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/14fc9b06-bf35-4b35-8f07-c53856ef18bc": {
+"nivel": 3,
+"pt": "escrever em russo",
+"en": "write Russian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/bfb5f0b8-0ea0-4e44-a48d-7d876f966758": {
+"nivel": 3,
+"pt": "comunicar verbalmente em francês",
+"en": "interact verbally in French",
+"code": null
+},
+"http://data.europa.eu/esco/skill/4ff6df71-6988-4300-8966-9fabb2b59186": {
+"nivel": 3,
+"pt": "compreender francês escrito",
+"en": "understand written French",
+"code": null
+},
+"http://data.europa.eu/esco/skill/5dfc81aa-c395-4e88-a0e0-a2fbb681ecc0": {
+"nivel": 3,
+"pt": "escrever em francês",
+"en": "write French",
+"code": null
+},
+"http://data.europa.eu/esco/skill/2ce713f2-c684-4fa3-8e56-939e4bfbf4a2": {
+"nivel": 3,
+"pt": "compreender francês falado",
+"en": "understand spoken French",
+"code": null
+},
+"http://data.europa.eu/esco/skill/03a53283-d3ee-41c1-ab3e-eb806616440e": {
+"nivel": 3,
+"pt": "compreender galês falado",
+"en": "understand spoken Welsh",
+"code": null
+},
+"http://data.europa.eu/esco/skill/f61a0a31-5b6b-4129-b5c2-99e10a5d7794": {
+"nivel": 3,
+"pt": "compreender galês escrito",
+"en": "understand written Welsh",
+"code": null
+},
+"http://data.europa.eu/esco/skill/185647bf-e101-4080-9a40-09173d7eefd0": {
+"nivel": 3,
+"pt": "comunicar verbalmente em galês",
+"en": "interact verbally in Welsh",
+"code": null
+},
+"http://data.europa.eu/esco/skill/5a6ac2a6-6aa3-4b68-b2ef-b2491fb146c1": {
+"nivel": 3,
+"pt": "escrever em galês",
+"en": "write Welsh",
+"code": null
+},
+"http://data.europa.eu/esco/skill/0f58a178-1382-4df2-95e8-2b3f90e80e24": {
+"nivel": 3,
+"pt": "comunicar verbalmente em espanhol",
+"en": "interact verbally in Spanish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/cec6cd92-d709-42cc-9a6e-6a7dd48b9e08": {
+"nivel": 3,
+"pt": "escrever em espanhol",
+"en": "write Spanish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/08759658-fffc-4951-bea0-1fb51d06eb89": {
+"nivel": 3,
+"pt": "compreender espanhol escrito",
+"en": "understand written Spanish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/a0ccc96f-edec-4641-b053-12159ebe5b13": {
+"nivel": 3,
+"pt": "compreender espanhol falado",
+"en": "understand spoken Spanish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/2f566fb0-89f0-4d15-bd20-e00c93adff35": {
+"nivel": 3,
+"pt": "compreender georgiano escrito",
+"en": "understand written Georgian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/45ab3524-935d-4bc0-a7f3-1cf3be7e5987": {
+"nivel": 3,
+"pt": "escrever em georgiano",
+"en": "write Georgian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/529d9a4f-5b96-4952-b9e6-114213366565": {
+"nivel": 3,
+"pt": "compreender georgiano falado",
+"en": "understand spoken Georgian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/3c98d1d7-52cd-44e7-8083-c02a981e3872": {
+"nivel": 3,
+"pt": "comunicar verbalmente em georgiano",
+"en": "interact verbally in Georgian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/42b7c03a-3ed5-4dc1-adc0-ff1fb8d4d697": {
+"nivel": 3,
+"pt": "escrever em dinamarquês",
+"en": "write Danish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/562c4f04-4f58-4c28-bcc4-49307786067b": {
+"nivel": 3,
+"pt": "comunicar verbalmente em dinamarquês",
+"en": "interact verbally in Danish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/a9170bca-28d9-4bb5-b950-0d0f712d1cd2": {
+"nivel": 3,
+"pt": "compreender dinamarquês falado",
+"en": "understand spoken Danish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/c98c8578-6654-4d76-8391-ecfe59abce22": {
+"nivel": 3,
+"pt": "compreender dinamarquês escrito",
+"en": "understand written Danish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/7c16e933-2a3f-40e8-855c-f9e5c5a56199": {
+"nivel": 3,
+"pt": "compreender valão escrito",
+"en": "understand written Walloon",
+"code": null
+},
+"http://data.europa.eu/esco/skill/91161335-8adf-4567-8fa5-62fb37948664": {
+"nivel": 3,
+"pt": "escrever em valão",
+"en": "write Walloon",
+"code": null
+},
+"http://data.europa.eu/esco/skill/fbe75fa4-4f78-459b-858a-a30b29e7591e": {
+"nivel": 3,
+"pt": "compreender valão falado",
+"en": "understand spoken Walloon",
+"code": null
+},
+"http://data.europa.eu/esco/skill/4ddf697a-b1e9-4ae6-931e-920de761f9df": {
+"nivel": 3,
+"pt": "comunicar verbalmente em valão",
+"en": "interact verbally in Walloon",
+"code": null
+},
+"http://data.europa.eu/esco/skill/61ea50d7-db19-4160-8da4-1d7bec68bec3": {
+"nivel": 3,
+"pt": "escrever em esloveno",
+"en": "write Slovenian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/da4fed26-1991-45bd-b7e0-4eded5dcee10": {
+"nivel": 3,
+"pt": "compreender esloveno escrito",
+"en": "understand written Slovenian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/767f8edf-372a-490b-9346-54de0ba8c654": {
+"nivel": 3,
+"pt": "compreender esloveno falado",
+"en": "understand spoken Slovenian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/98d31888-bb47-4f54-b339-bd0b9c289048": {
+"nivel": 3,
+"pt": "comunicar verbalmente em esloveno",
+"en": "interact verbally in Slovenian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/65a24ec1-e173-4bd6-b160-270346e0f4bf": {
+"nivel": 3,
+"pt": "escrever em irlandês",
+"en": "write Irish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/7866045d-4d36-45e6-aa60-a8107f43e5b1": {
+"nivel": 3,
+"pt": "comunicar verbalmente em irlandês",
+"en": "interact verbally in Irish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/b6c39ec1-7da2-46dc-9cec-2f7204066cf3": {
+"nivel": 3,
+"pt": "compreender irlandês falado",
+"en": "understand spoken Irish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/1a61a520-f4a5-48fe-9087-3d0e46943d8e": {
+"nivel": 3,
+"pt": "compreender irlandês escrito",
+"en": "understand written Irish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/07cacd8e-6aaf-4cab-abeb-28319f454606": {
+"nivel": 3,
+"pt": "compreender ucraniano escrito",
+"en": "understand written Ukrainian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/0e91219a-e74a-46e6-bcf9-9e14da031343": {
+"nivel": 3,
+"pt": "escrever em ucraniano",
+"en": "write Ukrainian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/d9916072-47e1-4466-9908-e7d8f654adc9": {
+"nivel": 3,
+"pt": "compreender ucraniano falado",
+"en": "understand spoken Ukrainian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/cda53197-9c99-404a-ac8a-d8c8550ca98d": {
+"nivel": 3,
+"pt": "comunicar verbalmente em ucraniano",
+"en": "interact verbally in Ukrainian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/84e1df68-529a-4dbf-9557-5c50de5b27c3": {
+"nivel": 3,
+"pt": "compreender hindi escrito",
+"en": "understand written Hindi",
+"code": null
+},
+"http://data.europa.eu/esco/skill/25fcf0ff-1615-44b8-a81a-e6e8ce9deed7": {
+"nivel": 3,
+"pt": "comunicar verbalmente em hindi",
+"en": "interact verbally in Hindi",
+"code": null
+},
+"http://data.europa.eu/esco/skill/b2cd801d-803d-41bc-bef3-dea4ddd94bbc": {
+"nivel": 3,
+"pt": "escrever em hindi",
+"en": "write Hindi",
+"code": null
+},
+"http://data.europa.eu/esco/skill/e1ebf53c-8800-402c-9e61-e19ac072c52d": {
+"nivel": 3,
+"pt": "compreender hindi falado",
+"en": "understand spoken Hindi",
+"code": null
+},
+"http://data.europa.eu/esco/skill/bbe65f99-72a8-43a2-b227-9ce1457a8a20": {
+"nivel": 3,
+"pt": "comunicar verbalmente em catalão",
+"en": "interact verbally in Catalan",
+"code": null
+},
+"http://data.europa.eu/esco/skill/633b72c4-1da1-45ae-b989-4d1a5bcab1a7": {
+"nivel": 3,
+"pt": "compreender catalão falado",
+"en": "understand spoken Catalan",
+"code": null
+},
+"http://data.europa.eu/esco/skill/aaf57e19-0d41-4361-8de9-bcd858e3f10d": {
+"nivel": 3,
+"pt": "escrever em catalão",
+"en": "write Catalan",
+"code": null
+},
+"http://data.europa.eu/esco/skill/34085657-5d64-4a68-abef-e5b7df3b3d46": {
+"nivel": 3,
+"pt": "compreender catalão escrito",
+"en": "understand written Catalan",
+"code": null
+},
+"http://data.europa.eu/esco/skill/8f1efe4e-5f92-43b0-a329-3c17c1460a37": {
+"nivel": 3,
+"pt": "compreender azeri escrito",
+"en": "understand written Azerbaijani",
+"code": null
+},
+"http://data.europa.eu/esco/skill/ad3711f4-f4d9-41e0-b26d-030247cecde4": {
+"nivel": 3,
+"pt": "comunicar verbalmente em azeri",
+"en": "interact verbally in Azerbaijani",
+"code": null
+},
+"http://data.europa.eu/esco/skill/3a660148-e0d6-4b07-b107-10200ebb1b23": {
+"nivel": 3,
+"pt": "escrever em azeri",
+"en": "write Azerbaijani",
+"code": null
+},
+"http://data.europa.eu/esco/skill/60bb7483-e0a1-4016-a6f3-6b95261ab615": {
+"nivel": 3,
+"pt": "compreender azeri falado",
+"en": "understand spoken Azerbaijani",
+"code": null
+},
+"http://data.europa.eu/esco/skill/2ba106ed-4b44-45cf-8626-ff9a952b24ce": {
+"nivel": 3,
+"pt": "compreender télugo falado",
+"en": "understand spoken Telugu",
+"code": null
+},
+"http://data.europa.eu/esco/skill/5fd4e27b-49de-4609-ae44-91e47ee3d168": {
+"nivel": 3,
+"pt": "escrever em télugo",
+"en": "write Telugu",
+"code": null
+},
+"http://data.europa.eu/esco/skill/768e19df-be76-4e55-9120-8d1b07306293": {
+"nivel": 3,
+"pt": "compreender télugo escrito",
+"en": "understand written Telugu",
+"code": null
+},
+"http://data.europa.eu/esco/skill/c551614f-5542-460e-9a86-bfcdf160e230": {
+"nivel": 3,
+"pt": "comunicar verbalmente em télugo",
+"en": "interact verbally in Telugu",
+"code": null
+},
+"http://data.europa.eu/esco/skill/638313e7-2bb6-49b7-a510-22a0ccc4c341": {
+"nivel": 3,
+"pt": "expressar-se fisicamente",
+"en": "express yourself physically",
+"code": null
+},
+"http://data.europa.eu/esco/skill/2ff6daae-8319-4e56-bc4d-bb574754aec4": {
+"nivel": 3,
+"pt": "harmonizar movimentos corporais",
+"en": "harmonise body movements",
+"code": null
+},
+"http://data.europa.eu/esco/skill/96d04e79-b290-4275-8ca2-df5ff4845737": {
+"nivel": 3,
+"pt": "adotar uma postura descontraída",
+"en": "adopt a relaxed posture",
+"code": null
+},
+"http://data.europa.eu/esco/skill/169f3e24-2ebc-4785-8e84-00890b5cac1d": {
+"nivel": 3,
+"pt": "ensinar língua gestual",
+"en": "teach sign language",
+"code": null
+},
+"http://data.europa.eu/esco/skill/1a59af95-f36a-4d99-a5ca-6a7a46e2ecb0": {
+"nivel": 3,
+"pt": "linguagem corporal",
+"en": "body language",
+"code": null
+},
+"http://data.europa.eu/esco/skill/87087740-89b7-4d0c-a3a1-99c573c81b62": {
+"nivel": 3,
+"pt": "compreender marati falado",
+"en": "understand spoken Marathi",
+"code": null
+},
+"http://data.europa.eu/esco/skill/61809be5-6787-46f0-9583-ac3287e17bd6": {
+"nivel": 3,
+"pt": "comunicar verbalmente em marati",
+"en": "interact verbally in Marathi",
+"code": null
+},
+"http://data.europa.eu/esco/skill/c73e355b-89c8-4831-968e-f146f2ae970c": {
+"nivel": 3,
+"pt": "escrever em marati",
+"en": "write Marathi",
+"code": null
+},
+"http://data.europa.eu/esco/skill/9996836f-788c-4f04-a792-c831b2e94e2f": {
+"nivel": 3,
+"pt": "compreender marati escrito",
+"en": "understand written Marathi",
+"code": null
+},
+"http://data.europa.eu/esco/skill/f58e2088-08c5-4680-83a1-18ba01299d4c": {
+"nivel": 3,
+"pt": "comunicar verbalmente em hebreu",
+"en": "interact verbally in Hebrew",
+"code": null
+},
+"http://data.europa.eu/esco/skill/92ca09cb-e827-4c49-b318-8f540de4debb": {
+"nivel": 3,
+"pt": "compreender hebreu falado",
+"en": "understand spoken Hebrew",
+"code": null
+},
+"http://data.europa.eu/esco/skill/a2358129-ba05-49bb-914f-03420a8be102": {
+"nivel": 3,
+"pt": "compreender hebreu escrito",
+"en": "understand written Hebrew",
+"code": null
+},
+"http://data.europa.eu/esco/skill/40842478-ad09-4be9-a889-97299b013609": {
+"nivel": 3,
+"pt": "escrever em hebreu",
+"en": "write Hebrew",
+"code": null
+},
+"http://data.europa.eu/esco/skill/df794a74-0392-4178-918b-e38e68487325": {
+"nivel": 3,
+"pt": "compreender tâmul falado",
+"en": "understand spoken Tamil",
+"code": null
+},
+"http://data.europa.eu/esco/skill/ed1614dd-5a66-4a95-968f-a0d46ecdce92": {
+"nivel": 3,
+"pt": "escrever em tâmul",
+"en": "write Tamil",
+"code": null
+},
+"http://data.europa.eu/esco/skill/18e55722-e209-49a4-9f2c-ff0a789b3a68": {
+"nivel": 3,
+"pt": "comunicar verbalmente em tâmul",
+"en": "interact verbally in Tamil",
+"code": null
+},
+"http://data.europa.eu/esco/skill/10b306ae-6a1b-4e62-b06d-8702cfc6814c": {
+"nivel": 3,
+"pt": "compreender tâmul escrito",
+"en": "understand written Tamil",
+"code": null
+},
+"http://data.europa.eu/esco/skill/421910b5-70e1-429e-8b32-0df5518b7ddd": {
+"nivel": 3,
+"pt": "compreender checo escrito",
+"en": "understand written Czech",
+"code": null
+},
+"http://data.europa.eu/esco/skill/16c86dd8-00fa-4fbd-a0a9-bb59f83ebc85": {
+"nivel": 3,
+"pt": "escrever em checo",
+"en": "write Czech",
+"code": null
+},
+"http://data.europa.eu/esco/skill/ecb6d4ea-5693-453b-8c9a-d6c68589319a": {
+"nivel": 3,
+"pt": "compreender checo falado",
+"en": "understand spoken Czech",
+"code": null
+},
+"http://data.europa.eu/esco/skill/0799a646-288c-4fcd-a6fd-d97a41c1bf5b": {
+"nivel": 3,
+"pt": "comunicar verbalmente em checo",
+"en": "interact verbally in Czech",
+"code": null
+},
+"http://data.europa.eu/esco/skill/e18ee06c-7a0f-47d5-8143-345b8a6f4739": {
+"nivel": 3,
+"pt": "compreender occitano falado",
+"en": "understand spoken Occitan",
+"code": null
+},
+"http://data.europa.eu/esco/skill/cba8e108-dd50-43ab-8100-13690408a69c": {
+"nivel": 3,
+"pt": "compreender occitano escrito",
+"en": "understand written Occitan",
+"code": null
+},
+"http://data.europa.eu/esco/skill/ff7f57d7-084b-4ec2-8e2d-2637b1ab3931": {
+"nivel": 3,
+"pt": "escrever em occitano",
+"en": "write Occitan",
+"code": null
+},
+"http://data.europa.eu/esco/skill/078a25a4-1ac2-4c83-b0ed-8f8573c4633a": {
+"nivel": 3,
+"pt": "comunicar verbalmente em occitano",
+"en": "interact verbally in Occitan",
+"code": null
+},
+"http://data.europa.eu/esco/skill/8e12171c-d2b4-4a79-a3ff-ebe18913cc9f": {
+"nivel": 3,
+"pt": "compreender cazaque escrito",
+"en": "understand written Kazakh",
+"code": null
+},
+"http://data.europa.eu/esco/skill/ba002311-da5a-4795-933b-1c7d1f0f2f25": {
+"nivel": 3,
+"pt": "compreender cazaque falado",
+"en": "understand spoken Kazakh",
+"code": null
+},
+"http://data.europa.eu/esco/skill/f16e242e-a0e1-4d3a-b8bc-0fc6eca50354": {
+"nivel": 3,
+"pt": "escrever em cazaque",
+"en": "write Kazakh",
+"code": null
+},
+"http://data.europa.eu/esco/skill/2ac8e77b-6441-4337-b9a7-ba3d8e270cba": {
+"nivel": 3,
+"pt": "comunicar verbalmente em cazaque",
+"en": "interact verbally in Kazakh",
+"code": null
+},
+"http://data.europa.eu/esco/skill/d937b5aa-8337-4d47-8281-6a67c905569a": {
+"nivel": 3,
+"pt": "compreender iídiche falado",
+"en": "understand spoken Yiddish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/a7e1201f-bc9c-4dd9-aa82-271273f94595": {
+"nivel": 3,
+"pt": "compreender iídiche escrito",
+"en": "understand written Yiddish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/d10fe458-ceb5-4a40-83f4-b8ef318bf566": {
+"nivel": 3,
+"pt": "escrever em iídiche",
+"en": "write Yiddish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/caac02b1-ab96-477e-a7a7-295c9d9e037f": {
+"nivel": 3,
+"pt": "comunicar verbalmente em iídiche",
+"en": "interact verbally in Yiddish",
+"code": null
+},
+"http://data.europa.eu/esco/skill/1299a59c-8b90-4838-8bef-0065cdfc8bdf": {
+"nivel": 3,
+"pt": "escrever em panjabi",
+"en": "write Punjabi",
+"code": null
+},
+"http://data.europa.eu/esco/skill/2203ac44-f4a7-4d34-a55f-1af107415988": {
+"nivel": 3,
+"pt": "compreender panjabi escrito",
+"en": "understand written Punjabi",
+"code": null
+},
+"http://data.europa.eu/esco/skill/04bd6e5b-9f81-4c3d-a81f-d7ac2c08dfd9": {
+"nivel": 3,
+"pt": "compreender panjabi falado",
+"en": "understand spoken Punjabi",
+"code": null
+},
+"http://data.europa.eu/esco/skill/790a0f2a-5250-4b6b-a013-c23160fcea65": {
+"nivel": 3,
+"pt": "comunicar verbalmente em panjabi",
+"en": "interact verbally in Punjabi",
+"code": null
+},
+"http://data.europa.eu/esco/skill/74e261bb-9a84-438b-9c6c-42e2a46613dc": {
+"nivel": 3,
+"pt": "comunicar verbalmente em búlgaro",
+"en": "interact verbally in Bulgarian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/450e047f-bb60-4eaa-bbcf-5e7af43e7f2a": {
+"nivel": 3,
+"pt": "escrever em búlgaro",
+"en": "write Bulgarian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/943fe908-c465-4e91-944c-20e2242fd03a": {
+"nivel": 3,
+"pt": "compreender búlgaro falado",
+"en": "understand spoken Bulgarian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/46d20520-381c-40c9-9de5-f635d0755923": {
+"nivel": 3,
+"pt": "compreender búlgaro escrito",
+"en": "understand written Bulgarian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/3cccda28-82cc-4e47-9442-af0cb4d64016": {
+"nivel": 3,
+"pt": "escrever em sérvio",
+"en": "write Serbian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/e39c8636-6bbc-44c3-88ba-de059ac2396c": {
+"nivel": 3,
+"pt": "comunicar verbalmente em sérvio",
+"en": "interact verbally in Serbian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/8e46288c-025c-4d28-8316-13a21f25f964": {
+"nivel": 3,
+"pt": "compreender sérvio falado",
+"en": "understand spoken Serbian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/9273eec7-e9ce-4860-88fb-9f30faeea34d": {
+"nivel": 3,
+"pt": "compreender sérvio escrito",
+"en": "understand written Serbian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/0a1e6554-1c6b-42c6-970b-8d9a307cdb5e": {
+"nivel": 3,
+"pt": "escrever em javanês",
+"en": "write Javanese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/1500f1a7-d348-4d9e-b0a0-5792645f6c7a": {
+"nivel": 3,
+"pt": "compreender javanês escrito",
+"en": "understand written Javanese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/c9ba0570-f751-4023-9851-5a0826e722cc": {
+"nivel": 3,
+"pt": "comunicar verbalmente em javanês",
+"en": "interact verbally in Javanese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/b895feef-e869-48ac-a853-6c31a636721f": {
+"nivel": 3,
+"pt": "compreender javanês falado",
+"en": "understand spoken Javanese",
+"code": null
+},
+"http://data.europa.eu/esco/skill/1658c54a-05f7-4bde-a2f0-be67bfbda596": {
+"nivel": 3,
+"pt": "comunicar verbalmente em islandês",
+"en": "interact verbally in Icelandic",
+"code": null
+},
+"http://data.europa.eu/esco/skill/4c5a2793-c18d-40b9-832d-af8e07f0f171": {
+"nivel": 3,
+"pt": "escrever em islandês",
+"en": "write Icelandic",
+"code": null
+},
+"http://data.europa.eu/esco/skill/10323914-77bf-41f2-b081-42b6e972d08d": {
+"nivel": 3,
+"pt": "compreender islandês escrito",
+"en": "understand written Icelandic",
+"code": null
+},
+"http://data.europa.eu/esco/skill/c8d2416e-7db3-4f63-bce3-075f1fea66ea": {
+"nivel": 3,
+"pt": "compreender islandês falado",
+"en": "understand spoken Icelandic",
+"code": null
+},
+"http://data.europa.eu/esco/skill/39a7d447-5a30-41b1-967d-bdcde3288c9e": {
+"nivel": 3,
+"pt": "escrever em eslovaco",
+"en": "write Slovak",
+"code": null
+},
+"http://data.europa.eu/esco/skill/e832f8d8-d627-4b0d-b1a5-b52f3917bb63": {
+"nivel": 3,
+"pt": "compreender eslovaco escrito",
+"en": "understand written Slovak",
+"code": null
+},
+"http://data.europa.eu/esco/skill/3cb08443-192d-475b-89ce-15901ed1a900": {
+"nivel": 3,
+"pt": "comunicar verbalmente em eslovaco",
+"en": "interact verbally in Slovak",
+"code": null
+},
+"http://data.europa.eu/esco/skill/79444b07-be9c-4cf9-ac91-04e52b2ac1a0": {
+"nivel": 3,
+"pt": "compreender eslovaco falado",
+"en": "understand spoken Slovak",
+"code": null
+},
+"http://data.europa.eu/esco/skill/a88e4c9e-5a40-4da7-acf1-02e4a9e46da2": {
+"nivel": 3,
+"pt": "compreender húngaro escrito",
+"en": "understand written Hungarian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/037b5e5f-db3c-40cd-864e-5b9b9a3a080d": {
+"nivel": 3,
+"pt": "compreender húngaro falado",
+"en": "understand spoken Hungarian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/01f10952-cb59-4347-9aee-d4fbc51c870a": {
+"nivel": 3,
+"pt": "escrever em húngaro",
+"en": "write Hungarian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/520b5278-eb9a-4c7d-a80d-a129ffb103da": {
+"nivel": 3,
+"pt": "comunicar verbalmente em húngaro",
+"en": "interact verbally in Hungarian",
+"code": null
+},
+"http://data.europa.eu/esco/skill/7629db63-5922-42fa-8c80-9575526f7326": {
+"nivel": 3,
+"pt": "escrever em grego",
+"en": "write Greek",
+"code": null
+},
+"http://data.europa.eu/esco/skill/bc112354-758e-40eb-930e-9ebdbd5a2f34": {
+"nivel": 3,
+"pt": "compreender grego falado",
+"en": "understand spoken Greek",
+"code": null
+},
+"http://data.europa.eu/esco/skill/9a42bdc6-8496-4874-b9f5-b48207a85282": {
+"nivel": 3,
+"pt": "comunicar verbalmente em grego",
+"en": "interact verbally in Greek",
+"code": null
+},
+"http://data.europa.eu/esco/skill/e58ea17c-1442-4b34-8ec6-0587a5fb55a6": {
+"nivel": 3,
+"pt": "compreender grego escrito",
+"en": "understand written Greek",
+"code": null
+},
+"http://data.europa.eu/esco/skill/6c619869-46b6-4a52-8889-1fc737546b36": {
+"nivel": 3,
+"pt": "compreender grego antigo escrito",
+"en": "understand written Ancient Greek",
+"code": null
+},
+"http://data.europa.eu/esco/skill/877057bc-7be8-4d40-9bab-cda10eb4b999": {
+"nivel": 3,
+"pt": "escrever em grego antigo",
+"en": "write Ancient Greek",
+"code": null
+},
+"http://data.europa.eu/esco/skill/37624859-cbb6-43cb-a523-aa450877821a": {
+"nivel": 3,
+"pt": "escrever em latim",
+"en": "write Latin",
+"code": null
+},
+"http://data.europa.eu/esco/skill/93c6c3ac-e344-460b-888f-662f6dcc7685": {
+"nivel": 3,
+"pt": "compreender latim escrito",
+"en": "understand written Latin",
+"code": null
+},
+"http://data.europa.eu/esco/skill/0b8a3319-54be-4b35-8425-c31d1f42f186": {
+"nivel": 3,
+"pt": "escrever em sânscrito",
+"en": "write Sanskrit",
+"code": null
+},
+"http://data.europa.eu/esco/skill/ba98bef0-9c49-478f-b9db-14a4189d7c76": {
+"nivel": 3,
+"pt": "compreender sânscrito escrito",
+"en": "understand written Sanskrit",
+"code": null
+},
+"http://data.europa.eu/esco/skill/A2.2.0": {
+"nivel": 3,
+"pt": "demonstrar boas maneiras",
+"en": "demonstrate good manners",
+"code": "A2.2.0"
+},
+"http://data.europa.eu/esco/skill/A2.1.0": {
+"nivel": 3,
+"pt": "demonstrar consideração",
+"en": "demonstrate consideration",
+"code": "A2.1.0"
+},
+"http://data.europa.eu/esco/skill/A2.3.0": {
+"nivel": 3,
+"pt": "respeitar o código de conduta",
+"en": "follow ethical code of conduct",
+"code": "A2.3.0"
+},
+"http://data.europa.eu/esco/skill/A2.0.0": {
+"nivel": 3,
+"pt": "valores",
+"en": "values",
+"code": "A2.0.0"
+},
+"http://data.europa.eu/esco/skill/A1.16.0": {
+"nivel": 3,
+"pt": "trabalhar de forma independente",
+"en": "work independently",
+"code": "A1.16.0"
+},
+"http://data.europa.eu/esco/skill/A1.7.0": {
+"nivel": 3,
+"pt": "demonstrar entusiasmo",
+"en": "demonstrate enthusiasm",
+"code": "A1.7.0"
+},
+"http://data.europa.eu/esco/skill/A1.6.0": {
+"nivel": 3,
+"pt": "demonstrar curiosidade",
+"en": "demonstrate curiosity",
+"code": "A1.6.0"
+},
+"http://data.europa.eu/esco/skill/A1.9.0": {
+"nivel": 3,
+"pt": "trabalhar arduamente",
+"en": "make an effort",
+"code": "A1.9.0"
+},
+"http://data.europa.eu/esco/skill/A1.0.0": {
+"nivel": 3,
+"pt": "atitudes",
+"en": "attitudes",
+"code": "A1.0.0"
+},
+"http://data.europa.eu/esco/skill/A1.3.0": {
+"nivel": 3,
+"pt": "dar atenção à higiene",
+"en": "attend to hygiene",
+"code": "A1.3.0"
+},
+"http://data.europa.eu/esco/skill/A1.13.0": {
+"nivel": 3,
+"pt": "honrar compromissos",
+"en": "meet commitments",
+"code": "A1.13.0"
+},
+"http://data.europa.eu/esco/skill/A1.13.3": {
+"nivel": 3,
+"pt": "não ultrapassar o orçamento",
+"en": "stay within budget",
+"code": "A1.13.3"
+},
+"http://data.europa.eu/esco/skill/A1.13.2": {
+"nivel": 3,
+"pt": "assumir responsabilidade",
+"en": "assume responsibility",
+"code": "A1.13.2"
+},
+"http://data.europa.eu/esco/skill/A1.13.1": {
+"nivel": 3,
+"pt": "cumprir prazos e seguir calendários",
+"en": "meet deadlines and follow schedules",
+"code": "A1.13.1"
+},
+"http://data.europa.eu/esco/skill/A1.14.0": {
+"nivel": 3,
+"pt": "demonstrar persistência",
+"en": "persist",
+"code": "A1.14.0"
+},
+"http://data.europa.eu/esco/skill/A1.12.3": {
+"nivel": 3,
+"pt": "prestar um serviço de elevada qualidade ao cliente",
+"en": "provide high quality client service",
+"code": "A1.12.3"
+},
+"http://data.europa.eu/esco/skill/A1.12.1": {
+"nivel": 3,
+"pt": "garantir a qualidade de processos e produtos",
+"en": "assure quality of processes and products",
+"code": "A1.12.1"
+},
+"http://data.europa.eu/esco/skill/A1.12.0": {
+"nivel": 3,
+"pt": "gerir critérios qualidade",
+"en": "manage quality",
+"code": "A1.12.0"
+},
+"http://data.europa.eu/esco/skill/A1.12.2": {
+"nivel": 3,
+"pt": "aplicar normas de qualidade",
+"en": "apply quality standards",
+"code": "A1.12.2"
+},
+"http://data.europa.eu/esco/skill/A1.8.0": {
+"nivel": 3,
+"pt": "demonstrar disponibilidade para aprender",
+"en": "demonstrate willingness to learn",
+"code": "A1.8.0"
+},
+"http://data.europa.eu/esco/skill/A1.4.0": {
+"nivel": 3,
+"pt": "funcionar capazmente sob pressão",
+"en": "cope with pressure",
+"code": "A1.4.0"
+},
+"http://data.europa.eu/esco/skill/A1.1.0": {
+"nivel": 3,
+"pt": "adaptar-se à mudança",
+"en": "adapt to change",
+"code": "A1.1.0"
+},
+"http://data.europa.eu/esco/skill/A1.10.0": {
+"nivel": 3,
+"pt": "gerir situações geradoras de frustração",
+"en": "manage frustration",
+"code": "A1.10.0"
+},
+"http://data.europa.eu/esco/skill/A1.2.0": {
+"nivel": 3,
+"pt": "dar atenção ao pormenor",
+"en": "attend to detail",
+"code": "A1.2.0"
+},
+"http://data.europa.eu/esco/skill/A1.5.0": {
+"nivel": 3,
+"pt": "funcionar capazmente em situações de incerteza",
+"en": "deal with uncertainty",
+"code": "A1.5.0"
+},
+"http://data.europa.eu/esco/skill/A1.15.0": {
+"nivel": 3,
+"pt": "trabalhar eficazmente",
+"en": "work efficiently",
+"code": "A1.15.0"
+},
+"http://data.europa.eu/esco/isced-f/0412": {
+"nivel": 3,
+"pt": "finanças, banca e seguros",
+"en": "finance, banking and insurance",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0415": {
+"nivel": 3,
+"pt": "secretariado e trabalho administrativo",
+"en": "secretarial and office work",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0411": {
+"nivel": 3,
+"pt": "contabilidade e fiscalidade",
+"en": "accounting and taxation",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0417": {
+"nivel": 3,
+"pt": "competências laborais",
+"en": "work skills",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0414": {
+"nivel": 3,
+"pt": "marketing e publicidade",
+"en": "marketing and advertising",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0410": {
+"nivel": 3,
+"pt": "ciências empresariais e administração sem definição precisa",
+"en": "business and administration not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0413": {
+"nivel": 3,
+"pt": "gestão e administração",
+"en": "management and administration",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0419": {
+"nivel": 3,
+"pt": "programas de ciências empresariais e administração não classificados noutras áreas",
+"en": "business and administration not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0416": {
+"nivel": 3,
+"pt": "comércio (por grosso e a retalho)",
+"en": "wholesale and retail sales",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0499": {
+"nivel": 3,
+"pt": "programas de ciências empresariais, administração e direito não classificados noutras áreas",
+"en": "business, administration and law not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/skill/3eaa9732-ec2e-4057-81fc-5e8046511d07": {
+"nivel": 3,
+"pt": "regulamentação sobre casinos",
+"en": "casino policies",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0421": {
+"nivel": 3,
+"pt": "direito",
+"en": "law",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0400": {
+"nivel": 3,
+"pt": "ciências empresariais, administração e direito sem definição precisa",
+"en": "business, administration and law not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0488": {
+"nivel": 3,
+"pt": "programas e qualificações interdisciplinares que envolvem as ciências empresariais, administração e direito",
+"en": "inter-disciplinary programmes and qualifications involving business, administration and law",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0288": {
+"nivel": 3,
+"pt": "programas e qualificações interdisciplinares que envolvem as artes e as humanidades",
+"en": "inter-disciplinary programmes and qualifications involving arts and humanities",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0228": {
+"nivel": 3,
+"pt": "programas e qualificações interdisciplinares que envolvem humanidades",
+"en": "inter-disciplinary programmes and qualifications involving humanities",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0222": {
+"nivel": 3,
+"pt": "história e arqueologia",
+"en": "history and archaeology",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0229": {
+"nivel": 3,
+"pt": "programas de humanidades (exceto línguas) não classificados noutras áreas",
+"en": "humanities (except languages) not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0221": {
+"nivel": 3,
+"pt": "religião e teologia",
+"en": "religion and theology",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0220": {
+"nivel": 3,
+"pt": "humanidades (exceto línguas) sem definição precisa",
+"en": "humanities (except languages) not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0223": {
+"nivel": 3,
+"pt": "filosofia e ética",
+"en": "philosophy and ethics",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0231": {
+"nivel": 3,
+"pt": "aprendizagem de línguas",
+"en": "language acquisition",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0239": {
+"nivel": 3,
+"pt": "programas de línguas não classificados noutras áreas",
+"en": "languages not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0232": {
+"nivel": 3,
+"pt": "literatura e linguística",
+"en": "literature and linguistics",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0230": {
+"nivel": 3,
+"pt": "línguas sem definição precisa",
+"en": "languages not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0200": {
+"nivel": 3,
+"pt": "artes e humanidades sem definição precisa",
+"en": "arts and humanities not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0213": {
+"nivel": 3,
+"pt": "belas-artes",
+"en": "fine arts",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0210": {
+"nivel": 3,
+"pt": "artes sem definição precisa",
+"en": "arts not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0212": {
+"nivel": 3,
+"pt": "design de moda, de interiores e industrial",
+"en": "fashion, interior and industrial design",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0214": {
+"nivel": 3,
+"pt": "artesanato",
+"en": "handicrafts",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0215": {
+"nivel": 3,
+"pt": "música e artes do espetáculo",
+"en": "music and performing arts",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0219": {
+"nivel": 3,
+"pt": "programas de artes não classificados noutras áreas",
+"en": "arts not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0211": {
+"nivel": 3,
+"pt": "técnicas audiovisuais e produção dos media",
+"en": "audio-visual techniques and media production",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0299": {
+"nivel": 3,
+"pt": "programas de artes e humanidades não classificados noutras áreas",
+"en": "arts and humanities not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/9999": {
+"nivel": 3,
+"pt": "área desconhecida",
+"en": "field unknown",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0688": {
+"nivel": 3,
+"pt": "programas e qualificações interdisciplinares que envolvem as tecnologias da informação e da comunicação (tic)",
+"en": "inter-disciplinary programmes and qualifications involving information and communication technologies (icts)",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0612": {
+"nivel": 3,
+"pt": "design e administração de bases de dados e de redes informáticas",
+"en": "database and network design and administration",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0610": {
+"nivel": 3,
+"pt": "tecnologias da informação e comunicação (tic) sem definição precisa",
+"en": "information and communication technologies (icts) not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0619": {
+"nivel": 3,
+"pt": "programas de tecnologias da informação e comunicação (tic) não classificados noutras áreas",
+"en": "information and communication technologies not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0611": {
+"nivel": 3,
+"pt": "informática na ótica do utilizador",
+"en": "computer use",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0613": {
+"nivel": 3,
+"pt": "desenvolvimento e análise de software e aplicações informáticas",
+"en": "software and applications development and analysis",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0730": {
+"nivel": 3,
+"pt": "arquitetura e construção sem definição precisa",
+"en": "architecture and construction not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0731": {
+"nivel": 3,
+"pt": "arquitetura e urbanismo",
+"en": "architecture and town planning",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0732": {
+"nivel": 3,
+"pt": "construção civil e engenharia civil",
+"en": "building and civil engineering",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0715": {
+"nivel": 3,
+"pt": "metalurgia e metalomecânica",
+"en": "mechanics and metal trades",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0716": {
+"nivel": 3,
+"pt": "veículos a motor, navios e aviões",
+"en": "motor vehicles, ships and aircraft",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0711": {
+"nivel": 3,
+"pt": "engenharia química e de processos",
+"en": "chemical engineering and processes",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0710": {
+"nivel": 3,
+"pt": "engenharia e tecnologias afins sem definição precisa",
+"en": "engineering and engineering trades not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0712": {
+"nivel": 3,
+"pt": "tecnologia de proteção do ambiente",
+"en": "environmental protection technology",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0719": {
+"nivel": 3,
+"pt": "programas de engenharia e tecnologias afins não classificados noutras áreas",
+"en": "engineering and engineering trades not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0713": {
+"nivel": 3,
+"pt": "eletricidade e energia",
+"en": "electricity and energy",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0714": {
+"nivel": 3,
+"pt": "eletrónica e automação",
+"en": "electronics and automation",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0721": {
+"nivel": 3,
+"pt": "indústrias alimentares",
+"en": "food processing",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0720": {
+"nivel": 3,
+"pt": "indústrias transformadora sem definição precisa",
+"en": "manufacturing and processing not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0724": {
+"nivel": 3,
+"pt": "indústrias extrativas",
+"en": "mining and extraction",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0722": {
+"nivel": 3,
+"pt": "materiais (vidro, papel, plástico e madeira)",
+"en": "materials (glass, paper, plastic and wood)",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0723": {
+"nivel": 3,
+"pt": "têxteis (vestuário, calçado e couro)",
+"en": "textiles (clothes, footwear and leather)",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0729": {
+"nivel": 3,
+"pt": "programas das indústrias transformadoras não classificados noutras áreas",
+"en": "manufacturing and processing not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/skill/12c7b323-d870-4f5b-9d7d-d9f525206d77": {
+"nivel": 3,
+"pt": "processos de produção",
+"en": "production processes",
+"code": null
+},
+"http://data.europa.eu/esco/skill/6cb9c23b-e3bc-4917-b588-26c4cef9d920": {
+"nivel": 3,
+"pt": "manutenção e reparação",
+"en": "maintenance and repair",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0799": {
+"nivel": 3,
+"pt": "programas de engenharia, indústrias transformadoras e construção não classificados noutras áreas",
+"en": "engineering, manufacturing and construction not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0788": {
+"nivel": 3,
+"pt": "programas e qualificações interdisciplinares que envolvem a engenharia, indústrias transformadoras e construção",
+"en": "inter-disciplinary programmes and qualifications involving engineering, manufacturing and construction",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0700": {
+"nivel": 3,
+"pt": "engenharia, indústrias transformadoras e construção sem definição precisa",
+"en": "engineering, manufacturing and construction not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0500": {
+"nivel": 3,
+"pt": "ciências naturais, matemática e estatística sem definição precisa",
+"en": "natural sciences, mathematics and statistics not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0588": {
+"nivel": 3,
+"pt": "programas e qualificações interdisciplinares que envolvem as ciências naturais, matemática e estatística",
+"en": "inter-disciplinary programmes and qualifications involving natural sciences, mathematics and statistics",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0529": {
+"nivel": 3,
+"pt": "programas de ambiente não classificados noutras áreas",
+"en": "environment not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0520": {
+"nivel": 3,
+"pt": "ambiente sem definição precisa",
+"en": "environment not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0521": {
+"nivel": 3,
+"pt": "ciências do ambiente",
+"en": "environmental sciences",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0522": {
+"nivel": 3,
+"pt": "ambientes naturais e vida selvagem",
+"en": "natural environments and wildlife",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0599": {
+"nivel": 3,
+"pt": "programas de ciências naturais, matemática e estatística não classificados noutras áreas",
+"en": "natural sciences, mathematics and statistics not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0542": {
+"nivel": 3,
+"pt": "estatística",
+"en": "statistics",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0541": {
+"nivel": 3,
+"pt": "matemática",
+"en": "mathematics",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0540": {
+"nivel": 3,
+"pt": "matemática e estatística sem definição precisa",
+"en": "mathematics and statistics not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0531": {
+"nivel": 3,
+"pt": "química",
+"en": "chemistry",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0539": {
+"nivel": 3,
+"pt": "programas de ciências físicas não classificados noutras áreas",
+"en": "physical sciences not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0530": {
+"nivel": 3,
+"pt": "ciências físicas sem definição precisa",
+"en": "physical sciences not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0533": {
+"nivel": 3,
+"pt": "física",
+"en": "physics",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0532": {
+"nivel": 3,
+"pt": "ciências da terra",
+"en": "earth sciences",
+"code": null
+},
+"http://data.europa.eu/esco/skill/54434099-46cd-4809-a0c2-648d46def111": {
+"nivel": 3,
+"pt": "espécies aquáticas",
+"en": "aquatic species",
+"code": null
+},
+"http://data.europa.eu/esco/skill/5b6abc4b-0cfe-4178-845d-479da3d2d699": {
+"nivel": 3,
+"pt": "pesticidas",
+"en": "pesticides",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0512": {
+"nivel": 3,
+"pt": "bioquímica",
+"en": "biochemistry",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0511": {
+"nivel": 3,
+"pt": "biologia",
+"en": "biology",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0510": {
+"nivel": 3,
+"pt": "ciências biológicas e ciências afins sem definição precisa",
+"en": "biological and related sciences not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0519": {
+"nivel": 3,
+"pt": "programas de ciências biológicas e ciências afins não classificados noutras áreas",
+"en": "biological and related sciences not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0188": {
+"nivel": 3,
+"pt": "programas e qualificações interdisciplinares que envolvem a educação",
+"en": "inter-disciplinary programmes and qualifications involving education",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0110": {
+"nivel": 3,
+"pt": "programas de educação sem definição precisa",
+"en": "education not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0113": {
+"nivel": 3,
+"pt": "formação de professores de áreas disciplinares não específicas",
+"en": "teacher training without subject specialisation",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0111": {
+"nivel": 3,
+"pt": "ciências da educação",
+"en": "education science",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0112": {
+"nivel": 3,
+"pt": "formação de educadores e infância",
+"en": "training for pre-school teachers",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0114": {
+"nivel": 3,
+"pt": "formação de professores de áreas disciplinares específicas",
+"en": "teacher training with subject specialisation",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0119": {
+"nivel": 3,
+"pt": "programas de educação não classificados noutras áreas",
+"en": "education not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0821": {
+"nivel": 3,
+"pt": "silvicultura",
+"en": "forestry",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0831": {
+"nivel": 3,
+"pt": "pescas",
+"en": "fisheries",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0841": {
+"nivel": 3,
+"pt": "ciências veterinárias",
+"en": "veterinary",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0899": {
+"nivel": 3,
+"pt": "programas de agricultura, silvicultura, pescas e ciências veterinárias não classificados noutras áreas",
+"en": "agriculture, forestry, fisheries and veterinary not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0888": {
+"nivel": 3,
+"pt": "programas e qualificações interdisciplinares que envolvem a agricultura, silvicultura, pescas e ciências veterinárias",
+"en": "inter-disciplinary programmes and qualifications involving  agriculture, forestry, fisheries and veterinary",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0819": {
+"nivel": 3,
+"pt": "programas de agricultura não classificados noutras áreas",
+"en": "agriculture not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0812": {
+"nivel": 3,
+"pt": "horticultura",
+"en": "horticulture",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0810": {
+"nivel": 3,
+"pt": "agricultura sem definição precisa",
+"en": "agriculture not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0811": {
+"nivel": 3,
+"pt": "produção agrícola e animal",
+"en": "crop and livestock production",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0800": {
+"nivel": 3,
+"pt": "agricultura, silvicultura, pescas e ciências veterinárias sem definição precisa",
+"en": "agriculture, forestry, fisheries and veterinary not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0300": {
+"nivel": 3,
+"pt": "ciências sociais, jornalismo e informação sem definição precisa",
+"en": "social sciences, journalism and information not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0399": {
+"nivel": 3,
+"pt": "programas das ciências sociais, jornalismo e informação não classificados noutras áreas",
+"en": "social sciences, journalism and information not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0388": {
+"nivel": 3,
+"pt": "programas e qualificações interdisciplinares que envolvem as ciências sociais, jornalismo e informação",
+"en": "inter-disciplinary programmes and qualifications involving social sciences, journalism and information",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0310": {
+"nivel": 3,
+"pt": "ciências sociais e comportamentais sem definição precisa",
+"en": "social and behavioural sciences not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0313": {
+"nivel": 3,
+"pt": "psicologia",
+"en": "psychology",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0311": {
+"nivel": 3,
+"pt": "economia",
+"en": "economics",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0314": {
+"nivel": 3,
+"pt": "sociologia e estudos culturais",
+"en": "sociology and cultural studies",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0319": {
+"nivel": 3,
+"pt": "programas de ciências sociais e comportamentais não classificados noutras áreas",
+"en": "social and behavioural sciences not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0312": {
+"nivel": 3,
+"pt": "ciências políticas e cidadania",
+"en": "political sciences and civics",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0322": {
+"nivel": 3,
+"pt": "biblioteconomia, arquivística e ciências da informação",
+"en": "library, information and archival studies",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0321": {
+"nivel": 3,
+"pt": "jornalismo e reportagem",
+"en": "journalism and reporting",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0320": {
+"nivel": 3,
+"pt": "jornalismo e informação sem definição precisa",
+"en": "journalism and information not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0329": {
+"nivel": 3,
+"pt": "programas de jornalismo e informação não classificados noutras áreas",
+"en": "journalism and information not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0031": {
+"nivel": 3,
+"pt": "competências pessoais e desenvolvimento pessoal",
+"en": "personal skills and development",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0011": {
+"nivel": 3,
+"pt": "programas e qualificações de base",
+"en": "basic programmes and qualifications",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0000": {
+"nivel": 3,
+"pt": "programas e qualificações genéricos sem definição precisa",
+"en": "generic programmes and qualifications not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0021": {
+"nivel": 3,
+"pt": "literacia e numeracia",
+"en": "literacy and numeracy",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0099": {
+"nivel": 3,
+"pt": "programas e qualificações genéricos não classificados noutras áreas",
+"en": "generic programmes and qualifications not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0922": {
+"nivel": 3,
+"pt": "serviços de apoio a crianças e jovens",
+"en": "child care and youth services",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0921": {
+"nivel": 3,
+"pt": "assistência a idosos e a adultos deficientes",
+"en": "care of the elderly and of disabled adults",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0923": {
+"nivel": 3,
+"pt": "trabalho social e aconselhamento",
+"en": "social work and counselling",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0920": {
+"nivel": 3,
+"pt": "proteção social sem definição precisa",
+"en": "welfare not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0929": {
+"nivel": 3,
+"pt": "programas de proteção social não classificados noutras áreas",
+"en": "welfare not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0988": {
+"nivel": 3,
+"pt": "programas e qualificações interdisciplinares que envolvem a saúde e a proteção social",
+"en": "inter-disciplinary programmes and qualifications involving health and welfare",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0914": {
+"nivel": 3,
+"pt": "tecnologias de diagnóstico e terapêutica",
+"en": "medical diagnostic and treatment technology",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0917": {
+"nivel": 3,
+"pt": "medicina tradicional e complementar e terapia",
+"en": "traditional and complementary medicine and therapy",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0916": {
+"nivel": 3,
+"pt": "ciências farmacêuticas",
+"en": "pharmacy",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0911": {
+"nivel": 3,
+"pt": "ciências dentárias",
+"en": "dental studies",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0919": {
+"nivel": 3,
+"pt": "programas de saúde não classificados noutras áreas",
+"en": "health not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0915": {
+"nivel": 3,
+"pt": "terapia e reabilitação",
+"en": "therapy and rehabilitation",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0912": {
+"nivel": 3,
+"pt": "medicina",
+"en": "medicine",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0913": {
+"nivel": 3,
+"pt": "enfermagem geral e enfermagem obstétrica",
+"en": "nursing and midwifery",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0910": {
+"nivel": 3,
+"pt": "saúde sem definição precisa",
+"en": "health not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0999": {
+"nivel": 3,
+"pt": "programas de saúde e proteção social não classificados noutras áreas",
+"en": "health and welfare not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/0900": {
+"nivel": 3,
+"pt": "saúde e proteção social sem definição precisa",
+"en": "health and welfare not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1041": {
+"nivel": 3,
+"pt": "serviços de transporte",
+"en": "transport services",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1022": {
+"nivel": 3,
+"pt": "saúde e segurança no trabalho",
+"en": "occupational health and safety",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1021": {
+"nivel": 3,
+"pt": "saúde pública",
+"en": "community sanitation",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1029": {
+"nivel": 3,
+"pt": "programas de serviços de higiene e de saúde ocupacional não classificados noutras áreas",
+"en": "hygiene and occupational health services not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1020": {
+"nivel": 3,
+"pt": "serviços de higiene e saúde ocupacional sem definição precisa",
+"en": "hygiene and occupational health services not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1088": {
+"nivel": 3,
+"pt": "programas e qualificações interdisciplinares que envolvem os serviços",
+"en": "inter-disciplinary programmes and qualifications involving services",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1000": {
+"nivel": 3,
+"pt": "serviços sem definição precisa",
+"en": "services not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1099": {
+"nivel": 3,
+"pt": "programas de serviços não classificados noutras áreas",
+"en": "services not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1015": {
+"nivel": 3,
+"pt": "viagens, turismo e lazer",
+"en": "travel, tourism and leisure",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1011": {
+"nivel": 3,
+"pt": "serviços domésticos",
+"en": "domestic services",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1012": {
+"nivel": 3,
+"pt": "serviços de cabeleireiro e estética",
+"en": "hair and beauty services",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1019": {
+"nivel": 3,
+"pt": "programas de serviços sociais não classificados noutras áreas",
+"en": "personal services not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1013": {
+"nivel": 3,
+"pt": "hotelaria, restauração e catering",
+"en": "hotel, restaurants and catering",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1014": {
+"nivel": 3,
+"pt": "desporto",
+"en": "sports",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1010": {
+"nivel": 3,
+"pt": "serviços pessoais sem definição precisa",
+"en": "personal services not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1032": {
+"nivel": 3,
+"pt": "proteção de pessoas e bens",
+"en": "protection of persons and property",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1031": {
+"nivel": 3,
+"pt": "segurança militar e defesa",
+"en": "military and defence",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1039": {
+"nivel": 3,
+"pt": "programas de serviços de segurança não classificados noutras áreas",
+"en": "security services not elsewhere classified",
+"code": null
+},
+"http://data.europa.eu/esco/isced-f/1030": {
+"nivel": 3,
+"pt": "serviços de segurança sem definição precisa",
+"en": "security services not further defined",
+"code": null
+},
+"http://data.europa.eu/esco/skill/S4.6.0": {
+"nivel": 3,
+"pt": "criar e desenvolver equipas",
+"en": "building and developing teams",
+"code": "S4.6.0"
+},
+"http://data.europa.eu/esco/skill/S4.4.2": {
+"nivel": 3,
+"pt": "executar transações financeiras",
+"en": "executing financial transactions",
+"code": "S4.4.2"
+},
+"http://data.europa.eu/esco/skill/S4.4.1": {
+"nivel": 3,
+"pt": "administrar recursos humanos",
+"en": "administering human resources",
+"code": "S4.4.1"
+},
+"http://data.europa.eu/esco/skill/S4.4.0": {
+"nivel": 3,
+"pt": "executar tarefas administrativas",
+"en": "performing administrative activities",
+"code": "S4.4.0"
+},
+"http://data.europa.eu/esco/skill/S4.4.3": {
+"nivel": 3,
+"pt": "executar tarefas gerais de escritório e administrativas",
+"en": "performing general clerical and administrative tasks",
+"code": "S4.4.3"
+},
+"http://data.europa.eu/esco/skill/S4.0.0": {
+"nivel": 3,
+"pt": "competências de gestão",
+"en": "management skills",
+"code": "S4.0.0"
+},
+"http://data.europa.eu/esco/skill/S4.8.2": {
+"nivel": 3,
+"pt": "distribuir trabalho a outros",
+"en": "assigning work to others",
+"code": "S4.8.2"
+},
+"http://data.europa.eu/esco/skill/S4.8.1": {
+"nivel": 3,
+"pt": "supervisionar uma equipa ou um grupo",
+"en": "supervising a team or group",
+"code": "S4.8.1"
+},
+"http://data.europa.eu/esco/skill/S4.8.0": {
+"nivel": 3,
+"pt": "supervisionar pessoal",
+"en": "supervising people",
+"code": "S4.8.0"
+},
+"http://data.europa.eu/esco/skill/S4.8.3": {
+"nivel": 3,
+"pt": "monitorizar e avaliar o desempenho de indivíduos",
+"en": "monitoring and evaluating the performance of individuals",
+"code": "S4.8.3"
+},
+"http://data.europa.eu/esco/skill/S4.7.0": {
+"nivel": 3,
+"pt": "recrutar e contratar",
+"en": "recruiting and hiring",
+"code": "S4.7.0"
+},
+"http://data.europa.eu/esco/skill/S4.5.0": {
+"nivel": 3,
+"pt": "liderar e motivar",
+"en": "leading and motivating",
+"code": "S4.5.0"
+},
+"http://data.europa.eu/esco/skill/S4.3.2": {
+"nivel": 3,
+"pt": "gerir recursos humanos",
+"en": "managing human resources",
+"code": "S4.3.2"
+},
+"http://data.europa.eu/esco/skill/S4.3.1": {
+"nivel": 3,
+"pt": "gerir orçamentos ou finanças",
+"en": "managing budgets or finances",
+"code": "S4.3.1"
+},
+"http://data.europa.eu/esco/skill/S4.3.3": {
+"nivel": 3,
+"pt": "afetar e controlar recursos físicos",
+"en": "allocating and controlling physical resources",
+"code": "S4.3.3"
+},
+"http://data.europa.eu/esco/skill/S4.3.0": {
+"nivel": 3,
+"pt": "afetar e controlar recursos",
+"en": "allocating and controlling resources",
+"code": "S4.3.0"
+},
+"http://data.europa.eu/esco/skill/S4.1.5": {
+"nivel": 3,
+"pt": "desenvolver programas de saúde",
+"en": "developing health programmes",
+"code": "S4.1.5"
+},
+"http://data.europa.eu/esco/skill/S4.1.1": {
+"nivel": 3,
+"pt": "identificar oportunidades",
+"en": "identifying opportunities",
+"code": "S4.1.1"
+},
+"http://data.europa.eu/esco/skill/S4.1.3": {
+"nivel": 3,
+"pt": "desenvolver políticas e procedimentos operacionais",
+"en": "developing operational policies and procedures",
+"code": "S4.1.3"
+},
+"http://data.europa.eu/esco/skill/S4.1.7": {
+"nivel": 3,
+"pt": "desenvolver planos de contingência e de resposta de emergência",
+"en": "developing contingency and emergency response plans",
+"code": "S4.1.7"
+},
+"http://data.europa.eu/esco/skill/S4.1.0": {
+"nivel": 3,
+"pt": "desenvolver objetivos e estratégias",
+"en": "developing objectives and strategies",
+"code": "S4.1.0"
+},
+"http://data.europa.eu/esco/skill/S4.1.4": {
+"nivel": 3,
+"pt": "desenvolver planos de investigação",
+"en": "developing research plans",
+"code": "S4.1.4"
+},
+"http://data.europa.eu/esco/skill/S4.1.2": {
+"nivel": 3,
+"pt": "desenvolver planos financeiros, comerciais e de comercialização",
+"en": "developing financial, business or marketing plans",
+"code": "S4.1.2"
+},
+"http://data.europa.eu/esco/skill/S4.1.6": {
+"nivel": 3,
+"pt": "desenvolver programas educativos",
+"en": "developing educational programmes",
+"code": "S4.1.6"
+},
+"http://data.europa.eu/esco/skill/S4.9.0": {
+"nivel": 3,
+"pt": "tomar decisões",
+"en": "making decisions",
+"code": "S4.9.0"
+},
+"http://data.europa.eu/esco/skill/S4.2.2": {
+"nivel": 3,
+"pt": "planear e programar eventos e atividades",
+"en": "planning and scheduling events and activities",
+"code": "S4.2.2"
+},
+"http://data.europa.eu/esco/skill/S4.2.1": {
+"nivel": 3,
+"pt": "dirigir atividades operacionais",
+"en": "directing operational activities",
+"code": "S4.2.1"
+},
+"http://data.europa.eu/esco/skill/S4.2.0": {
+"nivel": 3,
+"pt": "organizar, planear e programar o trabalho e as atividades",
+"en": "organising, planning and scheduling work and activities",
+"code": "S4.2.0"
+},
+"http://data.europa.eu/esco/skill/S2.2.5": {
+"nivel": 3,
+"pt": "fazer a manutenção de registos operacionais",
+"en": "maintaining operational records",
+"code": "S2.2.5"
+},
+"http://data.europa.eu/esco/skill/S2.2.1": {
+"nivel": 3,
+"pt": "preparar documentos, registos, relatórios ou orçamentos financeiros",
+"en": "preparing financial documents, records, reports, or budgets",
+"code": "S2.2.1"
+},
+"http://data.europa.eu/esco/skill/S2.2.3": {
+"nivel": 3,
+"pt": "preparar documentação para contratos, pedidos ou licenças",
+"en": "preparing documentation for contracts, applications, or permits",
+"code": "S2.2.3"
+},
+"http://data.europa.eu/esco/skill/S2.2.0": {
+"nivel": 3,
+"pt": "documentar e registar informação",
+"en": "documenting and recording information",
+"code": "S2.2.0"
+},
+"http://data.europa.eu/esco/skill/S2.2.7": {
+"nivel": 3,
+"pt": "comunicar incidentes ou defeitos",
+"en": "reporting incidents and defects",
+"code": "S2.2.7"
+},
+"http://data.europa.eu/esco/skill/S2.2.4": {
+"nivel": 3,
+"pt": "fazer a manutenção ou preparação de documentação médica",
+"en": "maintaining or preparing medical documentation",
+"code": "S2.2.4"
+},
+"http://data.europa.eu/esco/skill/S2.2.6": {
+"nivel": 3,
+"pt": "documentar desenhos, procedimentos, problemas ou atividades técnicos",
+"en": "documenting technical designs, procedures, problems or activities",
+"code": "S2.2.6"
+},
+"http://data.europa.eu/esco/skill/S2.2.2": {
+"nivel": 3,
+"pt": "registar informação jurídica",
+"en": "recording legal information",
+"code": "S2.2.2"
+},
+"http://data.europa.eu/esco/skill/S2.5.2": {
+"nivel": 3,
+"pt": "pesar",
+"en": "weighing",
+"code": "S2.5.2"
+},
+"http://data.europa.eu/esco/skill/S2.5.1": {
+"nivel": 3,
+"pt": "medir dimensões e propriedades relacionadas",
+"en": "measuring dimensions and related properties",
+"code": "S2.5.1"
+},
+"http://data.europa.eu/esco/skill/S2.5.0": {
+"nivel": 3,
+"pt": "medir propriedades físicas",
+"en": "measuring physical properties",
+"code": "S2.5.0"
+},
+"http://data.europa.eu/esco/skill/S2.8.1": {
+"nivel": 3,
+"pt": "monitorizar, inspecionar e testar equipamentos, sistemas e produtos",
+"en": "monitoring, inspecting and testing equipment, systems and products",
+"code": "S2.8.1"
+},
+"http://data.europa.eu/esco/skill/S2.8.4": {
+"nivel": 3,
+"pt": "monitorizar a proteção ou segurança",
+"en": "monitoring safety or security",
+"code": "S2.8.4"
+},
+"http://data.europa.eu/esco/skill/S2.8.0": {
+"nivel": 3,
+"pt": "monitorizar, inspecionar e testar",
+"en": "monitoring, inspecting and testing",
+"code": "S2.8.0"
+},
+"http://data.europa.eu/esco/skill/S2.8.3": {
+"nivel": 3,
+"pt": "monitorizar recursos e atividades financeiros e económicos",
+"en": "monitoring financial and economic resources and activity",
+"code": "S2.8.3"
+},
+"http://data.europa.eu/esco/skill/S2.8.6": {
+"nivel": 3,
+"pt": "monitorizar as condições de saúde",
+"en": "monitoring health conditions",
+"code": "S2.8.6"
+},
+"http://data.europa.eu/esco/skill/S2.8.5": {
+"nivel": 3,
+"pt": "monitorizar as condições ambientais",
+"en": "monitoring environmental conditions",
+"code": "S2.8.5"
+},
+"http://data.europa.eu/esco/skill/S2.8.2": {
+"nivel": 3,
+"pt": "monitorizar atividades operacionais",
+"en": "monitoring operational activities",
+"code": "S2.8.2"
+},
+"http://data.europa.eu/esco/skill/S2.8.8": {
+"nivel": 3,
+"pt": "testar e analisar substâncias",
+"en": "testing and analysing substances",
+"code": "S2.8.8"
+},
+"http://data.europa.eu/esco/skill/S2.9.0": {
+"nivel": 3,
+"pt": "monitorizar os desenvolvimentos no domínio de especialização",
+"en": "monitoring developments in area of expertise",
+"code": "S2.9.0"
+},
+"http://data.europa.eu/esco/skill/S2.4.2": {
+"nivel": 3,
+"pt": "introduzir e transformar informações",
+"en": "entering and transforming information",
+"code": "S2.4.2"
+},
+"http://data.europa.eu/esco/skill/S2.4.0": {
+"nivel": 3,
+"pt": "processar informação",
+"en": "processing information",
+"code": "S2.4.0"
+},
+"http://data.europa.eu/esco/skill/S2.4.1": {
+"nivel": 3,
+"pt": "recolher informações a partir de fontes físicas ou eletrónicas",
+"en": "gathering information from physical or electronic sources",
+"code": "S2.4.1"
+},
+"http://data.europa.eu/esco/skill/S2.7.4": {
+"nivel": 3,
+"pt": "analisar operações comerciais",
+"en": "analysing business operations",
+"code": "S2.7.4"
+},
+"http://data.europa.eu/esco/skill/S2.7.0": {
+"nivel": 3,
+"pt": "analisar e avaliar informações e dados",
+"en": "analysing and evaluating information and data",
+"code": "S2.7.0"
+},
+"http://data.europa.eu/esco/skill/S2.7.5": {
+"nivel": 3,
+"pt": "conduzir processos de análise e gestão do riscos",
+"en": "performing risk analysis and management",
+"code": "S2.7.5"
+},
+"http://data.europa.eu/esco/skill/S2.7.1": {
+"nivel": 3,
+"pt": "avaliar terrenos ou imóveis",
+"en": "assessing land or real estate",
+"code": "S2.7.1"
+},
+"http://data.europa.eu/esco/skill/S2.7.3": {
+"nivel": 3,
+"pt": "analisar dados financeiros e económicos",
+"en": "analysing financial and economic data",
+"code": "S2.7.3"
+},
+"http://data.europa.eu/esco/skill/S2.7.2": {
+"nivel": 3,
+"pt": "analisar dados científicos e médicos",
+"en": "analysing scientific and medical data",
+"code": "S2.7.2"
+},
+"http://data.europa.eu/esco/skill/S2.7.6": {
+"nivel": 3,
+"pt": "avaliar sistemas, programas, equipamento e produtos",
+"en": "evaluating systems, programmes, equipment and products",
+"code": "S2.7.6"
+},
+"http://data.europa.eu/esco/skill/S2.3.0": {
+"nivel": 3,
+"pt": "gerir informação",
+"en": "managing information",
+"code": "S2.3.0"
+},
+"http://data.europa.eu/esco/skill/S2.1.3": {
+"nivel": 3,
+"pt": "interpretar documentação técnica e diagramas",
+"en": "interpreting technical documentation and diagrams",
+"code": "S2.1.3"
+},
+"http://data.europa.eu/esco/skill/S2.1.1": {
+"nivel": 3,
+"pt": "conduzir investigações",
+"en": "conducting investigations",
+"code": "S2.1.1"
+},
+"http://data.europa.eu/esco/skill/S2.1.2": {
+"nivel": 3,
+"pt": "diagnosticar doenças",
+"en": "diagnosing health conditions",
+"code": "S2.1.2"
+},
+"http://data.europa.eu/esco/skill/S2.1.0": {
+"nivel": 3,
+"pt": "conduzir estudos, pesquisas e análises",
+"en": "conducting studies, investigations and examinations",
+"code": "S2.1.0"
+},
+"http://data.europa.eu/esco/skill/S2.0.0": {
+"nivel": 3,
+"pt": "competências em informação",
+"en": "information skills",
+"code": "S2.0.0"
+},
+"http://data.europa.eu/esco/skill/S2.6.3": {
+"nivel": 3,
+"pt": "estimar necessidades de recursos",
+"en": "estimating resource needs",
+"code": "S2.6.3"
+},
+"http://data.europa.eu/esco/skill/S2.6.2": {
+"nivel": 3,
+"pt": "determinar valores de produtos e serviços",
+"en": "determining values of goods or services",
+"code": "S2.6.2"
+},
+"http://data.europa.eu/esco/skill/S2.6.1": {
+"nivel": 3,
+"pt": "realizar cálculos",
+"en": "performing calculations",
+"code": "S2.6.1"
+},
+"http://data.europa.eu/esco/skill/S2.6.0": {
+"nivel": 3,
+"pt": "calcular e estimar",
+"en": "calculating and estimating",
+"code": "S2.6.0"
+},
+"http://data.europa.eu/esco/skill/S8.4.4": {
+"nivel": 3,
+"pt": "operar equipamento de produção ou distribuição de energia",
+"en": "operating energy production or distribution equipment",
+"code": "S8.4.4"
+},
+"http://data.europa.eu/esco/skill/S8.4.3": {
+"nivel": 3,
+"pt": "operar sistemas ou equipamentos de bombagem",
+"en": "operating pumping systems or equipment",
+"code": "S8.4.3"
+},
+"http://data.europa.eu/esco/skill/S8.4.5": {
+"nivel": 3,
+"pt": "operar sistemas ou equipamento de processamento de produtos petrolíferos, químicos ou de água",
+"en": "operating petroleuem, chemical or water processing systems or equipment",
+"code": "S8.4.5"
+},
+"http://data.europa.eu/esco/skill/S8.4.0": {
+"nivel": 3,
+"pt": "operar máquinas de extração e tratamento de matérias-primas",
+"en": "operating machinery for the extraction and processing of raw materials",
+"code": "S8.4.0"
+},
+"http://data.europa.eu/esco/skill/S8.4.6": {
+"nivel": 3,
+"pt": "operar máquinas de transformação de madeira e fabrico de papel",
+"en": "operating wood processing and papermaking machinery",
+"code": "S8.4.6"
+},
+"http://data.europa.eu/esco/skill/S8.4.7": {
+"nivel": 3,
+"pt": "operar estufas, fornos e equipamento de secagem",
+"en": "operating kilns, furnaces and drying equipment",
+"code": "S8.4.7"
+},
+"http://data.europa.eu/esco/skill/S8.4.2": {
+"nivel": 3,
+"pt": "operar máquinas de processamento e acabamento de metais",
+"en": "operating metal processing and finishing machinery",
+"code": "S8.4.2"
+},
+"http://data.europa.eu/esco/skill/S8.4.1": {
+"nivel": 3,
+"pt": "operar máquinas para exploração mineira, perfuração e transformação de minerais",
+"en": "operating mining, drilling and mineral processing machinery",
+"code": "S8.4.1"
+},
+"http://data.europa.eu/esco/skill/S8.9.0": {
+"nivel": 3,
+"pt": "operar aeronaves",
+"en": "operating aircraft",
+"code": "S8.9.0"
+},
+"http://data.europa.eu/esco/skill/S8.1.3": {
+"nivel": 3,
+"pt": "operar equipamento de elevação ou transporte",
+"en": "operating lifting or moving equipment",
+"code": "S8.1.3"
+},
+"http://data.europa.eu/esco/skill/S8.1.2": {
+"nivel": 3,
+"pt": "operar equipamento agrícola ou silvícola",
+"en": "operating agricultural or forestry equipment",
+"code": "S8.1.2"
+},
+"http://data.europa.eu/esco/skill/S8.1.1": {
+"nivel": 3,
+"pt": "operar equipamento de movimentação de terras",
+"en": "operating earthmoving equipment",
+"code": "S8.1.1"
+},
+"http://data.europa.eu/esco/skill/S8.1.0": {
+"nivel": 3,
+"pt": "operar equipamento móvel",
+"en": "operating mobile plant",
+"code": "S8.1.0"
+},
+"http://data.europa.eu/esco/skill/S8.2.0": {
+"nivel": 3,
+"pt": "conduzir veículos",
+"en": "driving vehicles",
+"code": "S8.2.0"
+},
+"http://data.europa.eu/esco/skill/S8.2.3": {
+"nivel": 3,
+"pt": "conduzir veículos ferroviários",
+"en": "operating rail vehicles",
+"code": "S8.2.3"
+},
+"http://data.europa.eu/esco/skill/S8.2.2": {
+"nivel": 3,
+"pt": "conduzir veículos ligeiros",
+"en": "driving light vehicles",
+"code": "S8.2.2"
+},
+"http://data.europa.eu/esco/skill/S8.2.1": {
+"nivel": 3,
+"pt": "conduzir veículos pesados",
+"en": "driving heavy vehicles",
+"code": "S8.2.1"
+},
+"http://data.europa.eu/esco/skill/S8.0.0": {
+"nivel": 3,
+"pt": "trabalhar com máquinas e equipamento especializado",
+"en": "working with machinery and specialised equipment",
+"code": "S8.0.0"
+},
+"http://data.europa.eu/esco/skill/S8.6.0": {
+"nivel": 3,
+"pt": "utilizar instrumentos e equipamento de precisão",
+"en": "using precision instrumentation and equipment",
+"code": "S8.6.0"
+},
+"http://data.europa.eu/esco/skill/S8.6.5": {
+"nivel": 3,
+"pt": "operar equipamento industrial de precisão",
+"en": "operating precision industrial equipment",
+"code": "S8.6.5"
+},
+"http://data.europa.eu/esco/skill/S8.6.4": {
+"nivel": 3,
+"pt": "operar equipamento de comunicação",
+"en": "operating communications equipment",
+"code": "S8.6.4"
+},
+"http://data.europa.eu/esco/skill/S8.6.3": {
+"nivel": 3,
+"pt": "operar equipamento científico e de laboratório",
+"en": "operating scientific and laboratory equipment",
+"code": "S8.6.3"
+},
+"http://data.europa.eu/esco/skill/S8.6.6": {
+"nivel": 3,
+"pt": "operar equipamento de medição de precisão",
+"en": "using precision measuring equipment",
+"code": "S8.6.6"
+},
+"http://data.europa.eu/esco/skill/S8.6.2": {
+"nivel": 3,
+"pt": "operar equipamento audiovisual",
+"en": "operating audio-visual equipment",
+"code": "S8.6.2"
+},
+"http://data.europa.eu/esco/skill/S8.6.1": {
+"nivel": 3,
+"pt": "operar equipamento médico",
+"en": "operating medical equipment",
+"code": "S8.6.1"
+},
+"http://data.europa.eu/esco/skill/S8.3.0": {
+"nivel": 3,
+"pt": "operar embarcações",
+"en": "operating watercraft",
+"code": "S8.3.0"
+},
+"http://data.europa.eu/esco/skill/S8.7.1": {
+"nivel": 3,
+"pt": "reparar e instalar equipamento mecânico",
+"en": "repairing and installing mechanical equipment",
+"code": "S8.7.1"
+},
+"http://data.europa.eu/esco/skill/S8.7.2": {
+"nivel": 3,
+"pt": "fazer a manutenção de equipamento mecânico",
+"en": "maintaining mechanical equipment",
+"code": "S8.7.2"
+},
+"http://data.europa.eu/esco/skill/S8.7.0": {
+"nivel": 3,
+"pt": "instalar, fazer a manutenção e reparar equipamento mecânico",
+"en": "installing, maintaining and repairing mechanical equipment",
+"code": "S8.7.0"
+},
+"http://data.europa.eu/esco/skill/S8.8.1": {
+"nivel": 3,
+"pt": "instalar e reparar equipamento elétrico, eletrónico e de precisão",
+"en": "installing and repairing electrical, electronic and precision equipment",
+"code": "S8.8.1"
+},
+"http://data.europa.eu/esco/skill/S8.8.2": {
+"nivel": 3,
+"pt": "fazer a manutenção de equipamento elétrico, eletrónico e de precisão",
+"en": "maintaining electrical, electronic and precision equipment",
+"code": "S8.8.2"
+},
+"http://data.europa.eu/esco/skill/S8.8.0": {
+"nivel": 3,
+"pt": "instalar, fazer a manutenção e reparar equipamento elétrico, eletrónico e de precisão",
+"en": "installing, maintaining and repairing electrical, electronic and precision equipment",
+"code": "S8.8.0"
+},
+"http://data.europa.eu/esco/skill/S8.5.6": {
+"nivel": 3,
+"pt": "operar equipamento para produção de material impresso e fotográfico",
+"en": "operating print and photographic production equipment",
+"code": "S8.5.6"
+},
+"http://data.europa.eu/esco/skill/S8.5.0": {
+"nivel": 3,
+"pt": "operar máquinas de fabrico de produtos",
+"en": "operating machinery for the manufacture of products",
+"code": "S8.5.0"
+},
+"http://data.europa.eu/esco/skill/S8.5.2": {
+"nivel": 3,
+"pt": "operar máquinas para a embalagem",
+"en": "operating packaging machinery",
+"code": "S8.5.2"
+},
+"http://data.europa.eu/esco/skill/S8.5.8": {
+"nivel": 3,
+"pt": "operar máquinas para cortar, retificar e alisar",
+"en": "operating cutting, grinding and smoothing machinery",
+"code": "S8.5.8"
+},
+"http://data.europa.eu/esco/skill/S8.5.5": {
+"nivel": 3,
+"pt": "operar máquinas para misturar e separar",
+"en": "operating mixing and separating machinery",
+"code": "S8.5.5"
+},
+"http://data.europa.eu/esco/skill/S8.5.7": {
+"nivel": 3,
+"pt": "operar equipamento de formação de metais, plásticos ou borracha",
+"en": "operating metal, plastic or rubber forming equipment",
+"code": "S8.5.7"
+},
+"http://data.europa.eu/esco/skill/S8.5.1": {
+"nivel": 3,
+"pt": "operar máquinas de pintura ou revestimento",
+"en": "operating painting or coating machinery",
+"code": "S8.5.1"
+},
+"http://data.europa.eu/esco/skill/S8.5.4": {
+"nivel": 3,
+"pt": "operar máquinas de processamento de produtos alimentares",
+"en": "operating food processing machinery",
+"code": "S8.5.4"
+},
+"http://data.europa.eu/esco/skill/S8.5.3": {
+"nivel": 3,
+"pt": "operar máquinas para o fabrico e tratamento de produtos têxteis, peles com pelo e couro",
+"en": "operating machinery for the manufacture and treatment of textiles, fur and leather products",
+"code": "S8.5.3"
+},
+"http://data.europa.eu/esco/skill/S5.2.1": {
+"nivel": 3,
+"pt": "instalar sistemas informáticos",
+"en": "setting up computer systems",
+"code": "S5.2.1"
+},
+"http://data.europa.eu/esco/skill/S5.2.2": {
+"nivel": 3,
+"pt": "proteger dispositivos de tic",
+"en": "protecting ict devices",
+"code": "S5.2.2"
+},
+"http://data.europa.eu/esco/skill/S5.2.3": {
+"nivel": 3,
+"pt": "resolver problemas informáticos",
+"en": "resolving computer problems",
+"code": "S5.2.3"
+},
+"http://data.europa.eu/esco/skill/S5.2.0": {
+"nivel": 3,
+"pt": "criar e proteger sistemas de computador",
+"en": "setting up and protecting computer systems",
+"code": "S5.2.0"
+},
+"http://data.europa.eu/esco/skill/S5.0.0": {
+"nivel": 3,
+"pt": "trabalhar com computadores",
+"en": "working with computers",
+"code": "S5.0.0"
+},
+"http://data.europa.eu/esco/skill/S5.7.0": {
+"nivel": 3,
+"pt": "utilizar ferramentas digitais para controlar máquinas",
+"en": "using digital tools to control machinery",
+"code": "S5.7.0"
+},
+"http://data.europa.eu/esco/skill/S5.1.0": {
+"nivel": 3,
+"pt": "programar sistemas de computador",
+"en": "programming computer systems",
+"code": "S5.1.0"
+},
+"http://data.europa.eu/esco/skill/S5.6.2": {
+"nivel": 3,
+"pt": "utilizar programas informáticos de tratamento, edição e apresentação de textos",
+"en": "using word processing, publishing and presentation software",
+"code": "S5.6.2"
+},
+"http://data.europa.eu/esco/skill/S5.6.0": {
+"nivel": 3,
+"pt": "utilizar ferramentas digitais para colaboração, criação de conteúdos e resolução de problemas",
+"en": "using digital tools for collaboration, content creation and problem solving",
+"code": "S5.6.0"
+},
+"http://data.europa.eu/esco/skill/S5.6.4": {
+"nivel": 3,
+"pt": "utilizar ferramentas digitais para tratamento de sons e imagens",
+"en": "using digital tools for processing sound and images",
+"code": "S5.6.4"
+},
+"http://data.europa.eu/esco/skill/S5.6.3": {
+"nivel": 3,
+"pt": "utilizar ferramentas de conceção e desenho assistidas por computador",
+"en": "using computer aided design and drawing tools",
+"code": "S5.6.3"
+},
+"http://data.europa.eu/esco/skill/S5.6.1": {
+"nivel": 3,
+"pt": "utilizar ferramentas digitais para colaboração e produtividade",
+"en": "using digital tools for collaboration and productivity",
+"code": "S5.6.1"
+},
+"http://data.europa.eu/esco/skill/S5.5.0": {
+"nivel": 3,
+"pt": "aceder a dados digitais e analisá-los",
+"en": "accessing and analysing digital data",
+"code": "S5.5.0"
+},
+"http://data.europa.eu/esco/skill/S5.5.2": {
+"nivel": 3,
+"pt": "gerir e analisar dados digitais",
+"en": "managing and analysing digital data",
+"code": "S5.5.2"
+},
+"http://data.europa.eu/esco/skill/S5.5.1": {
+"nivel": 3,
+"pt": "navegar, pesquisar e filtrar dados digitais",
+"en": "browsing, searching and filtering digital data",
+"code": "S5.5.1"
+},
+"http://data.europa.eu/esco/skill/S7.1.5": {
+"nivel": 3,
+"pt": "instalar coberturas",
+"en": "installing roofing",
+"code": "S7.1.5"
+},
+"http://data.europa.eu/esco/skill/S7.1.0": {
+"nivel": 3,
+"pt": "construir e reparar estruturas",
+"en": "building and repairing structures",
+"code": "S7.1.0"
+},
+"http://data.europa.eu/esco/skill/S7.1.7": {
+"nivel": 3,
+"pt": "instalar e montar elementos de construção",
+"en": "installing and assembling building fixtures",
+"code": "S7.1.7"
+},
+"http://data.europa.eu/esco/skill/S7.1.1": {
+"nivel": 3,
+"pt": "instalar materiais estruturais de alvenaria",
+"en": "installing structural masonry materials",
+"code": "S7.1.1"
+},
+"http://data.europa.eu/esco/skill/S7.1.3": {
+"nivel": 3,
+"pt": "instalar componentes estruturais de madeira",
+"en": "installing wooden structural components",
+"code": "S7.1.3"
+},
+"http://data.europa.eu/esco/skill/S7.1.6": {
+"nivel": 3,
+"pt": "fazer a junção de peças por meio de técnicas de soldadura ou de brasagem",
+"en": "joining parts using soldering, welding or brazing techniques",
+"code": "S7.1.6"
+},
+"http://data.europa.eu/esco/skill/S7.1.4": {
+"nivel": 3,
+"pt": "instalar componentes de betão",
+"en": "installing concrete components",
+"code": "S7.1.4"
+},
+"http://data.europa.eu/esco/skill/S7.1.8": {
+"nivel": 3,
+"pt": "instalar e montar equipamentos de movimentação e levantamento",
+"en": "installing and assembling rigging equipment",
+"code": "S7.1.8"
+},
+"http://data.europa.eu/esco/skill/S7.1.2": {
+"nivel": 3,
+"pt": "instalar componentes estruturais metálicos",
+"en": "installing metal structural components",
+"code": "S7.1.2"
+},
+"http://data.europa.eu/esco/skill/S7.3.2": {
+"nivel": 3,
+"pt": "aplicar revestimentos texturizados ou de alvenaria",
+"en": "appyling textured or masonry coatings",
+"code": "S7.3.2"
+},
+"http://data.europa.eu/esco/skill/S7.3.3": {
+"nivel": 3,
+"pt": "aplicar soluções ou revestimentos decorativos ou protetores",
+"en": "applying protective or decorative solutions or coatings",
+"code": "S7.3.3"
+},
+"http://data.europa.eu/esco/skill/S7.3.0": {
+"nivel": 3,
+"pt": "acabamento de interior ou exterior de estruturas",
+"en": "finishing interior or exterior of structures",
+"code": "S7.3.0"
+},
+"http://data.europa.eu/esco/skill/S7.3.1": {
+"nivel": 3,
+"pt": "aplicar materiais para enchimento de fendas em superfícies",
+"en": "applying material to fill gaps in surfaces",
+"code": "S7.3.1"
+},
+"http://data.europa.eu/esco/skill/S7.3.4": {
+"nivel": 3,
+"pt": "instalar revestimentos para pavimentos e paredes",
+"en": "installing floor and wall coverings",
+"code": "S7.3.4"
+},
+"http://data.europa.eu/esco/skill/S7.2.1": {
+"nivel": 3,
+"pt": "instalar equipamentos de aquecimento, ventilação e ar condicionado",
+"en": "installing heating, ventilation and air conditioning equipment",
+"code": "S7.2.1"
+},
+"http://data.europa.eu/esco/skill/S7.2.2": {
+"nivel": 3,
+"pt": "instalar equipamentos ou sistemas de canalização ou tubagem",
+"en": "installing plumbing or piping equipment or systems",
+"code": "S7.2.2"
+},
+"http://data.europa.eu/esco/skill/S7.2.3": {
+"nivel": 3,
+"pt": "instalar materiais de isolamento",
+"en": "installing insulation materials",
+"code": "S7.2.3"
+},
+"http://data.europa.eu/esco/skill/S7.2.0": {
+"nivel": 3,
+"pt": "instalar infraestruturas interiores e exteriores",
+"en": "installing interior or exterior infrastructure",
+"code": "S7.2.0"
+},
+"http://data.europa.eu/esco/skill/S7.0.0": {
+"nivel": 3,
+"pt": "trabalhos de construção",
+"en": "constructing",
+"code": "S7.0.0"
+},
+"http://data.europa.eu/esco/skill/S1.4.2": {
+"nivel": 3,
+"pt": "apresentar informação de investigação ou técnica",
+"en": "presenting research or technical information",
+"code": "S1.4.2"
+},
+"http://data.europa.eu/esco/skill/S1.4.0": {
+"nivel": 3,
+"pt": "apresentar informação",
+"en": "presenting information",
+"code": "S1.4.0"
+},
+"http://data.europa.eu/esco/skill/S1.4.3": {
+"nivel": 3,
+"pt": "apresentar informação em processos judiciais",
+"en": "presenting information in legal proceedings",
+"code": "S1.4.3"
+},
+"http://data.europa.eu/esco/skill/S1.4.1": {
+"nivel": 3,
+"pt": "apresentar informações gerais",
+"en": "presenting general information",
+"code": "S1.4.1"
+},
+"http://data.europa.eu/esco/skill/S1.6.1": {
+"nivel": 3,
+"pt": "vender produtos ou serviços",
+"en": "selling products or services",
+"code": "S1.6.1"
+},
+"http://data.europa.eu/esco/skill/S1.6.2": {
+"nivel": 3,
+"pt": "promover produtos, serviços ou programas",
+"en": "promoting products, services, or programs",
+"code": "S1.6.2"
+},
+"http://data.europa.eu/esco/skill/S1.6.0": {
+"nivel": 3,
+"pt": "promover, vender e adquirir",
+"en": "promoting, selling and purchasing",
+"code": "S1.6.0"
+},
+"http://data.europa.eu/esco/skill/S1.6.3": {
+"nivel": 3,
+"pt": "comprar produtos ou serviços",
+"en": "purchasing goods or services",
+"code": "S1.6.3"
+},
+"http://data.europa.eu/esco/skill/S1.12.3": {
+"nivel": 3,
+"pt": "criar desenhos ou manifestações artísticos",
+"en": "creating artistic designs or performances",
+"code": "S1.12.3"
+},
+"http://data.europa.eu/esco/skill/S1.12.1": {
+"nivel": 3,
+"pt": "criar exposições de artigos e decorações",
+"en": "creating visual displays and decorations",
+"code": "S1.12.1"
+},
+"http://data.europa.eu/esco/skill/S1.12.2": {
+"nivel": 3,
+"pt": "desenvolver materiais instrutivos ou promocionais",
+"en": "developing instructive or promotional materials",
+"code": "S1.12.2"
+},
+"http://data.europa.eu/esco/skill/S1.12.0": {
+"nivel": 3,
+"pt": "criar materiais artísticos, visuais ou instrutivos",
+"en": "creating artistic, visual or instructive materials",
+"code": "S1.12.0"
+},
+"http://data.europa.eu/esco/skill/S1.5.0": {
+"nivel": 3,
+"pt": "fornecer aconselhamento e consultoria",
+"en": "advising and consulting",
+"code": "S1.5.0"
+},
+"http://data.europa.eu/esco/skill/S1.5.5": {
+"nivel": 3,
+"pt": "prestar aconselhamento sobre questões ambientais",
+"en": "advising on environmental issues",
+"code": "S1.5.5"
+},
+"http://data.europa.eu/esco/skill/S1.5.9": {
+"nivel": 3,
+"pt": "prestar aconselhamento sobre questões de saúde e segurança no trabalho",
+"en": "advising on workplace health and safety issues",
+"code": "S1.5.9"
+},
+"http://data.europa.eu/esco/skill/S1.5.2": {
+"nivel": 3,
+"pt": "prestar aconselhamento financeiro",
+"en": "providing financial advice",
+"code": "S1.5.2"
+},
+"http://data.europa.eu/esco/skill/S1.5.8": {
+"nivel": 3,
+"pt": "prestar aconselhamento sobre assuntos de formação académica ou profissional",
+"en": "advising on educational or vocational matters",
+"code": "S1.5.8"
+},
+"http://data.europa.eu/esco/skill/S1.5.1": {
+"nivel": 3,
+"pt": "prestar aconselhamento sobre assuntos jurídicos, regulamentares ou processuais",
+"en": "advising on legal, regulatory or procedural matters",
+"code": "S1.5.1"
+},
+"http://data.europa.eu/esco/skill/S1.5.4": {
+"nivel": 3,
+"pt": "prestar aconselhamento médico",
+"en": "providing medical advice",
+"code": "S1.5.4"
+},
+"http://data.europa.eu/esco/skill/S1.5.7": {
+"nivel": 3,
+"pt": "prestar aconselhamento sobre assuntos comerciais ou operacionais",
+"en": "advising on business or operational matters",
+"code": "S1.5.7"
+},
+"http://data.europa.eu/esco/skill/S1.5.6": {
+"nivel": 3,
+"pt": "prestar aconselhamento sobre conceção ou utilização de tecnologias",
+"en": "advising on design or use of technologies",
+"code": "S1.5.6"
+},
+"http://data.europa.eu/esco/skill/S1.8.1": {
+"nivel": 3,
+"pt": "trabalhar em equipa",
+"en": "working in teams",
+"code": "S1.8.1"
+},
+"http://data.europa.eu/esco/skill/S1.8.5": {
+"nivel": 3,
+"pt": "seguir instruções e procedimentos",
+"en": "following instructions and procedures",
+"code": "S1.8.5"
+},
+"http://data.europa.eu/esco/skill/S1.8.0": {
+"nivel": 3,
+"pt": "trabalhar com outros",
+"en": "working with others",
+"code": "S1.8.0"
+},
+"http://data.europa.eu/esco/skill/S1.8.2": {
+"nivel": 3,
+"pt": "dar instruções",
+"en": "giving instructions",
+"code": "S1.8.2"
+},
+"http://data.europa.eu/esco/skill/S1.8.6": {
+"nivel": 3,
+"pt": "dar assistência e apoio aos colegas de trabalho",
+"en": "assisting and supporting co-workers",
+"code": "S1.8.6"
+},
+"http://data.europa.eu/esco/skill/S1.8.3": {
+"nivel": 3,
+"pt": "dar feedback",
+"en": "giving feedback",
+"code": "S1.8.3"
+},
+"http://data.europa.eu/esco/skill/S1.8.4": {
+"nivel": 3,
+"pt": "aceitar feedback",
+"en": "accepting feedback",
+"code": "S1.8.4"
+},
+"http://data.europa.eu/esco/skill/S1.13.0": {
+"nivel": 3,
+"pt": "redigir e compor",
+"en": "writing and composing",
+"code": "S1.13.0"
+},
+"http://data.europa.eu/esco/skill/S1.13.1": {
+"nivel": 3,
+"pt": "compor música",
+"en": "composing music",
+"code": "S1.13.1"
+},
+"http://data.europa.eu/esco/skill/S1.13.2": {
+"nivel": 3,
+"pt": "escrever textos artísticos e criativos",
+"en": "artistic and creative writing",
+"code": "S1.13.2"
+},
+"http://data.europa.eu/esco/skill/S1.13.3": {
+"nivel": 3,
+"pt": "escrever textos técnicos ou académicos",
+"en": "technical or academic writing",
+"code": "S1.13.3"
+},
+"http://data.europa.eu/esco/skill/S1.0.0": {
+"nivel": 3,
+"pt": "comunicação, colaboração e criatividade",
+"en": "communication, collaboration and creativity",
+"code": "S1.0.0"
+},
+"http://data.europa.eu/esco/skill/S1.11.5": {
+"nivel": 3,
+"pt": "conceber materiais, sistemas ou produtos industriais",
+"en": "designing industrial materials, systems or products",
+"code": "S1.11.5"
+},
+"http://data.europa.eu/esco/skill/S1.11.0": {
+"nivel": 3,
+"pt": "conceber sistemas e produtos",
+"en": "designing systems and products",
+"code": "S1.11.0"
+},
+"http://data.europa.eu/esco/skill/S1.11.1": {
+"nivel": 3,
+"pt": "conceber sistemas ou aplicações tic",
+"en": "designing ict systems or applications",
+"code": "S1.11.1"
+},
+"http://data.europa.eu/esco/skill/S1.11.2": {
+"nivel": 3,
+"pt": "conceber sistemas ou equipamento elétricos e eletrónicos",
+"en": "designing electrical or electronic systems or equipment",
+"code": "S1.11.2"
+},
+"http://data.europa.eu/esco/skill/S1.11.3": {
+"nivel": 3,
+"pt": "desenvolver receitas ou menus",
+"en": "developing recipes or menus",
+"code": "S1.11.3"
+},
+"http://data.europa.eu/esco/skill/S1.11.4": {
+"nivel": 3,
+"pt": "conceber estruturas ou instalações",
+"en": "designing structures or facilities",
+"code": "S1.11.4"
+},
+"http://data.europa.eu/esco/skill/S1.14.0": {
+"nivel": 3,
+"pt": "representar e entreter",
+"en": "performing and entertaining",
+"code": "S1.14.0"
+},
+"http://data.europa.eu/esco/skill/S1.14.3": {
+"nivel": 3,
+"pt": "conduzir atividades relacionadas com jogos",
+"en": "conducting gaming activities",
+"code": "S1.14.3"
+},
+"http://data.europa.eu/esco/skill/S1.14.1": {
+"nivel": 3,
+"pt": "praticar desportos",
+"en": "practising sports",
+"code": "S1.14.1"
+},
+"http://data.europa.eu/esco/skill/S1.14.2": {
+"nivel": 3,
+"pt": "desempenhar atividades artísticas ou culturais",
+"en": "performing artistic or cultural activities",
+"code": "S1.14.2"
+},
+"http://data.europa.eu/esco/skill/S1.7.3": {
+"nivel": 3,
+"pt": "ouvir e fazer perguntas",
+"en": "listening and asking questions",
+"code": "S1.7.3"
+},
+"http://data.europa.eu/esco/skill/S1.7.2": {
+"nivel": 3,
+"pt": "colaborar com outros para identificar necessidades",
+"en": "engaging with others to identify needs",
+"code": "S1.7.2"
+},
+"http://data.europa.eu/esco/skill/S1.7.0": {
+"nivel": 3,
+"pt": "obter informações verbalmente",
+"en": "obtaining information verbally",
+"code": "S1.7.0"
+},
+"http://data.europa.eu/esco/skill/S1.7.1": {
+"nivel": 3,
+"pt": "fazer entrevistas",
+"en": "interviewing",
+"code": "S1.7.1"
+},
+"http://data.europa.eu/esco/skill/S1.1.2": {
+"nivel": 3,
+"pt": "fazer mediação e resolução de litígios",
+"en": "mediating and resolving disputes",
+"code": "S1.1.2"
+},
+"http://data.europa.eu/esco/skill/S1.1.3": {
+"nivel": 3,
+"pt": "responder a queixas",
+"en": "responding to complaints",
+"code": "S1.1.3"
+},
+"http://data.europa.eu/esco/skill/S1.1.0": {
+"nivel": 3,
+"pt": "negociar",
+"en": "negotiating",
+"code": "S1.1.0"
+},
+"http://data.europa.eu/esco/skill/S1.1.1": {
+"nivel": 3,
+"pt": "negociar e gerir contratos e acordos",
+"en": "negotiating and managing contracts and agreements",
+"code": "S1.1.1"
+},
+"http://data.europa.eu/esco/skill/S1.3.4": {
+"nivel": 3,
+"pt": "dar formação em tópicos de saúde ou médicos",
+"en": "training on health or medical topics",
+"code": "S1.3.4"
+},
+"http://data.europa.eu/esco/skill/S1.3.5": {
+"nivel": 3,
+"pt": "fazer acompanhamento e tutoria",
+"en": "coaching and mentoring",
+"code": "S1.3.5"
+},
+"http://data.europa.eu/esco/skill/S1.3.0": {
+"nivel": 3,
+"pt": "ensinar e dar formação",
+"en": "teaching and training",
+"code": "S1.3.0"
+},
+"http://data.europa.eu/esco/skill/S1.3.2": {
+"nivel": 3,
+"pt": "ensinar procedimentos de segurança",
+"en": "teaching safety procedures",
+"code": "S1.3.2"
+},
+"http://data.europa.eu/esco/skill/S1.3.1": {
+"nivel": 3,
+"pt": "ensinar matérias académicas ou de ensino profissional",
+"en": "teaching academic or vocational subjects",
+"code": "S1.3.1"
+},
+"http://data.europa.eu/esco/skill/S1.3.3": {
+"nivel": 3,
+"pt": "dar formação em procedimentos operacionais",
+"en": "training on operational procedures",
+"code": "S1.3.3"
+},
+"http://data.europa.eu/esco/skill/S1.15.1": {
+"nivel": 3,
+"pt": "utilizar línguas estrangeiras",
+"en": "using foreign languages",
+"code": "S1.15.1"
+},
+"http://data.europa.eu/esco/skill/S1.15.2": {
+"nivel": 3,
+"pt": "traduzir e interpretar",
+"en": "translating and interpreting",
+"code": "S1.15.2"
+},
+"http://data.europa.eu/esco/skill/S1.15.0": {
+"nivel": 3,
+"pt": "utilizar mais de uma língua",
+"en": "using more than one language",
+"code": "S1.15.0"
+},
+"http://data.europa.eu/esco/skill/S1.2.3": {
+"nivel": 3,
+"pt": "desenvolver relações ou redes profissionais",
+"en": "developing professional relationships or networks",
+"code": "S1.2.3"
+},
+"http://data.europa.eu/esco/skill/S1.2.0": {
+"nivel": 3,
+"pt": "manter contactos e criar redes",
+"en": "liaising and networking",
+"code": "S1.2.0"
+},
+"http://data.europa.eu/esco/skill/S1.2.4": {
+"nivel": 3,
+"pt": "defender as necessidades individuais ou da comunidade",
+"en": "advocating for individual or community needs",
+"code": "S1.2.4"
+},
+"http://data.europa.eu/esco/skill/S1.2.1": {
+"nivel": 3,
+"pt": "coordenar atividades com outros",
+"en": "coordinating activities with others",
+"code": "S1.2.1"
+},
+"http://data.europa.eu/esco/skill/S1.9.1": {
+"nivel": 3,
+"pt": "desenvolver soluções",
+"en": "developing solutions",
+"code": "S1.9.1"
+},
+"http://data.europa.eu/esco/skill/S1.9.0": {
+"nivel": 3,
+"pt": "resolver problemas",
+"en": "solving problems",
+"code": "S1.9.0"
+},
+"http://data.europa.eu/esco/skill/S1.9.2": {
+"nivel": 3,
+"pt": "implementar novos procedimentos ou processos",
+"en": "implementing new procedures or processes",
+"code": "S1.9.2"
+},
+"http://data.europa.eu/esco/skill/S6.13.0": {
+"nivel": 3,
+"pt": "manusear e eliminar resíduos e materiais perigosos",
+"en": "handling and disposing of waste and hazardous materials",
+"code": "S6.13.0"
+},
+"http://data.europa.eu/esco/skill/S6.13.2": {
+"nivel": 3,
+"pt": "eliminar resíduos ou detritos não perigosos",
+"en": "disposing of non-hazardous waste or debris",
+"code": "S6.13.2"
+},
+"http://data.europa.eu/esco/skill/S6.13.1": {
+"nivel": 3,
+"pt": "manusear e eliminar materiais perigosos",
+"en": "handling and disposing of hazardous materials",
+"code": "S6.13.1"
+},
+"http://data.europa.eu/esco/skill/S6.7.0": {
+"nivel": 3,
+"pt": "usar ferramentas manuais",
+"en": "using hand tools",
+"code": "S6.7.0"
+},
+"http://data.europa.eu/esco/skill/S6.7.3": {
+"nivel": 3,
+"pt": "alisar superfícies de objetos ou equipamento",
+"en": "smoothing surfaces of objects or equipment",
+"code": "S6.7.3"
+},
+"http://data.europa.eu/esco/skill/S6.7.4": {
+"nivel": 3,
+"pt": "utilizar ferramentas manuais de precisão",
+"en": "using precision hand tools",
+"code": "S6.7.4"
+},
+"http://data.europa.eu/esco/skill/S6.7.2": {
+"nivel": 3,
+"pt": "moldar materiais para criar produtos",
+"en": "shaping materials to create products",
+"code": "S6.7.2"
+},
+"http://data.europa.eu/esco/skill/S6.7.5": {
+"nivel": 3,
+"pt": "martelar, pregar pregos e rebitar",
+"en": "hammering, nailing and riveting",
+"code": "S6.7.5"
+},
+"http://data.europa.eu/esco/skill/S6.7.1": {
+"nivel": 3,
+"pt": "cortar materiais e fazer furos",
+"en": "cutting materials and drilling holes",
+"code": "S6.7.1"
+},
+"http://data.europa.eu/esco/skill/S6.8.1": {
+"nivel": 3,
+"pt": "posicionar ferramentas ou equipamento",
+"en": "positioning tools or equipment",
+"code": "S6.8.1"
+},
+"http://data.europa.eu/esco/skill/S6.8.0": {
+"nivel": 3,
+"pt": "posicionar materiais, ferramentas ou equipamentos",
+"en": "positioning materials, tools or equipment",
+"code": "S6.8.0"
+},
+"http://data.europa.eu/esco/skill/S6.8.2": {
+"nivel": 3,
+"pt": "posicionar peças ou materiais",
+"en": "positioning workpieces or materials",
+"code": "S6.8.2"
+},
+"http://data.europa.eu/esco/skill/S6.9.2": {
+"nivel": 3,
+"pt": "tratar de animais aquáticos e criar animais aquáticos",
+"en": "tending and breeding aquatic animals",
+"code": "S6.9.2"
+},
+"http://data.europa.eu/esco/skill/S6.9.6": {
+"nivel": 3,
+"pt": "treinar animais",
+"en": "training animals",
+"code": "S6.9.6"
+},
+"http://data.europa.eu/esco/skill/S6.9.0": {
+"nivel": 3,
+"pt": "manusear animais",
+"en": "handling animals",
+"code": "S6.9.0"
+},
+"http://data.europa.eu/esco/skill/S6.9.7": {
+"nivel": 3,
+"pt": "fornecer terapias ou tratamento veterinário para animais",
+"en": "providing therapy or veterinary treatment for animals",
+"code": "S6.9.7"
+},
+"http://data.europa.eu/esco/skill/S6.9.3": {
+"nivel": 3,
+"pt": "transportar e guardar animais",
+"en": "moving and herding animals",
+"code": "S6.9.3"
+},
+"http://data.europa.eu/esco/skill/S6.9.1": {
+"nivel": 3,
+"pt": "tratar de animais e criar animais",
+"en": "tending and breeding animals",
+"code": "S6.9.1"
+},
+"http://data.europa.eu/esco/skill/S6.9.4": {
+"nivel": 3,
+"pt": "caçar, capturar e abater animais",
+"en": "hunting, trapping and slaughtering animals",
+"code": "S6.9.4"
+},
+"http://data.europa.eu/esco/skill/S6.9.5": {
+"nivel": 3,
+"pt": "alimentar animar e cuidar de animais",
+"en": "feeding and grooming animals",
+"code": "S6.9.5"
+},
+"http://data.europa.eu/esco/skill/S6.12.0": {
+"nivel": 3,
+"pt": "lavar e cuidar de têxteis e vestuário",
+"en": "washing and maintaining textiles and clothing",
+"code": "S6.12.0"
+},
+"http://data.europa.eu/esco/skill/S6.3.1": {
+"nivel": 3,
+"pt": "preparar misturas ou soluções",
+"en": "preparing mixtures or solutions",
+"code": "S6.3.1"
+},
+"http://data.europa.eu/esco/skill/S6.3.0": {
+"nivel": 3,
+"pt": "transformar e misturar materiais",
+"en": "transforming and blending materials",
+"code": "S6.3.0"
+},
+"http://data.europa.eu/esco/skill/S6.3.3": {
+"nivel": 3,
+"pt": "preparar materiais industriais para processamento ou utilização",
+"en": "preparing industrial materials for processing or use",
+"code": "S6.3.3"
+},
+"http://data.europa.eu/esco/skill/S6.3.6": {
+"nivel": 3,
+"pt": "recolher ou preparar amostras ou materiais para ensaio",
+"en": "collecting and preparing specimens or materials for testing",
+"code": "S6.3.6"
+},
+"http://data.europa.eu/esco/skill/S6.11.3": {
+"nivel": 3,
+"pt": "limpar espaços exteriores",
+"en": "cleaning outdoor spaces",
+"code": "S6.11.3"
+},
+"http://data.europa.eu/esco/skill/S6.11.1": {
+"nivel": 3,
+"pt": "limpar ferramentas, equipamentos, peças e veículos",
+"en": "cleaning tools, equipment, workpieces and vehicles",
+"code": "S6.11.1"
+},
+"http://data.europa.eu/esco/skill/S6.11.0": {
+"nivel": 3,
+"pt": "limpar",
+"en": "cleaning",
+"code": "S6.11.0"
+},
+"http://data.europa.eu/esco/skill/S6.11.2": {
+"nivel": 3,
+"pt": "limpar o interior ou exterior de edifícios",
+"en": "cleaning interior and exterior of buildings",
+"code": "S6.11.2"
+},
+"http://data.europa.eu/esco/skill/S6.0.0": {
+"nivel": 3,
+"pt": "manusear e movimentar",
+"en": "handling and moving",
+"code": "S6.0.0"
+},
+"http://data.europa.eu/esco/skill/S6.5.3": {
+"nivel": 3,
+"pt": "montar produtos elétricos e eletrónicos",
+"en": "assembling electrical and electronic products",
+"code": "S6.5.3"
+},
+"http://data.europa.eu/esco/skill/S6.5.8": {
+"nivel": 3,
+"pt": "fabricar produtos do tabaco",
+"en": "fabricating tobacco products",
+"code": "S6.5.8"
+},
+"http://data.europa.eu/esco/skill/S6.5.0": {
+"nivel": 3,
+"pt": "montar e fabricar produtos",
+"en": "assembling and fabricating products",
+"code": "S6.5.0"
+},
+"http://data.europa.eu/esco/skill/S6.5.5": {
+"nivel": 3,
+"pt": "montar móveis",
+"en": "assembling furniture",
+"code": "S6.5.5"
+},
+"http://data.europa.eu/esco/skill/S6.5.7": {
+"nivel": 3,
+"pt": "fabricar produtos alimentares e afins",
+"en": "fabricating food and related products",
+"code": "S6.5.7"
+},
+"http://data.europa.eu/esco/skill/S6.5.6": {
+"nivel": 3,
+"pt": "fabricar vestuário e produtos têxteis",
+"en": "fabricating garments and textile products",
+"code": "S6.5.6"
+},
+"http://data.europa.eu/esco/skill/S6.5.4": {
+"nivel": 3,
+"pt": "montar produtos mecânicos",
+"en": "assembling mechanical products",
+"code": "S6.5.4"
+},
+"http://data.europa.eu/esco/skill/S6.5.1": {
+"nivel": 3,
+"pt": "fabricar instrumentos de precisão ou joalharia",
+"en": "fabricating precision instruments or jewellery",
+"code": "S6.5.1"
+},
+"http://data.europa.eu/esco/skill/S6.5.2": {
+"nivel": 3,
+"pt": "fabricar dispositivos médicos e prostéticos",
+"en": "fabricating medical and prosthetic devices",
+"code": "S6.5.2"
+},
+"http://data.europa.eu/esco/skill/S6.6.0": {
+"nivel": 3,
+"pt": "fabricar moldes, moldes de fundição, modelos e padrões",
+"en": "making moulds, casts, models and patterns",
+"code": "S6.6.0"
+},
+"http://data.europa.eu/esco/skill/S6.6.3": {
+"nivel": 3,
+"pt": "fazer modelos",
+"en": "making models",
+"code": "S6.6.3"
+},
+"http://data.europa.eu/esco/skill/S6.6.1": {
+"nivel": 3,
+"pt": "fazer moldes e moldes de fundição para produção",
+"en": "making production moulds and casts",
+"code": "S6.6.1"
+},
+"http://data.europa.eu/esco/skill/S6.6.2": {
+"nivel": 3,
+"pt": "fazer padrões e modelos",
+"en": "making patterns and templates",
+"code": "S6.6.2"
+},
+"http://data.europa.eu/esco/skill/S6.2.4": {
+"nivel": 3,
+"pt": "subir",
+"en": "climbing",
+"code": "S6.2.4"
+},
+"http://data.europa.eu/esco/skill/S6.2.2": {
+"nivel": 3,
+"pt": "movimentar ou levantar materiais, equipamento ou produtos",
+"en": "moving or lifting materials, equipment, or supplies",
+"code": "S6.2.2"
+},
+"http://data.europa.eu/esco/skill/S6.2.3": {
+"nivel": 3,
+"pt": "armazenar produtos ou materiais",
+"en": "storing goods and materials",
+"code": "S6.2.3"
+},
+"http://data.europa.eu/esco/skill/S6.2.0": {
+"nivel": 3,
+"pt": "movimentar e elevar",
+"en": "moving and lifting",
+"code": "S6.2.0"
+},
+"http://data.europa.eu/esco/skill/S6.2.1": {
+"nivel": 3,
+"pt": "carregar e descarregar mercadorias e materiais",
+"en": "loading and unloading goods and, materials",
+"code": "S6.2.1"
+},
+"http://data.europa.eu/esco/skill/S6.1.0": {
+"nivel": 3,
+"pt": "triar e embalar produtos e materiais",
+"en": "sorting and packaging goods and materials",
+"code": "S6.1.0"
+},
+"http://data.europa.eu/esco/skill/S6.1.2": {
+"nivel": 3,
+"pt": "marcar materiais ou objetos para a sua identificação",
+"en": "marking materials or objects for identification",
+"code": "S6.1.2"
+},
+"http://data.europa.eu/esco/skill/S6.1.1": {
+"nivel": 3,
+"pt": "triar materiais ou produtos",
+"en": "sorting materials or products",
+"code": "S6.1.1"
+},
+"http://data.europa.eu/esco/skill/S6.1.3": {
+"nivel": 3,
+"pt": "embalar objetos",
+"en": "packaging objects",
+"code": "S6.1.3"
+},
+"http://data.europa.eu/esco/skill/S6.4.0": {
+"nivel": 3,
+"pt": "tratar de plantas e culturas",
+"en": "tending plants and crops",
+"code": "S6.4.0"
+},
+"http://data.europa.eu/esco/skill/S6.4.1": {
+"nivel": 3,
+"pt": "cultivar a terra e culturas",
+"en": "cultivating land and crops",
+"code": "S6.4.1"
+},
+"http://data.europa.eu/esco/skill/S6.4.2": {
+"nivel": 3,
+"pt": "plantar culturas, culturas arvenses ou outras plantas",
+"en": "planting crops, trees, or other plants",
+"code": "S6.4.2"
+},
+"http://data.europa.eu/esco/skill/S6.4.3": {
+"nivel": 3,
+"pt": "podar, cortar e colher culturas, culturas arvenses e outras plantas",
+"en": "pruning, cutting and harvesting, trees crops and other plants",
+"code": "S6.4.3"
+},
+"http://data.europa.eu/esco/skill/S3.1.1": {
+"nivel": 3,
+"pt": "prestar aconselhamento sobre questões pessoais, familiares ou sociais",
+"en": "counselling on personal, family or social issues",
+"code": "S3.1.1"
+},
+"http://data.europa.eu/esco/skill/S3.1.0": {
+"nivel": 3,
+"pt": "prestar consultoria",
+"en": "counselling",
+"code": "S3.1.0"
+},
+"http://data.europa.eu/esco/skill/S3.1.2": {
+"nivel": 3,
+"pt": "dar apoio à resolução de problemas",
+"en": "providing support to resolve problems",
+"code": "S3.1.2"
+},
+"http://data.europa.eu/esco/skill/S3.1.3": {
+"nivel": 3,
+"pt": "dar assistência a pessoas no acesso a serviços",
+"en": "assisting people to access services",
+"code": "S3.1.3"
+},
+"http://data.europa.eu/esco/skill/S3.0.0": {
+"nivel": 3,
+"pt": "prestar assistência e cuidados",
+"en": "assisting and caring",
+"code": "S3.0.0"
+},
+"http://data.europa.eu/esco/skill/S3.3.1": {
+"nivel": 3,
+"pt": "garantir a conformidade com procedimentos de saúde e segurança",
+"en": "complying with health and safety procedures",
+"code": "S3.3.1"
+},
+"http://data.europa.eu/esco/skill/S3.3.2": {
+"nivel": 3,
+"pt": "garantir a conformidade com as leis e normas de proteção ambiental",
+"en": "complying with environmental protection laws and standards",
+"code": "S3.3.2"
+},
+"http://data.europa.eu/esco/skill/S3.3.4": {
+"nivel": 3,
+"pt": "proceder à verificação de identidade e documentos",
+"en": "verifying identities and documentation",
+"code": "S3.3.4"
+},
+"http://data.europa.eu/esco/skill/S3.3.6": {
+"nivel": 3,
+"pt": "proteger a privacidade e os dados pessoais",
+"en": "protecting privacy and personal data",
+"code": "S3.3.6"
+},
+"http://data.europa.eu/esco/skill/S3.3.0": {
+"nivel": 3,
+"pt": "proteger e fazer aplicar as regrar",
+"en": "protecting and enforcing",
+"code": "S3.3.0"
+},
+"http://data.europa.eu/esco/skill/S3.3.3": {
+"nivel": 3,
+"pt": "garantir a conformidade com as diretrizes jurídicas e organizacionais",
+"en": "complying with legal and organisational guidelines",
+"code": "S3.3.3"
+},
+"http://data.europa.eu/esco/skill/S3.3.5": {
+"nivel": 3,
+"pt": "manter a fazer aplicar a segurança física",
+"en": "maintaining and enforcing physical security",
+"code": "S3.3.5"
+},
+"http://data.europa.eu/esco/skill/S3.5.0": {
+"nivel": 3,
+"pt": "preparar e servir alimentos e bebidas",
+"en": "preparing and serving food and drinks",
+"code": "S3.5.0"
+},
+"http://data.europa.eu/esco/skill/S3.5.2": {
+"nivel": 3,
+"pt": "servir alimentos e bebidas",
+"en": "serving food and drinks",
+"code": "S3.5.2"
+},
+"http://data.europa.eu/esco/skill/S3.5.1": {
+"nivel": 3,
+"pt": "preparar alimentos e bebidas",
+"en": "preparing food and drinks",
+"code": "S3.5.1"
+},
+"http://data.europa.eu/esco/skill/S3.2.2": {
+"nivel": 3,
+"pt": "realizar procedimentos cirúrgicos",
+"en": "performing surgical procedures",
+"code": "S3.2.2"
+},
+"http://data.europa.eu/esco/skill/S3.2.1": {
+"nivel": 3,
+"pt": "fornecer cuidados médicos, dentários e de enfermagem",
+"en": "providing medical, dental and nursing care",
+"code": "S3.2.1"
+},
+"http://data.europa.eu/esco/skill/S3.2.5": {
+"nivel": 3,
+"pt": "prescrever e receitar exames, tratamentos ou dispositivos médicos",
+"en": "prescribing and ordering medical tests, treatments or devices",
+"code": "S3.2.5"
+},
+"http://data.europa.eu/esco/skill/S3.2.4": {
+"nivel": 3,
+"pt": "fornecer terapias psicológicas e ocupacionais",
+"en": "providing psychological and occupational therapies",
+"code": "S3.2.4"
+},
+"http://data.europa.eu/esco/skill/S3.2.3": {
+"nivel": 3,
+"pt": "fornecer fisioterapias",
+"en": "providing physical therapies",
+"code": "S3.2.3"
+},
+"http://data.europa.eu/esco/skill/S3.2.0": {
+"nivel": 3,
+"pt": "prestar cuidados de saúde ou tratamentos médicos",
+"en": "providing health care or medical treatments",
+"code": "S3.2.0"
+},
+"http://data.europa.eu/esco/skill/S3.2.6": {
+"nivel": 3,
+"pt": "equipar dispositivos de assistência",
+"en": "fitting assistive devices",
+"code": "S3.2.6"
+},
+"http://data.europa.eu/esco/skill/S3.4.4": {
+"nivel": 3,
+"pt": "prestar assistência geral a pessoas",
+"en": "providing general assistance to people",
+"code": "S3.4.4"
+},
+"http://data.europa.eu/esco/skill/S3.4.0": {
+"nivel": 3,
+"pt": "prestar informações e apoio ao público e a clientes",
+"en": "providing information and support to the public and clients",
+"code": "S3.4.0"
+},
+"http://data.europa.eu/esco/skill/S3.4.1": {
+"nivel": 3,
+"pt": "prestar informações ao público e a clientes",
+"en": "providing information to the public and clients",
+"code": "S3.4.1"
+},
+"http://data.europa.eu/esco/skill/S3.4.3": {
+"nivel": 3,
+"pt": "dar assistência a pessoas nas formalidades administrativas",
+"en": "assisting people with paperwork",
+"code": "S3.4.3"
+},
+"http://data.europa.eu/esco/skill/S3.4.2": {
+"nivel": 3,
+"pt": "acompanhar pessoas",
+"en": "accompanying people",
+"code": "S3.4.2"
+},
+"http://data.europa.eu/esco/skill/S3.6.0": {
+"nivel": 3,
+"pt": "prestar cuidados pessoais",
+"en": "providing personal care",
+"code": "S3.6.0"
+},
+"http://data.europa.eu/esco/skill/S3.6.3": {
+"nivel": 3,
+"pt": "tratar de crianças",
+"en": "caring for children",
+"code": "S3.6.3"
+},
+"http://data.europa.eu/esco/skill/S3.6.2": {
+"nivel": 3,
+"pt": "dar assistência nas necessidades pessoais",
+"en": "assisting with personal needs",
+"code": "S3.6.2"
+},
+"http://data.europa.eu/esco/skill/S3.6.1": {
+"nivel": 3,
+"pt": "dar assistência a pessoas na mobilidade",
+"en": "assisting people with mobility",
+"code": "S3.6.1"
+},
+"http://data.europa.eu/esco/skill/S3.6.4": {
+"nivel": 3,
+"pt": "prestar serviços de cabeleireiro e de tratamentos de beleza",
+"en": "styling hair and providing beauty treatments",
+"code": "S3.6.4"
+},
+"http://data.europa.eu/esco/skill/91abe492-18be-4cce-93c7-0dca07072363": {
+"nivel": null,
+"pt": "cumprir prazos",
+"en": "meet deadlines",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "meet deadlines",
+"tipo": "Skill"
+},
+"http://data.europa.eu/esco/skill/194c05ed-253c-485a-8bf0-0c8de1aaafda": {
+"nivel": null,
+"pt": "seguir um horário de trabalho",
+"en": "follow work schedule",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "follow work schedule",
+"tipo": "Skill"
+},
+"http://data.europa.eu/esco/skill/75d8e5d9-bef3-418b-9011-01bff9f27207": {
+"nivel": null,
+"pt": "assumir papel de liderança",
+"en": "lead others",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "leading others",
+"tipo": "Skill",
+"versao": "atual"
+},
+"http://data.europa.eu/esco/skill/5cd1930c-278d-4929-b413-27352f5b3687": {
+"nivel": null,
+"pt": "funcionar capazmente em situações de incerteza",
+"en": "deal with uncertainty",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "cope with uncertainty",
+"tipo": "Skill",
+"versao": "atual"
+},
+"http://data.europa.eu/esco/skill/15d76317-c71a-4fa2-aadc-2ecc34e627b7": {
+"nivel": null,
+"pt": "comunicação",
+"en": "communication",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "communicating",
+"tipo": "Skill",
+"versao": "atual"
+},
+"http://data.europa.eu/esco/skill/732cb4dd-af91-4c88-9a9f-5fc62144e500": {
+"nivel": null,
+"pt": "fornecer informações",
+"en": "provide information",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "provide information",
+"tipo": "Skill"
+},
+"http://data.europa.eu/esco/skill/699e7c26-6502-4e78-a823-3656ff5a5b8b": {
+"nivel": null,
+"pt": "dar instruções",
+"en": "instruct others",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "instruct others",
+"tipo": "Skill"
+},
+"http://data.europa.eu/esco/skill/d9013e0e-e937-43d5-ab71-0e917ee882b8": {
+"nivel": null,
+"pt": "fazer gestão do tempo",
+"en": "manage time",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "manage time",
+"tipo": "Skill"
+},
+"http://data.europa.eu/esco/skill/7a93e22f-54d8-4bf0-9213-d711f6601b49": {
+"nivel": null,
+"pt": "trabalhar eficazmente",
+"en": "work efficiently",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "working efficiently",
+"tipo": "Skill",
+"versao": "atual"
+},
+"http://data.europa.eu/esco/skill/77b636e8-fab3-41a8-8022-1e0a354059dc": {
+"nivel": null,
+"pt": "revelar empatia",
+"en": "show empathy",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "show empathy",
+"tipo": "Skill"
+},
+"http://data.europa.eu/esco/skill/7a147904-22b3-498a-b4d9-7bceeb86b45d": {
+"nivel": null,
+"pt": "funcionar capazmente sob pressão",
+"en": "cope with pressure",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "cope with stress",
+"tipo": "Skill",
+"versao": "atual"
+},
+"http://data.europa.eu/esco/skill/S1.5.3": {
+"nivel": null,
+"pt": null,
+"en": "advising on products and services",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "advising on products and services",
+"tipo": "Concept"
+},
+"http://data.europa.eu/esco/skill/60c78287-22eb-4103-9c8c-28deaa460da0": {
+"nivel": null,
+"pt": "trabalhar bem em equipa",
+"en": "work in teams",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "work in teams",
+"tipo": "Skill"
+},
+"http://data.europa.eu/esco/skill/042f91e3-cccc-4d51-b635-bb14ffe90cfc": {
+"nivel": null,
+"pt": "descarregar carga de transportes",
+"en": "unload cargo",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "unload cargo",
+"tipo": "Skill"
+},
+"http://data.europa.eu/esco/skill/a9703c5e-7fef-40d8-8fed-e5b31cc76818": {
+"nivel": null,
+"pt": "fazer a manutenção de máquinas mecânicas",
+"en": "maintaining mechanical machinery",
+"code": "S8.7.3",
+"origem": "pesquisa",
+"nome_ovate": "maintaining mechanical machinery",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/d9449998-c1f5-478c-a103-2255398cf0b6": {
+"nivel": null,
+"pt": "aplicar normas de higiene",
+"en": "apply hygiene standards",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "apply hygiene standards",
+"tipo": "Skill",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/cfd5ab8f-ef8a-4877-8243-ddf17ac74604": {
+"nivel": null,
+"pt": "planear eventos e programas",
+"en": "planning events and programmes",
+"code": "S4.2.2",
+"origem": "pesquisa",
+"nome_ovate": "planning events and programmes",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/bcf002ce-90f8-42e5-ac1b-5dba208639b0": {
+"nivel": null,
+"pt": "demonstrar fiabilidade",
+"en": "demonstrate trustworthiness",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "demonstrate trustworthiness",
+"tipo": "Skill",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/190f64e1-b7b6-4c53-b20b-80f9215ef6ca": {
+"nivel": null,
+"pt": "dirigir, supervisionar e coordenar projetos",
+"en": "directing, supervising and coordinating projects",
+"code": "S4.2.3",
+"origem": "pesquisa",
+"nome_ovate": "directing, supervising and coordinating projects",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/a19c5139-1250-4a60-9c31-a3243cca06cc": {
+"nivel": null,
+"pt": "comunicar com colegas e clientes",
+"en": "communicating with colleagues and clients",
+"code": "S1.2.1",
+"origem": "pesquisa",
+"nome_ovate": "communicating with colleagues and clients",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/T3.4": {
+"nivel": null,
+"pt": "demonstrar disponibilidade para aprender",
+"en": "demonstrating willingness to learn",
+"code": "T3.4",
+"origem": "pesquisa",
+"nome_ovate": "demonstrating willingness to learn",
+"tipo": "Concept",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/f7fc7bf8-f41d-44af-81e3-09b88e9779e6": {
+"nivel": null,
+"pt": "testar sistemas ou equipamentos elétricos e mecânicos",
+"en": "testing electrical and mechanical systems or equipment ",
+"code": "S2.8.1",
+"origem": "pesquisa",
+"nome_ovate": "testing electrical and mechanical systems or equipment",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/T6.3": {
+"nivel": null,
+"pt": "aplicar aptidões e competências cívicas",
+"en": "applying civic skills and competences",
+"code": "T6.3",
+"origem": "pesquisa",
+"nome_ovate": "applying civic skills and competences",
+"tipo": "Concept",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/T4": {
+"nivel": null,
+"pt": "aptidões e competências sociais e de comunicação",
+"en": "social and communication skills and competences",
+"code": "T4",
+"origem": "pesquisa",
+"nome_ovate": "social and communication skills and competences",
+"tipo": "Concept",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/T2.4": {
+"nivel": null,
+"pt": "pensar de forma criativa e inovadora",
+"en": "thinking creatively and innovatively",
+"code": "T2.4",
+"origem": "pesquisa",
+"nome_ovate": "thinking creatively and innovatively",
+"tipo": "Concept",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/T6.5": {
+"nivel": null,
+"pt": "aplicar aptidões e competências empresariais e financeiras",
+"en": "applying entrepreneurial and financial skills and competences",
+"code": "T6.5",
+"origem": "pesquisa",
+"nome_ovate": "applying entrepreneurial and financial skills and competences",
+"tipo": "Concept",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/T1.3": {
+"nivel": null,
+"pt": "trabalhar com dispositivos e aplicações digitais",
+"en": "working with digital devices and applications",
+"code": "T1.3",
+"origem": "pesquisa",
+"nome_ovate": "working with digital devices and applications",
+"tipo": "Concept",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/T5": {
+"nivel": null,
+"pt": "aptidões e competências manuais e físicas",
+"en": "physical and manual skills and competences",
+"code": "T5",
+"origem": "pesquisa",
+"nome_ovate": "physical and manual skills and competences",
+"tipo": "Concept",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/2258cde2-a95b-4b2c-b105-59e84b0a364b": {
+"nivel": null,
+"pt": "gerir e administrar recursos humanos",
+"en": "managing and administering human resources",
+"code": "S4.3.2",
+"origem": "pesquisa",
+"nome_ovate": "managing and administering human resources",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/e6eeb84c-ad99-42e2-b883-e6ce338aef59": {
+"nivel": null,
+"pt": "planear operações e processos de produção",
+"en": "planning production processes",
+"code": "S4.2.5",
+"origem": "pesquisa",
+"nome_ovate": "planning production processes",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/T3.2": {
+"nivel": null,
+"pt": "adotar uma abordagem proativa",
+"en": "taking a proactive approach",
+"code": "T3.2",
+"origem": "pesquisa",
+"nome_ovate": "taking a proactive approach",
+"tipo": "Concept",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/c2a0c52c-0b4b-4180-a918-92650ea3b458": {
+"nivel": null,
+"pt": "pensar de forma inovadora",
+"en": "think innovately",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "think innovately",
+"tipo": "Skill",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/7eafec38-621a-4b6e-9298-bfe70ec0b253": {
+"nivel": null,
+"pt": "realizar estudos académicos ou de mercado",
+"en": "conducting academic or market research",
+"code": "S2.1.1",
+"origem": "pesquisa",
+"nome_ovate": "conducting academic or market research",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/802deca0-b880-4d1a-b366-e13b27621baf": {
+"nivel": null,
+"pt": "cumprir procedimentos operacionais",
+"en": "complying with operational procedures",
+"code": "S3.3.3",
+"origem": "pesquisa",
+"nome_ovate": "complying with operational procedures",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/T4.2": {
+"nivel": null,
+"pt": "dar apoio a outras pessoas",
+"en": "supporting others",
+"code": "T4.2",
+"origem": "pesquisa",
+"nome_ovate": "supporting others",
+"tipo": "Concept",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/T2": {
+"nivel": null,
+"pt": "aptidões e competências de raciocínio",
+"en": "thinking skills and competences",
+"code": "T2",
+"origem": "pesquisa",
+"nome_ovate": "thinking skills and competences",
+"tipo": "Concept",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/T1.1": {
+"nivel": null,
+"pt": "dominar línguas",
+"en": "mastering languages",
+"code": "T1.1",
+"origem": "pesquisa",
+"nome_ovate": "mastering languages",
+"tipo": "Concept",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/af84405b-896d-4ed3-9462-077ea9a2a188": {
+"nivel": null,
+"pt": "colaborar e estabelecer contactos",
+"en": "collaborating and liaising",
+"code": "S1.2.5",
+"origem": "pesquisa",
+"nome_ovate": "collaborating and liaising",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/045f71e6-0699-4169-8a54-9c6b96f3174d": {
+"nivel": null,
+"pt": "prestar aconselhamento",
+"en": "advise others",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "advise others",
+"tipo": "Skill",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/0b3930a2-8a13-4932-8a09-4c72ec8af464": {
+"nivel": null,
+"pt": "controlar a qualidade de mercadorias",
+"en": "monitoring quality of products",
+"code": "S2.8.10",
+"origem": "pesquisa",
+"nome_ovate": "monitoring quality of products",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/47aa582a-3edb-45b5-9ef4-e87813ea327c": {
+"nivel": null,
+"pt": "testar veículos",
+"en": "testing vehicles",
+"code": "S2.8.11",
+"origem": "pesquisa",
+"nome_ovate": "testing vehicles",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/c4376e35-add7-43a0-8b2e-f5741f0df8fe": {
+"nivel": null,
+"pt": "realizar investigações forenses e policiais",
+"en": "carrying out forensic and police investigations",
+"code": "S2.1.4",
+"origem": "pesquisa",
+"nome_ovate": "carrying out forensic and police investigations",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/00d5d1d2-c521-4c58-9df5-2939c0ce9adb": {
+"nivel": null,
+"pt": "acompanhar e acolher pessoas",
+"en": "accompanying and welcoming people",
+"code": "S3.4.2",
+"origem": "pesquisa",
+"nome_ovate": "accompanying and welcoming people",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/T2.1": {
+"nivel": null,
+"pt": "processar informações, ideias e conceitos",
+"en": "processing information, ideas and concepts",
+"code": "T2.1",
+"origem": "pesquisa",
+"nome_ovate": "processing information, ideas and concepts",
+"tipo": "Concept",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/35dc2a23-cdc3-4291-930f-927ba2911949": {
+"nivel": null,
+"pt": "assegurar o cumprimento da legislação",
+"en": "ensuring compliance with legislation",
+"code": "S3.3.7",
+"origem": "pesquisa",
+"nome_ovate": "ensuring compliance with legislation",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/T1.2": {
+"nivel": null,
+"pt": "trabalhar com números e medidas",
+"en": "working with numbers and measures",
+"code": "T1.2",
+"origem": "pesquisa",
+"nome_ovate": "working with numbers and measures",
+"tipo": "Concept",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/T1": {
+"nivel": null,
+"pt": "aptidões e competências nucleares",
+"en": "core skills and competences",
+"code": "T1",
+"origem": "pesquisa",
+"nome_ovate": "core skills and competences",
+"tipo": "Concept",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/T6": {
+"nivel": null,
+"pt": "aptidões e competências de vida",
+"en": "life skills and competences",
+"code": "T6",
+"origem": "pesquisa",
+"nome_ovate": "life skills and competences",
+"tipo": "Concept",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/c5ff50d7-97d3-401e-90ac-e5ae756a52de": {
+"nivel": null,
+"pt": "monitorizar as condições de saúde de pessoas e animais",
+"en": "monitoring health conditions of humans and animals ",
+"code": "S2.8.6",
+"origem": "pesquisa",
+"nome_ovate": "monitoring health conditions of humans and animals",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/b618584f-6bdf-4d8f-89a7-f28c2c95afc2": {
+"nivel": null,
+"pt": "cumprir a regulamentação",
+"en": "comply with regulations",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "comply with regulations",
+"tipo": "Skill",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/6a7fc30d-af16-4cc5-a957-29d174bdb61c": {
+"nivel": null,
+"pt": "gerir, recolher e armazenar dados digitais",
+"en": "managing, gathering and storing digital data",
+"code": "S5.5.2",
+"origem": "pesquisa",
+"nome_ovate": "managing, gathering and storing digital data",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/d6c8dacb-b0c0-4544-b0b7-69b24df41ba1": {
+"nivel": null,
+"pt": "gerir atividades de transporte e logística",
+"en": "managing transport and logistics activities",
+"code": "S4.2.4",
+"origem": "pesquisa",
+"nome_ovate": "managing transport and logistics activities",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/8ed41305-4abf-4b54-9f8f-0e043d26feba": {
+"nivel": null,
+"pt": "desenvolver políticas e legislação",
+"en": "developing policies and legislation",
+"code": "S4.1.4",
+"origem": "pesquisa",
+"nome_ovate": "developing policies and legislation",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/6d0cad66-82dd-4854-a03a-68232942c68d": {
+"nivel": null,
+"pt": "instalar componentes de madeira e metal",
+"en": "installing wooden and metal components",
+"code": "S7.1.2",
+"origem": "pesquisa",
+"nome_ovate": "installing wooden and metal components",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/T3.3": {
+"nivel": null,
+"pt": "manter uma atitude positiva",
+"en": "maintaining a positive attitude",
+"code": "T3.3",
+"origem": "pesquisa",
+"nome_ovate": "maintaining a positive attitude",
+"tipo": "Concept",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/T4.3": {
+"nivel": null,
+"pt": "colaborar em equipas e redes",
+"en": "collaborating in teams and networks",
+"code": "T4.3",
+"origem": "pesquisa",
+"nome_ovate": "collaborating in teams and networks",
+"tipo": "Concept",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/001115fb-569f-4ee6-8381-c6807ef2527f": {
+"nivel": null,
+"pt": "mostrar iniciativa",
+"en": "show initiative",
+"code": null,
+"origem": "pesquisa",
+"nome_ovate": "show initiative",
+"tipo": "Skill",
+"versao": "v1.1.0"
+},
+"http://data.europa.eu/esco/skill/888f286e-272f-4e54-8a3b-9fa391870618": {
+"nivel": null,
+"pt": "plantar, podar e colher frutos de árvores, culturas e outras plantas",
+"en": "planting, pruning and harvesting trees, crops and other plants",
+"code": "S6.4.2",
+"origem": "pesquisa",
+"nome_ovate": "planting, pruning and harvesting trees, crops and other plants",
+"tipo": "Concept",
+"versao": "v1.1.2"
+},
+"http://data.europa.eu/esco/skill/T2.2": {
+"nivel": null,
+"pt": "planear e organizar",
+"en": "planning and organising",
+"code": "T2.2",
+"origem": "pesquisa",
+"nome_ovate": "planning and organising",
+"tipo": "Concept",
+"versao": "v1.1.0"
+}
+}
