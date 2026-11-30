@@ -152,3 +152,123 @@
     desenha();
   });
 })();
+
+// ---------- /interesses/objetivo/: «O que me falta?» ----------
+(function () {
+  'use strict';
+  var O = window.DegrauObjetivo, esc = O.esc, app = document.getElementById('ob-tool'); if (!app) return;
+  var ls = function (k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k) || 'null'); localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } };
+  var FORMA = [
+    ['stress', 'Mantenho a calma quando tenho muito para fazer e pouco tempo.', 'Habitua-te aos poucos a situações exigentes: desporto de competição, voluntariado em emergência, apresentações com tempo contado. Aprende a planear a semana.'],
+    ['pers', 'Quando uma coisa me corre mal, insisto até conseguir.', 'Escolhe um objetivo de três meses (aprender um instrumento, correr 5 km, um curso) e regista o progresso todas as semanas.'],
+    ['det', 'Reparo nos pormenores e revejo o que faço antes de entregar.', 'Usa listas de verificação nos teus trabalhos. Atividades como programação, modelismo ou as contas de uma associação treinam o rigor.'],
+    ['lid', 'Gosto de organizar o grupo e de tomar decisões pelos outros.', 'Assume responsabilidades: delegado de turma, associação de estudantes, escuteiros, treinar uma equipa de mais novos.'],
+    ['coop', 'Trabalho bem em equipa, mesmo com quem não escolhi.', 'Projetos de grupo, desporto de equipa e voluntariado ensinam a combinar tarefas e a ceder.'],
+    ['emp', 'Percebo depressa como os outros se sentem.', 'Voluntariado com idosos ou crianças, ouvir até ao fim antes de responder, ler histórias de vidas diferentes da tua.'],
+    ['inic', 'Faço as coisas sem esperar que me mandem.', 'Lança um projeto teu: um clube, uma pequena venda, uma página. Começa pequeno e acaba.'],
+    ['inov', 'Gosto de inventar maneiras novas de fazer as coisas.', 'Concursos de ideias, hackathons, oficinas de design ou de empreendedorismo na tua escola ou câmara.'],
+    ['curio', 'Quero perceber como as coisas funcionam e aprender sempre mais.', 'Cursos livres e online (há muitos gratuitos), clubes de ciência, ler fora da tua área.'],
+    ['autoco', 'Controlo-me quando estou irritado ou nervoso.', 'Desporto regular, técnicas de respiração e regras para ti próprio (por exemplo, com o telemóvel).'],
+    ['adap', 'Adapto-me bem quando os planos mudam de repente.', 'Experimenta coisas novas: um intercâmbio Erasmus+, mudar de papel num grupo, viajar, um part-time diferente.'],
+    ['autoc', 'Confio nas minhas capacidades, mesmo em coisas difíceis.', 'Falar em público aos poucos (apresentações, teatro) e escrever, todas as semanas, uma coisa que fizeste bem.']
+  ];
+  var NOME_F = { stress: 'Aguentar a pressão', pers: 'Persistência', det: 'Atenção ao pormenor', lid: 'Liderança', coop: 'Trabalho em equipa', emp: 'Empatia', inic: 'Iniciativa', inov: 'Inovação', curio: 'Curiosidade', autoco: 'Autocontrolo', adap: 'Adaptação', autoc: 'Autoconfiança' };
+  var ESC = [['basico', 'Ainda não acabei o 9.º ano', 1], ['9', '9.º ano', 2], ['12', '12.º ano ou curso profissional', 3], ['ctesp', 'CTeSP ou curso de especialização', 3.5], ['lic', 'Licenciatura', 4], ['mest', 'Mestrado ou mais', 5]];
+  var est = ls('degrau-objetivo') || { obj: [], g: 'PT', forma: {}, esc: '' };
+  est.forma = est.forma || {};
+  var TIPOS = ['Fazer', 'Investigar', 'Criar', 'Ajudar', 'Liderar', 'Organizar'];
+  function riasec() {
+    var R = ls('degrau-resultados') || {}, v = [0, 0, 0, 0, 0, 0], w = 0, MEIO = { trabalhar: 1, cursores: 1, forcas: 1, 'gosto-e-jeito': 1 };
+    if (!Object.keys(R).length) { var p0 = ls('degrau-perfil'); if (p0 && p0.v) R.teste = p0; }
+    Object.keys(R).forEach(function (k) { if (R[k] && R[k].v && R[k].v.length === 6) { var x = MEIO[k] ? 0.5 : 1; for (var j = 0; j < 6; j++) v[j] += R[k].v[j] * x; w += x; } });
+    return w ? v.map(function (x) { return x / w; }) : null;
+  }
+  function corr(a, b) { var ma = 0, mb = 0, i, n = 0, da = 0, db = 0; for (i = 0; i < 6; i++) { ma += a[i] / 6; mb += b[i] / 6; } for (i = 0; i < 6; i++) { n += (a[i] - ma) * (b[i] - mb); da += (a[i] - ma) * (a[i] - ma); db += (b[i] - mb) * (b[i] - mb); } return da && db ? n / Math.sqrt(da * db) : 0; }
+  function top2(v) { return v.map(function (x, i) { return [x, i]; }).sort(function (a, b) { return b[0] - a[0]; }).slice(0, 2).map(function (x) { return x[1]; }); }
+  function guarda() { ls('degrau-objetivo', est); }
+
+  O.carregar(function (D) {
+    // limiares por estilo (mediana e 3.º quartil entre as profissões)
+    var Q = {}; FORMA.forEach(function (f) { var v = []; Object.keys(D.o.i4).forEach(function (c) { var w = D.o.i4[c].ws; if (w && w[f[0]] != null) v.push(w[f[0]]); }); v.sort(function (a, b) { return a - b; }); Q[f[0]] = [v[Math.floor(v.length * 0.5)], v[Math.floor(v.length * 0.75)]]; });
+    var sc = {};
+    function pont() { return sc[est.g] = sc[est.g] || O.pontuar(D, est.g); }
+    function passo1() {
+      var chips = O.OBJ.map(function (o) { var k = est.obj.indexOf(o.id); return '<button type="button" class="ob-chip' + (k >= 0 ? ' on' : '') + '" data-o="' + o.id + '" aria-pressed="' + (k >= 0) + '">' + (k >= 0 ? '<i>' + (k + 1) + '</i>' : '') + '<b>' + esc(o.n) + '</b><small>' + esc(o.d) + '</small></button>'; }).join('');
+      return '<section class="ob-sec"><h2>1. O que queres da tua profissão?</h2><p class="hint">Escolhe até três, pela ordem de importância. O primeiro conta mais.</p><div class="ob-chips">' + chips + '</div>' +
+        '<p class="ob-pais"><label for="ob-tg">Onde queres trabalhar?</label> ' + O.selPais('ob-tg', est.g) + '</p></section>';
+    }
+    function lista() {
+      if (!est.obj.length) return '<section class="ob-sec"><h2>2. As profissões que melhor cumprem esse objetivo</h2><p class="hint">Escolhe pelo menos um objetivo em cima.</p></section>';
+      var S = pont(), PES = [[1], [0.6, 0.4], [0.5, 0.3, 0.2]][est.obj.length - 1];
+      var r = D.p.map(function (p, i) { var t = 0, w = 0; est.obj.forEach(function (o, k) { var s = S[o][i]; if (s != null) { t += s * PES[k]; w += PES[k]; } }); return { p: p, s: w >= PES[0] ? t / w : null, i: i }; })
+        .filter(function (x) { return x.s != null; }).sort(function (a, b) { return b.s - a.s; });
+      var v = riasec();
+      return '<section class="ob-sec"><h2>2. As profissões que melhor cumprem esse objetivo</h2><p class="hint">Toca numa para ver se é para ti e o que te falta.' + (v ? ' A % ao lado diz quanto se parece com os teus interesses.' : '') + '</p><ol class="ob-r ob-top">' +
+        r.slice(0, 12).map(function (x) {
+          var sim = v ? Math.round(Math.max(0, Math.min(100, 50 + 50 * corr(v, x.p.r)))) : null;
+          return '<li><span class="ob-bar"><i style="width:' + Math.round(x.s) + '%"></i></span><div><button type="button" class="ob-ver" data-i="' + x.i + '"><b>' + esc(x.p.n) + '</b></button><small>' +
+            est.obj.map(function (o) { var ob = O.OBJ.filter(function (z) { return z.id === o; })[0]; return esc(ob.t(D, x.p, est.g) || ''); }).filter(Boolean).join(' · ') + '</small></div>' + (sim != null ? '<span class="ob-sim" title="Parecida com os teus interesses">' + sim + ' %<small>parecida</small></span>' : '') + '</li>';
+        }).join('') + '</ol><p class="hint">Ou escolhe qualquer profissão: <select id="ob-qq"><option value="">Escolher…</option>' +
+        D.p.map(function (p, i) { return [p.n, i]; }).sort(function (a, b) { return a[0].localeCompare(b[0], 'pt'); }).map(function (x) { return '<option value="' + x[1] + '">' + esc(x[0]) + '</option>'; }).join('') + '</select></p></section>';
+    }
+    function forma() {
+      return '<section class="ob-sec" id="ob-forma"><h2>Como és tu?</h2><p class="hint">12 frases, de 1 (nada a ver comigo) a 5 (sou mesmo assim). Fica guardado só neste aparelho.</p><ol class="ob-q">' +
+        FORMA.map(function (f) { return '<li><span>' + esc(f[1]) + '</span><span class="ob-esc" role="radiogroup" aria-label="' + esc(f[1]) + '">' + [1, 2, 3, 4, 5].map(function (n) { return '<button type="button" data-f="' + f[0] + '" data-n="' + n + '" aria-pressed="' + (est.forma[f[0]] === n) + '"' + (est.forma[f[0]] === n ? ' class="on"' : '') + '>' + n + '</button>'; }).join('') + '</span></li>'; }).join('') +
+        '</ol><p><label>A tua escolaridade <select id="ob-esc"><option value="">Escolher…</option>' + ESC.map(function (e) { return '<option value="' + e[0] + '"' + (est.esc === e[0] ? ' selected' : '') + '>' + esc(e[1]) + '</option>'; }).join('') + '</select></label></p></section>';
+    }
+    function comparar(i) {
+      var p = D.p[i], o = O.i4(D, p), v = riasec(), out = '<section class="ob-sec ob-cmp" id="ob-cmp"><h2>3. Tu e «' + esc(p.n) + '»</h2>';
+      if (!o) return out + '<p>Ainda não há dados oficiais sobre o que esta profissão pede. <a href="' + esc(p.u) + '">Vê a página da profissão</a>.</p></section>';
+      // gostos
+      out += '<div class="ob-4b"><div class="ob-c"><h3>Gostos</h3>';
+      if (v) { var s = Math.round(Math.max(0, Math.min(100, 50 + 50 * corr(v, p.r)))), tp = top2(p.r), tu = top2(v);
+        out += '<p class="ob-big">' + s + ' %</p><p>Esta profissão pede sobretudo <b>' + TIPOS[tp[0]] + '</b> e <b>' + TIPOS[tp[1]] + '</b>. Tu gostas mais de <b>' + TIPOS[tu[0]] + '</b> e <b>' + TIPOS[tu[1]] + '</b>.</p>' +
+          (s < 55 ? '<p class="hint">Não é o que mais gostas. Dá para lá chegar, mas conta com mais esforço. Vê se há uma parte do trabalho que te atrai.</p>' : '');
+      } else out += '<p>Ainda não sabemos do que gostas. <a href="/interesses/teste/">Faz o teste de interesses</a> (5 minutos) e volta aqui.</p>';
+      out += '</div>';
+      // forma de ser
+      var resp = Object.keys(est.forma).length, tem = [], falta = [];
+      if (o.ws) FORMA.forEach(function (f) { var w = o.ws[f[0]]; if (w == null || w < Q[f[0]][0]) return; var mto = w >= Q[f[0]][1], u = est.forma[f[0]]; if (u == null) return; if (u >= (mto ? 4 : 3)) tem.push(f); else falta.push([f, mto]); });
+      out += '<div class="ob-c"><h3>Forma de ser</h3>';
+      if (!o.ws) out += '<p class="hint">Sem dados para esta profissão.</p>';
+      else if (resp < 6) out += '<p>Responde às frases de «Como és tu?» em baixo para veres o que já tens e o que podes trabalhar.</p>';
+      else out += (tem.length ? '<p><b>Já tens:</b> ' + tem.map(function (f) { return esc(NOME_F[f[0]]); }).join(', ') + '.</p>' : '') + (falta.length ? '<p><b>Podes trabalhar:</b> ' + falta.map(function (x) { return esc(NOME_F[x[0][0]]) + (x[1] ? ' (pede muito)' : ''); }).join(', ') + '.</p>' : '<p>Nada importante em falta.</p>');
+      out += '</div>';
+      // preparação
+      var e = ESC.filter(function (x) { return x[0] === est.esc; })[0], jz = o.jz ? Math.round(o.jz) : null;
+      var precisa = { 1: 2, 2: 3, 3: 3.5, 4: 4, 5: 5 }[jz] || null;
+      out += '<div class="ob-c"><h3>Preparação</h3>';
+      if (!jz) out += '<p class="hint">Sem dados.</p>';
+      else { var txt = ['', 'pouca preparação', 'secundário ou formação curta', 'curso profissional, CTeSP ou equivalente', 'licenciatura', 'mestrado ou mais'][jz];
+        out += '<p>Normalmente pede <b>' + txt + '</b>.</p>';
+        if (e) out += e[2] >= precisa ? '<p>Já tens a escolaridade que costuma ser pedida.</p>' : '<p><b>Falta-te:</b> chegar ' + ['', 'a ter alguma preparação', 'ao secundário ou a uma formação curta', 'a um curso profissional, CTeSP ou equivalente', 'à licenciatura', 'ao mestrado'][jz] + '.</p>';
+        else out += '<p class="hint">Diz-nos a tua escolaridade em baixo.</p>';
+      }
+      out += '</div></div>';
+      // formação do Degrau
+      out += '<h3>Formação do Degrau que leva a esta profissão</h3>' + ((p.g || []).length ? '<ul class="ob-gl">' + p.g.map(function (g) { return '<li><a href="' + esc(p.u) + '#cursos">' + esc(g[0]) + '</a> <small>' + g[1] + (g[1] === 1 ? ' curso' : ' cursos') + '</small></li>'; }).join('') + '</ul>' : '<p class="hint">Vê a página da profissão para os caminhos possíveis.</p>') +
+        '<p><a class="ob-btn" href="' + esc(p.u) + '">Ver a profissão, os cursos e onde há</a></p>';
+      if (falta.length) out += '<h3>Desenvolvimento pessoal</h3><ul class="ob-dev">' + falta.map(function (x) { return '<li><b>' + esc(NOME_F[x[0][0]]) + '.</b> ' + esc(x[0][2]) + '</li>'; }).join('') + '</ul><p class="hint">Ideias para treinar fora da escola: <a href="/cursos-livres/">cursos livres e gratuitos</a> · <a href="/estudar-e-trabalhar-na-europa/">Erasmus+ e voluntariado europeu</a>.</p>';
+      out += '<p class="hint">Fontes: ' + O.fonteTxt(D, 'onet') + ' (forma de ser e preparação pedidas pela profissão, dados dos EUA' + (o.est ? '; estimados pelo grupo de profissão' : '') + '). As tuas respostas são uma autoavaliação: só tu as vês.</p></section>';
+      return out;
+    }
+    var sel = est.sel != null ? est.sel : null;
+    function desenha(scroll) {
+      app.innerHTML = passo1() + lista() + (sel != null ? comparar(sel) : '') + forma();
+      if (scroll && sel != null) document.getElementById('ob-cmp').scrollIntoView({ behavior: 'smooth' });
+    }
+    app.addEventListener('click', function (ev) {
+      var b = ev.target.closest('button'); if (!b) return;
+      if (b.dataset.o) { var k = est.obj.indexOf(b.dataset.o); if (k >= 0) est.obj.splice(k, 1); else { if (est.obj.length >= 3) est.obj.shift(); est.obj.push(b.dataset.o); } guarda(); desenha(); }
+      else if (b.dataset.i) { sel = +b.dataset.i; est.sel = sel; guarda(); desenha(true); }
+      else if (b.dataset.f) { est.forma[b.dataset.f] = +b.dataset.n; guarda(); var y = window.scrollY; desenha(); window.scrollTo(0, y); }
+    });
+    app.addEventListener('change', function (ev) {
+      if (ev.target.id === 'ob-tg') { est.g = ev.target.value; guarda(); desenha(); }
+      else if (ev.target.id === 'ob-esc') { est.esc = ev.target.value; guarda(); var y = window.scrollY; desenha(); window.scrollTo(0, y); }
+      else if (ev.target.id === 'ob-qq' && ev.target.value) { sel = +ev.target.value; est.sel = sel; guarda(); desenha(true); }
+    });
+    desenha();
+    var apagar = document.getElementById('ob-apagar'); if (apagar) apagar.addEventListener('click', function () { try { localStorage.removeItem('degrau-objetivo'); } catch (e) {} est = { obj: [], g: 'PT', forma: {}, esc: '' }; sel = null; desenha(); });
+  });
+})();
