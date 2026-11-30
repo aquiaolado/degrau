@@ -584,7 +584,6 @@ footer nav.rod3 b{font-size:12.5px;letter-spacing:.06em;text-transform:uppercase
 @media (max-width:520px){footer nav.rod3{grid-template-columns:1fr 1fr}footer nav.rod3 div:last-child{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;gap:6px 16px}footer nav.rod3 div:last-child b{flex-basis:100%}}
 @media print{footer nav.rod3{display:none!important}}
 /* fim rodapé 3 colunas */
-/*sd*/.sd-esc input{width:100%;max-width:560px;font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg);margin:6px 0 10px}.sd-esc label{display:block;font-weight:600}.sd-lig{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px 16px;padding-left:18px}.sd-btn{font:inherit;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--fg);cursor:pointer}.sd-mais{margin-top:8px}.jea-av h3{margin-top:14px}/*/sd*/
 /* 29/11: conta no IEFP Online */
 main[data-ct] .ct-id .iefp-conta{margin:10px 0 0;font-size:14px;color:rgba(255,255,255,.82);max-width:62ch}
 .iefp-conta summary{cursor:pointer;list-style:none}
@@ -621,3 +620,4 @@ details.cf summary{cursor:pointer;color:var(--navy);text-decoration:underline;li
 details.cf summary::-webkit-details-marker{display:none}details.cf summary::after{content:" ▾"}details.cf[open] summary::after{content:" ▴"}
 details.cf>div{background:var(--soft);border-radius:10px;padding:8px 12px;margin-top:6px}
 details.cf>div>ol{margin:4px 0!important;padding-left:20px!important;list-style:decimal!important;counter-reset:none!important}details.cf>div>ol>li{counter-increment:none!important;padding:0!important;margin:3px 0!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;line-height:1.5;min-height:0!important;display:list-item!important}details.cf>div>ol>li::before{content:none!important;display:none!important}details.cf p{margin:4px 0 0}
+/*sd*/.sd-esc input{width:100%;max-width:560px;font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--fg);margin:6px 0 10px}.sd-esc label{display:block;font-weight:600}.sd-lig{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:6px 16px;padding-left:18px}.sd-btn{font:inherit;padding:8px 16px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--fg);cursor:pointer}.sd-mais{margin-top:8px}.jea-av h3{margin-top:14px}/*/sd*/
