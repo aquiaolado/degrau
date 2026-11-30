@@ -23,7 +23,11 @@ cabeleireira:['cabeleireir'],barbeiro:['barbeiro','cabeleireir'],online:['distan
 psicologo:['psicologia'],psicologa:['psicologia'],advogado:['direito'],medico:['medicina'],professor:['educacao','ensino'],engenheiro:['engenharia']};
 const STOP=new Set(['de','da','do','das','dos','e','em','no','na','nos','nas','a','o','as','os','para','com','um','uma','curso','cursos','formacao','perto','quero','tirar','fazer']);
 // Atalhos para os guias: aparecem primeiro quando a pesquisa é sobre uma situação
-const GUIAS=[[['teste de interesses','teste vocacional','teste de orientacao','orientacao vocacional','que curso escolher','que profissao','nao sei o que quero','o que gosto','perfil','holland','riasec'],'Teste: o que te dá gosto fazer?','/interesses/teste/',1],
+const GUIAS=[[['painel de interesses','resultados dos testes','comparar testes','o meu painel','meu perfil'],'O meu painel: compara os teus resultados','/interesses/resultados/',1],
+[['teste completo','teste longo','interest profiler','onet','o*net'],'Teste completo de interesses (60 atividades)','/interesses/teste-completo/',1],
+[['forcas','o que faco bem','capacidades','competencias','jeito'],'As minhas forças','/interesses/as-minhas-forcas/',1],
+[['cartas de profissoes','card sort','deslizar profissoes'],'Cartas de profissões','/interesses/cartas-de-profissoes/',1],
+[['teste de interesses','teste vocacional','teste de orientacao','orientacao vocacional','que curso escolher','que profissao','nao sei o que quero','o que gosto','perfil','holland','riasec'],'Teste: o que te dá gosto fazer?','/interesses/teste/',1],
 [['isto ou aquilo','jogo','jogo de interesses','descobrir o que gosto'],'Jogo: isto ou aquilo','/interesses/isto-ou-aquilo/',1],
 [['comparar profissoes','comparar profissao','comparador','diferenca entre profissoes'],'Comparar duas profissões','/interesses/comparar/',1],
 [['sistema de qualificacoes','sistema de ensino','sistema educativo','niveis de qualificacao','nivel de qualificacao','qnq','qeq','quadro nacional de qualificacoes','quadro europeu de qualificacoes','dupla certificacao','nivel 4','nivel 5','que nivel tenho'],'Como funciona o ensino e as qualificações','/sistema-de-qualificacoes/',1],
