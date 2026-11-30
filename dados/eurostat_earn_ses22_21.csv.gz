@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<env:Envelope xmlns:env="http://schemas.xmlsoap.org/soap/envelope/"><env:Header/><env:Body><ns0:syncResponse xmlns:ns0="http://estat.ec.europa.eu/disschain/soap/extraction"><processingTime>138</processingTime><queued><id>4dc7b88a-1f0d-4560-aa56-125c4b16948b</id><status>SUBMITTED</status></queued></ns0:syncResponse></env:Body></env:Envelope>

@@ -1,0 +1,138 @@
+Eurostat: 130 quadros por profissão encontrados
+OK  Eurostat lfsa_egaidl (1171 KB)                 Employed persons by level of disability (activity limitation) and occupation
+OK  Eurostat lfsa_egised (581 KB)                         Employed persons by occupation and educational attainment level
+OK  Eurostat lfsa_eisn2 (0 KB)                         Employed persons by occupation and economic activity (NACE Rev. 2) (2008-2026)
+OK  Eurostat lfsa_egais (0 KB)                         Employed persons by professional status and occupation
+OK  Eurostat lfsa_egai2d (1082 KB)                         Employed persons by detailed occupation (ISCO-08 two digit level)
+OK  Eurostat lfsa_egised (581 KB)                         Employed persons by occupation and educational attainment level
+OK  Eurostat lfsa_egaisedm (0 KB)                         Employed persons by migration status, occupation and educational attainment level
+OK  Eurostat lfsa_egaidl (1171 KB)                         Employed persons by level of disability (activity limitation) and occupation
+OK  Eurostat lfsa_esgais (0 KB)                         Self-employed persons by occupation
+OK  Eurostat lfsa_eegais (1307 KB)                         Employees by occupation
+OK  Eurostat lfsa_etgais (1130 KB)                         Temporary employees by occupation
+OK  Eurostat lfsa_epgais (1799 KB)                         Persons in full-time/part-time employment by occupation
+OK  Eurostat lfsa_e2gis (265 KB)                         Persons having a second job by occupation in the first job
+OK  Eurostat lfsa_ewhuis (0 KB)                         Average usual weekly hours worked in the main job by professional status, full-time/part-time employment and occupation
+OK  Eurostat lfsa_ewhais (0 KB)                         Average actual weekly hours worked in the main job of persons who worked in this job during the reference week by professional status, full-time/part-time employment and occupation
+OK  Eurostat lfsa_ugpis (53 KB)                         Unemployed persons by previous occupation
+OK  Eurostat lfsa_qoe_3a2 (742 KB)                         Long working hours in the main job by professional status and occupation
+OK  Eurostat lfsa_qoe_3a4 (0 KB)                         Weekly working hours by professional status and occupation
+OK  Eurostat lfsa_qoe_3b3 (477 KB)                         Work on weekends by professional status and occupation
+OK  Eurostat lfsa_qoe_4a2 (1066 KB)                         Job tenure by professional status and occupation
+OK  Eurostat lfso_24match02 (795 KB)                             Persons by match between educational attainment level and current/last main job and occupation (2024)
+OK  Eurostat lfso_24match07 (699 KB)                             Persons by match between field of education and current/last main job and occupation (2024)
+OK  Eurostat lfso_24match11 (819 KB)                             Persons by match between skills and current/last main job and occupation (2024)
+OK  Eurostat lfso_23pens12 (458 KB)                         Persons receiving an old-age pension by their work situation at the beginning of pension receipt and current or previous occupation (2023)
+OK  Eurostat lfso_23pens13 (32 KB)                         Persons not receiving a statutory nor an occupational old-age pension by type of financial old-age provision (2023)
+ERRO Eurostat lfso_22wrkm03: HTTP Error 413: Request Entity Too Large
+ERRO Eurostat lfso_22wrkm07: HTTP Error 413: Request Entity Too Large
+ERRO Eurostat lfso_22wrkm11: HTTP Error 413: Request Entity Too Large
+OK  Eurostat lfso_21disc03 (491 KB)                             Employed persons by reason for discrimination in the current job, citizenship and occupation (2021)
+OK  Eurostat lfso_21jsat03 (453 KB)                             Employed persons by job satisfaction, citizenship and occupation (2021)
+OK  Eurostat lfso_19fxwt03 (484 KB)                             Employed persons by working time flexibility, economic activity (NACE Rev. 2) and occupation (2019)
+OK  Eurostat lfso_19fxwt06 (786 KB)                             Employed persons by level of difficulty to take one or two hours off at short notice, economic activity (NACE Rev. 2) and occupation (2019)
+OK  Eurostat lfso_19fxwt10 (803 KB)                             Employed persons by level of difficulty to take one or two days of leave at short notice, economic activity (NACE Rev. 2) and occupation (2019)
+OK  Eurostat lfso_19fxwt13 (490 KB)                             Employed persons by frequency of adapting working time to fulfil work tasks, economic activity (NACE Rev. 2) and occupation (2019)
+OK  Eurostat lfso_19fxwt16 (777 KB)                             Employed persons by frequency of work-related contacts during leisure time (in last two months), economic activity (NACE Rev. 2) and occupation (2019)
+OK  Eurostat lfso_19mtwk18 (675 KB)                             Employees by recording presence or working hours, economic activity (NACE Rev. 2) and occupation (2019)
+OK  Eurostat lfso_19mtwk21 (783 KB)                             Employed persons by frequency of working under time pressure, economic activity (NACE Rev. 2) and occupation (2019)
+OK  Eurostat lfso_19mtwk24 (557 KB)                             Employed persons by job autonomy, economic activity (NACE Rev. 2) and occupation (2019)
+OK  Eurostat lfso_19plwk27 (508 KB)                             Employed persons by main place of work, economic activity (NACE Rev. 2) and occupation (2019)
+OK  Eurostat lfso_19plwk30 (752 KB)                             Employed persons by commuting time, economic activity (NACE Rev. 2) and occupation (2019)
+OK  Eurostat lfso_18posei (251 KB)                             Employees with care responsibilities by working time flexibility for care and occupation (2018)
+OK  Eurostat lfso_18powti (256 KB)                             Employees with care responsibilities by flexibility for taking whole days off for care and occupation (2018)
+ERRO Eurostat lfso_17csoc: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_17jsoc: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_14leeow: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_10fposorg: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_06flexisco: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_06opskisco: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_06hlsaisco: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_06finiisco: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_06yrspisco: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_06flexispr: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_06opskispr: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_06hlsaispr: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_06yrspispr: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_05reduc2: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_05nowre2: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_05posse2: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_05posoe2: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_05timee3: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_04ownmisco: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_04shipisco: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_04vawkisco: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_04anwkisna: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_04oncwisna: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_04wktpisco: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_04vahrisco: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_04wk1pisco: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_04wk2pisco: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_04peovisco: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_04avovisco: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_04pepoisco: HTTP Error 400: Bad Request
+ERRO Eurostat lfso_04avpoisco: HTTP Error 400: Bad Request
+OK  Eurostat earn_ses22_03 (231 KB)                         Employees by sex, age, occupation and size class of the enterprise - NACE Rev. 2, B-S excluding O (2022)
+OK  Eurostat earn_ses22_53 (51 KB)                         Employees by sex, occupation and size class of the enterprise (2022)
+OK  Eurostat earn_ses22_54 (341 KB)                         Employees by sex, economic activity and occupation (2022)
+OK  Eurostat earn_ses22_14 (350 KB)                         Mean hourly earnings by sex, age and occupation - NACE Rev. 2, B-S excluding O (2022)
+OK  Eurostat earn_ses22_18 (100 KB)                         Mean hourly earnings by sex, occupation and size class of the enterprise (2022)
+OK  Eurostat earn_ses22_47 (1853 KB)                         Mean hourly earnings by sex, occupation and economic activity (2022)
+OK  Eurostat earn_ses22_21 (0 KB)                         Mean monthly earnings by sex, age and occupation - NACE Rev. 2, B-S excluding O (2022)
+OK  Eurostat earn_ses22_25 (183 KB)                         Mean monthly earnings by sex, occupation and size class of the enterprise (2022)
+OK  Eurostat earn_ses22_48 (0 KB)                         Mean monthly earnings by sex, occupation and economic activity (2022)
+OK  Eurostat earn_ses22_28 (314 KB)                         Mean annual earnings by sex, age and occupation - NACE Rev. 2, B-S excluding O (2022)
+OK  Eurostat earn_ses22_32 (130 KB)                         Mean annual earnings by sex, occupation and size class of the enterprise (2022)
+OK  Eurostat earn_ses22_49 (1546 KB)                         Mean annual earnings by sex, occupation and economic activity (2022)
+OK  Eurostat earn_ses22_35 (118 KB)                         Mean monthly hours paid by sex, age and occupation - NACE Rev. 2, B-S excluding O (2022)
+OK  Eurostat earn_ses22_39 (48 KB)                         Mean monthly hours paid by sex, occupation and size class of the enterprise (2022)
+OK  Eurostat earn_ses22_50 (0 KB)                         Mean monthly hours paid by sex, occupation and economic activity (2022)
+OK  Eurostat earn_ses22_42 (34 KB)                         Mean annual holidays by sex, age and occupation - NACE Rev. 2, B-S excluding O (2022)
+OK  Eurostat earn_ses22_46 (18 KB)                         Mean annual holidays by sex, occupation and size class of the enterprise (2022)
+OK  Eurostat earn_ses22_51 (195 KB)                         Mean annual holidays by sex, occupation and economic activity (2022)
+OK  Eurostat earn_ses18_03 (270 KB)                         Employees by sex, age, occupation and size class - NACE Rev. 2, B-S excluding O (2018)
+OK  Eurostat earn_ses18_53 (62 KB)                         Employees by sex, size class of the enterprise and occupation (2018)
+OK  Eurostat earn_ses18_54 (418 KB)                         Employees by sex, economic activity and occupation (2018)
+OK  Eurostat earn_ses18_14 (394 KB)                         Mean hourly earnings by sex, age and occupation - NACE Rev. 2, B-S excluding O (2018)
+OK  Eurostat earn_ses18_18 (348 KB)                         Mean hourly earnings by sex, size class of the enterprise and occupation (2018)
+OK  Eurostat earn_ses18_47 (2325 KB)                         Mean hourly earnings by sex, economic activity and occupation (2018)
+OK  Eurostat earn_ses18_21 (490 KB)                         Mean monthly earnings by sex, age and occupation - NACE Rev. 2, B-S excluding O (2018)
+OK  Eurostat earn_ses18_25 (410 KB)                         Mean monthly earnings by sex, size class of the enterprise and occupation (2018)
+OK  Eurostat earn_ses18_48 (2907 KB)                         Mean monthly earnings by sex, economic activity and occupation (2018)
+OK  Eurostat earn_ses18_28 (326 KB)                         Mean annual earnings by sex, age and occupation - NACE Rev. 2, B-S excluding O (2018)
+OK  Eurostat earn_ses18_32 (261 KB)                         Mean annual earnings by sex, size class of the enterprise and occupation (2018)
+OK  Eurostat earn_ses18_49 (1648 KB)                         Mean annual earnings by sex, economic activity and occupation (2018)
+OK  Eurostat earn_ses18_35 (128 KB)                         Mean monthly hours paid by sex, age and occupation - NACE Rev. 2, B-S excluding O (2018)
+OK  Eurostat earn_ses18_39 (112 KB)                         Mean monthly hours paid by sex, size class of the enterprise and occupation (2018)
+OK  Eurostat earn_ses18_50 (774 KB)                         Mean monthly hours paid by sex, economic activity and occupation (2018)
+OK  Eurostat earn_ses18_42 (35 KB)                         Mean annual holidays by sex, age and occupation - NACE Rev. 2, B-S excluding O (2018)
+OK  Eurostat earn_ses18_46 (31 KB)                         Mean annual holidays by sex, size class of the enterprise and occupation (2018)
+OK  Eurostat earn_ses18_51 (212 KB)                         Mean annual holidays by sex, economic activity and occupation (2018)
+OK  Eurostat lfsa_qoe_3a2 (742 KB)                         Long working hours in the main job by professional status and occupation
+OK  Eurostat lfsa_egaisedm (12635 KB)                         Employed persons by migration status, occupation and educational attainment level
+OK  Eurostat lfso_21disc03 (491 KB)                             Employed persons by reason for discrimination in the current job, citizenship and occupation (2021)
+OK  Eurostat lfso_21jsat03 (453 KB)                             Employed persons by job satisfaction, citizenship and occupation (2021)
+ERRO Eurostat lfso_14leeow: HTTP Error 400: Bad Request
+OK  Eurostat lfso_21disc03 (491 KB)                     Employed persons by reason for discrimination in the current job, citizenship and occupation (2021)
+OK  Eurostat lfsa_egais (3395 KB)                     Employed persons by professional status and occupation
+OK  Eurostat lfsa_qoe_3a2 (742 KB)                     Long working hours in the main job by professional status and occupation
+OK  Eurostat lfsa_qoe_3a4 (6195 KB)                     Weekly working hours by professional status and occupation
+OK  Eurostat lfsa_qoe_3b3 (477 KB)                     Work on weekends by professional status and occupation
+OK  Eurostat lfsa_qoe_4a2 (1066 KB)                 Job tenure by professional status and occupation
+OK  Eurostat lfsa_eisn2 (1851 KB)                         Employed persons by occupation and economic activity (NACE Rev. 2) (2008-2026)
+OK  Eurostat lfsa_egais (3395 KB)                         Employed persons by professional status and occupation
+OK  Eurostat lfsa_egised (581 KB)                         Employed persons by occupation and educational attainment level
+OK  Eurostat lfsa_esgais (3056 KB)                         Self-employed persons by occupation
+OK  Eurostat lfsa_eegais (1307 KB)                         Employees by occupation
+OK  Eurostat lfsa_epgais (1799 KB)                         Persons in full-time/part-time employment by occupation
+OK  Eurostat lfsa_ewhuis (9668 KB)                         Average usual weekly hours worked in the main job by professional status, full-time/part-time employment and occupation
+OK  Eurostat lfsa_ewhais (9707 KB)                         Average actual weekly hours worked in the main job of persons who worked in this job during the reference week by professional status, full-time/part-time employment and occupation
+OK  Eurostat lfsa_qoe_3a2 (742 KB)                         Long working hours in the main job by professional status and occupation
+OK  Eurostat lfsa_qoe_4a2 (1066 KB)                         Job tenure by professional status and occupation
+OK  O*NET 30_2: https://www.onetcenter.org/dl_files/database/db_30_2_text.zip (13129 KB) -> onet_db_30_2_text.zip
+OK  iscogen (GitHub): https://github.com/benjann/iscogen/archive/refs/heads/master.zip (88 KB) -> iscogen.zip
+OK  iscogen (SSC): http://fmwww.bc.edu/repec/bocode/i/iscogen.ado (307 KB) -> iscogen_ssc.ado
+OK  Ganzeboom ISCO-08 ISEI: http://www.harryganzeboom.nl/isco08/isco08_with_isei.pdf (557 KB) -> ganzeboom_isco08_isei.pdf
+OK  WEF Future of Jobs 2025: https://reports.weforum.org/docs/WEF_Future_of_Jobs_Report_2025.pdf (18168 KB) -> wef_future_of_jobs_2025.pdf
+OK  data.europa.eu 'cedefop skills forecast occupation': https://data.europa.eu/api/hub/search/search?q=cedefop+skills+forecast+occupation&filter=dataset&limit=30 (2048 KB) -> busca_cedefop.json
+OK  data.europa.eu 'labour shortages surpluses occupations ELA': https://data.europa.eu/api/hub/search/search?q=labour+shortages+surpluses+occupations+ELA&filter=dataset&limit=30 (1209 KB) -> busca_ela.json

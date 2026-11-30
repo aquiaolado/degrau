@@ -1,0 +1,130 @@
+lfsa_egaidl	                Employed persons by level of disability (activity limitation) and occupation
+lfsa_egised	                        Employed persons by occupation and educational attainment level
+lfsa_eisn2	                        Employed persons by occupation and economic activity (NACE Rev. 2) (2008-2026)
+lfsa_egais	                        Employed persons by professional status and occupation
+lfsa_egai2d	                        Employed persons by detailed occupation (ISCO-08 two digit level)
+lfsa_egised	                        Employed persons by occupation and educational attainment level
+lfsa_egaisedm	                        Employed persons by migration status, occupation and educational attainment level
+lfsa_egaidl	                        Employed persons by level of disability (activity limitation) and occupation
+lfsa_esgais	                        Self-employed persons by occupation
+lfsa_eegais	                        Employees by occupation
+lfsa_etgais	                        Temporary employees by occupation
+lfsa_epgais	                        Persons in full-time/part-time employment by occupation
+lfsa_e2gis	                        Persons having a second job by occupation in the first job
+lfsa_ewhuis	                        Average usual weekly hours worked in the main job by professional status, full-time/part-time employment and occupation
+lfsa_ewhais	                        Average actual weekly hours worked in the main job of persons who worked in this job during the reference week by professional status, full-time/part-time employment and occupation
+lfsa_ugpis	                        Unemployed persons by previous occupation
+lfsa_qoe_3a2	                        Long working hours in the main job by professional status and occupation
+lfsa_qoe_3a4	                        Weekly working hours by professional status and occupation
+lfsa_qoe_3b3	                        Work on weekends by professional status and occupation
+lfsa_qoe_4a2	                        Job tenure by professional status and occupation
+lfso_24match02	                            Persons by match between educational attainment level and current/last main job and occupation (2024)
+lfso_24match07	                            Persons by match between field of education and current/last main job and occupation (2024)
+lfso_24match11	                            Persons by match between skills and current/last main job and occupation (2024)
+lfso_23pens12	                        Persons receiving an old-age pension by their work situation at the beginning of pension receipt and current or previous occupation (2023)
+lfso_23pens13	                        Persons not receiving a statutory nor an occupational old-age pension by type of financial old-age provision (2023)
+lfso_22wrkm03	                            Employed persons by job autonomy, economic activity and occupation (2022)
+lfso_22wrkm07	                            Employed persons by level of repetitiveness of tasks, economic activity and occupation (2022)
+lfso_22wrkm11	                            Employed persons by level of standardization of tasks, economic activity and occupation (2022)
+lfso_21disc03	                            Employed persons by reason for discrimination in the current job, citizenship and occupation (2021)
+lfso_21jsat03	                            Employed persons by job satisfaction, citizenship and occupation (2021)
+lfso_19fxwt03	                            Employed persons by working time flexibility, economic activity (NACE Rev. 2) and occupation (2019)
+lfso_19fxwt06	                            Employed persons by level of difficulty to take one or two hours off at short notice, economic activity (NACE Rev. 2) and occupation (2019)
+lfso_19fxwt10	                            Employed persons by level of difficulty to take one or two days of leave at short notice, economic activity (NACE Rev. 2) and occupation (2019)
+lfso_19fxwt13	                            Employed persons by frequency of adapting working time to fulfil work tasks, economic activity (NACE Rev. 2) and occupation (2019)
+lfso_19fxwt16	                            Employed persons by frequency of work-related contacts during leisure time (in last two months), economic activity (NACE Rev. 2) and occupation (2019)
+lfso_19mtwk18	                            Employees by recording presence or working hours, economic activity (NACE Rev. 2) and occupation (2019)
+lfso_19mtwk21	                            Employed persons by frequency of working under time pressure, economic activity (NACE Rev. 2) and occupation (2019)
+lfso_19mtwk24	                            Employed persons by job autonomy, economic activity (NACE Rev. 2) and occupation (2019)
+lfso_19plwk27	                            Employed persons by main place of work, economic activity (NACE Rev. 2) and occupation (2019)
+lfso_19plwk30	                            Employed persons by commuting time, economic activity (NACE Rev. 2) and occupation (2019)
+lfso_18posei	                            Employees with care responsibilities by working time flexibility for care and occupation (2018)
+lfso_18powti	                            Employees with care responsibilities by flexibility for taking whole days off for care and occupation (2018)
+lfso_17csoc	                            Employed persons by professional status, educational attainment level and occupation (2017)
+lfso_17jsoc	                            Employed persons by job satisfaction, professional status and occupation (2017)
+lfso_14leeow	                            Employees by migration status, educational attainment level, occupation and working time (2014)
+lfso_10fposorg	                            Employees who can take a whole day off for family reasons by occupation (2010)
+lfso_06flexisco	                        Number of employed persons who would stay longer at work (or not) if more flexible working time arrangements were available - by sex and occupation (1 000)
+lfso_06opskisco	                        Number of employed persons who would stay longer at work (or not) if they could update their skills - by sex and occupation (1 000)
+lfso_06hlsaisco	                        Number of employed persons who would stay longer at work (or not) if their workplace was healthier and/or safer - by sex and occupation (1 000)
+lfso_06finiisco	                        Main financial incentives for employed persons who are entitled to receive an individual retirement pension to stay at work - by sex and occupation (1 000)
+lfso_06yrspisco	                        Employed persons, average number of years spent working of employed persons - by sex and occupation
+lfso_06flexispr	                        Number of not employed persons who would have stayed longer at work (or not) if more flexible working time arrangements had been available - by sex and occupation (previous job) (1 000)
+lfso_06opskispr	                        Number of not employed persons who would have stayed longer at work (or not) if they had had more opportunities to update their skills - by sex and occupation (previous job) (1 000)
+lfso_06hlsaispr	                        Number of not employed persons who would have stayed longer at work (or not) if their workplace had been healthier and/or safer - by sex and occupation (previous job) (1 000)
+lfso_06yrspispr	                        Not employed persons, average number of years spent working - by sex and occupation (previous job)
+lfso_05reduc2	                        Number of employed persons between 15 and 64 years old having to make working time arrangements over the last 12 months to care for children, by occupation
+lfso_05nowre2	                        Main reasons (linked with care of other people in need of care) given by employed persons between 15 and 64 years old for not working or not working more, by occupation
+lfso_05posse2	                        Number of employed persons between 15 and 64 years old who can vary start/end of working day for family reasons, by occupation
+lfso_05posoe2	                        Number of employed persons between 15 and 64 years old who can take whole days off for family reasons, by occupation
+lfso_05timee3	                        Number of employed persons between 15 and 64 years old taking time off over the last 12 months for family sickness or emergencies, by occupation
+lfso_04ownmisco	                            Number of self-employed persons who can control their own work methods and schedule, by sex, age and occupation
+lfso_04shipisco	                            Shift work patterns used by employees, by sex, age and occupation
+lfso_04vawkisco	                            Number of employees with variable working hours, by sex, age and occupation
+lfso_04anwkisna	                            Number of employees having annualised working hours by sex, age, occupation and economic activity
+lfso_04oncwisna	                            Number of employees working on call by sex, age, occupation and economic activity
+lfso_04wktpisco	                            Number of part-time employees, by working time pattern compared with 'full-timers', sex, age and occupation
+lfso_04vahrisco	                            Number of employees with the possibility to work variable hours in the reference week, by sex, age and occupation
+lfso_04wk1pisco	                            Number of employees finding it convenient for personal life to do shift work or on-call work, by sex, age and occupation
+lfso_04wk2pisco	                            Number of employees finding it convenient for personal life to work in the evening, or at night, or during weekends, by sex, age and occupation
+lfso_04peovisco	                            Percentage of employees working overtime, by sex, age and occupation
+lfso_04avovisco	                            Average number of overtime hours of employees, by sex, age and occupation
+lfso_04pepoisco	                            Percentage of employees working paid overtime, by sex, age and occupation
+lfso_04avpoisco	                            Average number of paid overtime hours of employees, by sex, age and occupation
+earn_ses22_03	                        Employees by sex, age, occupation and size class of the enterprise - NACE Rev. 2, B-S excluding O (2022)
+earn_ses22_53	                        Employees by sex, occupation and size class of the enterprise (2022)
+earn_ses22_54	                        Employees by sex, economic activity and occupation (2022)
+earn_ses22_14	                        Mean hourly earnings by sex, age and occupation - NACE Rev. 2, B-S excluding O (2022)
+earn_ses22_18	                        Mean hourly earnings by sex, occupation and size class of the enterprise (2022)
+earn_ses22_47	                        Mean hourly earnings by sex, occupation and economic activity (2022)
+earn_ses22_21	                        Mean monthly earnings by sex, age and occupation - NACE Rev. 2, B-S excluding O (2022)
+earn_ses22_25	                        Mean monthly earnings by sex, occupation and size class of the enterprise (2022)
+earn_ses22_48	                        Mean monthly earnings by sex, occupation and economic activity (2022)
+earn_ses22_28	                        Mean annual earnings by sex, age and occupation - NACE Rev. 2, B-S excluding O (2022)
+earn_ses22_32	                        Mean annual earnings by sex, occupation and size class of the enterprise (2022)
+earn_ses22_49	                        Mean annual earnings by sex, occupation and economic activity (2022)
+earn_ses22_35	                        Mean monthly hours paid by sex, age and occupation - NACE Rev. 2, B-S excluding O (2022)
+earn_ses22_39	                        Mean monthly hours paid by sex, occupation and size class of the enterprise (2022)
+earn_ses22_50	                        Mean monthly hours paid by sex, occupation and economic activity (2022)
+earn_ses22_42	                        Mean annual holidays by sex, age and occupation - NACE Rev. 2, B-S excluding O (2022)
+earn_ses22_46	                        Mean annual holidays by sex, occupation and size class of the enterprise (2022)
+earn_ses22_51	                        Mean annual holidays by sex, occupation and economic activity (2022)
+earn_ses18_03	                        Employees by sex, age, occupation and size class - NACE Rev. 2, B-S excluding O (2018)
+earn_ses18_53	                        Employees by sex, size class of the enterprise and occupation (2018)
+earn_ses18_54	                        Employees by sex, economic activity and occupation (2018)
+earn_ses18_14	                        Mean hourly earnings by sex, age and occupation - NACE Rev. 2, B-S excluding O (2018)
+earn_ses18_18	                        Mean hourly earnings by sex, size class of the enterprise and occupation (2018)
+earn_ses18_47	                        Mean hourly earnings by sex, economic activity and occupation (2018)
+earn_ses18_21	                        Mean monthly earnings by sex, age and occupation - NACE Rev. 2, B-S excluding O (2018)
+earn_ses18_25	                        Mean monthly earnings by sex, size class of the enterprise and occupation (2018)
+earn_ses18_48	                        Mean monthly earnings by sex, economic activity and occupation (2018)
+earn_ses18_28	                        Mean annual earnings by sex, age and occupation - NACE Rev. 2, B-S excluding O (2018)
+earn_ses18_32	                        Mean annual earnings by sex, size class of the enterprise and occupation (2018)
+earn_ses18_49	                        Mean annual earnings by sex, economic activity and occupation (2018)
+earn_ses18_35	                        Mean monthly hours paid by sex, age and occupation - NACE Rev. 2, B-S excluding O (2018)
+earn_ses18_39	                        Mean monthly hours paid by sex, size class of the enterprise and occupation (2018)
+earn_ses18_50	                        Mean monthly hours paid by sex, economic activity and occupation (2018)
+earn_ses18_42	                        Mean annual holidays by sex, age and occupation - NACE Rev. 2, B-S excluding O (2018)
+earn_ses18_46	                        Mean annual holidays by sex, size class of the enterprise and occupation (2018)
+earn_ses18_51	                        Mean annual holidays by sex, economic activity and occupation (2018)
+lfsa_qoe_3a2	                        Long working hours in the main job by professional status and occupation
+lfsa_egaisedm	                        Employed persons by migration status, occupation and educational attainment level
+lfso_21disc03	                            Employed persons by reason for discrimination in the current job, citizenship and occupation (2021)
+lfso_21jsat03	                            Employed persons by job satisfaction, citizenship and occupation (2021)
+lfso_14leeow	                            Employees by migration status, educational attainment level, occupation and working time (2014)
+lfso_21disc03	                    Employed persons by reason for discrimination in the current job, citizenship and occupation (2021)
+lfsa_egais	                    Employed persons by professional status and occupation
+lfsa_qoe_3a2	                    Long working hours in the main job by professional status and occupation
+lfsa_qoe_3a4	                    Weekly working hours by professional status and occupation
+lfsa_qoe_3b3	                    Work on weekends by professional status and occupation
+lfsa_qoe_4a2	                Job tenure by professional status and occupation
+lfsa_eisn2	                        Employed persons by occupation and economic activity (NACE Rev. 2) (2008-2026)
+lfsa_egais	                        Employed persons by professional status and occupation
+lfsa_egised	                        Employed persons by occupation and educational attainment level
+lfsa_esgais	                        Self-employed persons by occupation
+lfsa_eegais	                        Employees by occupation
+lfsa_epgais	                        Persons in full-time/part-time employment by occupation
+lfsa_ewhuis	                        Average usual weekly hours worked in the main job by professional status, full-time/part-time employment and occupation
+lfsa_ewhais	                        Average actual weekly hours worked in the main job of persons who worked in this job during the reference week by professional status, full-time/part-time employment and occupation
+lfsa_qoe_3a2	                        Long working hours in the main job by professional status and occupation
+lfsa_qoe_4a2	                        Job tenure by professional status and occupation
