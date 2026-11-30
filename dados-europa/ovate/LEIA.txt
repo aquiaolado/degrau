@@ -1,0 +1,44 @@
+Cedefop Skills-OVATE — tentativa de exportar CSV dos painéis Tableau Public (30/11/2026)
+
+Vistas encontradas:
+  11_OCCUPATIONFOCUS_2026_Q3/OccupationFocus   (página occupations/focus)
+  09_SKILLSANDOCCUPATIONS_2026_Q3/Skillsandoccupations   (página occupations/skills)
+  01_COUNTRIESANDOCCUPATIONS_2026_Q3/CountriesandOccupations   (página markets/countries-occupations)
+  02_DEMANDFOROCCUPATIONS_2026_Q3/DemandforOccupations   (página markets/occupations-demand)
+  05_SKILLSINOCCUPATIONS_2026_Q3/Skillsinoccupations   (página skills/occupations)
+  07_SKILLSINCOUNTRIES_2026_Q3/Skillsincountries   (página skills/countries)
+  17_REGIONSANDOCCUPATIONS_2026_Q3/RegionsandOccupations   (página regions/occupations)
+  18_REGIONSANDSKILLS_2026_Q3/Regionsandskills   (página regions/skills)
+
+FUNCIONOU:
+
+
+FALHOU:
+  https://public.tableau.com/views/11_OCCUPATIONFOCUS_2026_Q3/OccupationFocus.csv  -> HTTP Error 404: Not Found
+  https://public.tableau.com/views/11_OCCUPATIONFOCUS_2026_Q3/OccupationFocus.csv?Country=Portugal  -> HTTP Error 404: Not Found
+  https://public.tableau.com/views/09_SKILLSANDOCCUPATIONS_2026_Q3/Skillsandoccupations.csv  -> HTTP Error 404: Not Found
+  https://public.tableau.com/views/09_SKILLSANDOCCUPATIONS_2026_Q3/Skillsandoccupations.csv?Country=Portugal  -> HTTP Error 404: Not Found
+  https://public.tableau.com/views/01_COUNTRIESANDOCCUPATIONS_2026_Q3/CountriesandOccupations.csv  -> HTTP Error 404: Not Found
+  https://public.tableau.com/views/01_COUNTRIESANDOCCUPATIONS_2026_Q3/CountriesandOccupations.csv?Country=Portugal  -> HTTP Error 404: Not Found
+  https://public.tableau.com/views/02_DEMANDFOROCCUPATIONS_2026_Q3/DemandforOccupations.csv  -> HTTP Error 404: Not Found
+  https://public.tableau.com/views/02_DEMANDFOROCCUPATIONS_2026_Q3/DemandforOccupations.csv?Country=Portugal  -> HTTP Error 404: Not Found
+  https://public.tableau.com/views/05_SKILLSINOCCUPATIONS_2026_Q3/Skillsinoccupations.csv  -> HTTP Error 404: Not Found
+  https://public.tableau.com/views/05_SKILLSINOCCUPATIONS_2026_Q3/Skillsinoccupations.csv?Country=Portugal  -> HTTP Error 404: Not Found
+  https://public.tableau.com/views/07_SKILLSINCOUNTRIES_2026_Q3/Skillsincountries.csv  -> HTTP Error 404: Not Found
+  https://public.tableau.com/views/07_SKILLSINCOUNTRIES_2026_Q3/Skillsincountries.csv?Country=Portugal  -> HTTP Error 404: Not Found
+  https://public.tableau.com/views/17_REGIONSANDOCCUPATIONS_2026_Q3/RegionsandOccupations.csv  -> HTTP Error 404: Not Found
+  https://public.tableau.com/views/17_REGIONSANDOCCUPATIONS_2026_Q3/RegionsandOccupations.csv?Country=Portugal  -> HTTP Error 404: Not Found
+  https://public.tableau.com/views/18_REGIONSANDSKILLS_2026_Q3/Regionsandskills.csv  -> HTTP Error 404: Not Found
+  https://public.tableau.com/views/18_REGIONSANDSKILLS_2026_Q3/Regionsandskills.csv?Country=Portugal  -> HTTP Error 404: Not Found
+
+--- RESULTADO QUE FUNCIONOU ---
+A exportação .csv das vistas não funciona (404; com ?:showVizHome=no devolve só "0-1,1-2 / 0,1",
+porque as vistas são dashboards, não folhas). MAS o livro completo descarrega-se em:
+  https://public.tableau.com/workbooks/<LIVRO>.twb      (devolve um .twbx = zip)
+e os metadados (lista de folhas) em:
+  https://public.tableau.com/profile/api/workbook/<LIVRO>
+Gravados aqui os 8 livros (*.twbx) e os metadados (*.info.json). Cada .twbx contém extractos
+.hyper com TODOS os dados (todos os países, incl. Portugal). Para os passar a CSV:
+  pip install tableauhyperapi   e ler cada .hyper (tabela "Extract"."Extract").
+Não foi feito nesta máquina (a instalação do pacote não foi autorizada).
+Perfil do autor: real.time.labour.market.intelligence (pode ter mais livros).
