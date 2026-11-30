@@ -30,3 +30,4 @@
 .ob-gl{padding-left:1.2em}.ob-gl small{color:var(--muted)}.ob-dev li{margin-bottom:8px}
 .ob-btn{display:inline-block;padding:9px 14px;border-radius:12px;background:var(--yellow,#f2b705);color:#18263b;text-decoration:none;font-weight:700}
 .ob-sim small{display:block;font-weight:400;font-size:.75rem;color:var(--muted);text-align:right}
+.ob-3c{columns:2;column-gap:18px}.ob-3c li{break-inside:avoid}@media (max-width:640px){.ob-3c{columns:1}}

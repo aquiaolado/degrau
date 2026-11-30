@@ -49,6 +49,7 @@
   function g2(D, p) { var c = cod(p); return c ? D.o.g2[c.slice(0, 2)] || null : null; }
   function i4(D, p) { var c = cod(p); return c ? D.o.i4[c] || null : null; }
   function emp(D, p, geo) { var g = g2(D, p); var e = g && g.emp && g.emp[geo]; return e && e[0] >= (geo === 'PT' ? 10 : 20) ? 100 * (e[1] - e[0]) / e[0] : null; }
+  function ced(D, p, geo) { var g = g2(D, p); var v = g && g.ced && g.ced[geo]; return v && v[0] > 0 ? 100 * (v[1] - v[0]) / v[0] : null; }
   function ocde(D, p) { var c = cod(p); return c ? D.o.fut.ocde[c.slice(0, 2)] : null; }
   function wef(D, p) { var c = cod(p), r = 0; if (!c) return 0; var L = D.o.fut.wef; ['cresce_pct', 'cresce_abs'].forEach(function (k) { L[k].forEach(function (x) { if (x[2].indexOf(c) >= 0) r = 1; }); }); ['cai_pct', 'cai_abs'].forEach(function (k) { L[k].forEach(function (x) { if (x[2].indexOf(c) >= 0) r = -1; }); }); return r; }
   function ela(D, p) { var c = cod(p); return c ? D.o.fut.ela[c] || null : null; }
@@ -66,12 +67,13 @@
     { id: 'prestigio', n: 'Ser reconhecido', d: 'Profissões com mais prestígio social, segundo estudos.',
       v: function (D, p) { var o = i4(D, p); return o && o.pr; },
       t: function (D, p) { var o = i4(D, p); return o && o.pr ? 'Prestígio ' + fmt(o.pr) + ' numa escala de 0 a 100' : null; }, f: function () { return 'siops'; } },
-    { id: 'futuro', n: 'Ter futuro', d: 'Cresceu nos últimos anos, as empresas preveem que cresça e as máquinas dificilmente a substituem.',
-      v: function (D, p, geo) { var e = emp(D, p, geo), r = ocde(D, p), w = wef(D, p); if (e == null && r == null) return null; return (e || 0) * 0.6 + (r != null ? (0.5 - r) * 100 : 0) + w * 15; },
+    { id: 'futuro', n: 'Ter futuro', d: 'Previsão oficial de crescimento até 2035, o que já cresceu desde 2021, o que as empresas preveem e o risco de automatização.',
+      v: function (D, p, geo) { var e = emp(D, p, geo), c = ced(D, p, geo), r = ocde(D, p), w = wef(D, p); if (e == null && r == null && c == null) return null; return (c != null ? c : 0) * 1.2 + (e || 0) * 0.3 + (r != null ? (0.5 - r) * 100 : 0) + w * 15; },
       t: function (D, p, geo) { var e = emp(D, p, geo), r = ocde(D, p), w = wef(D, p), s = [];
+        var c = ced(D, p, geo); if (c != null) s.push('previsão até 2035: ' + (c >= 0 ? '+' : '') + fmt(c) + ' %');
         if (e != null) s.push('emprego ' + (e >= 0 ? '+' : '') + fmt(e) + ' % desde 2021'); if (r != null) s.push('risco de automatização ' + fmt(r * 100) + ' %');
         if (w > 0) s.push('cresce nas previsões das empresas'); if (w < 0) s.push('cai nas previsões das empresas'); return s.join(' · ') || null; },
-      f: function () { return 'lfs'; } },
+      f: function () { return 'ced'; } },
     { id: 'estavel', n: 'Ter estabilidade', d: 'Menos contratos a prazo e menos desemprego.',
       v: function (D, p, geo) { var x = g1(D, p, geo); return x && x.temp != null ? -(x.temp + 2 * (x.des || 0)) : null; },
       t: function (D, p, geo) { var x = g1(D, p, geo); return x && x.temp != null ? fmt(x.temp) + ' % com contrato a prazo, ' + fmt(x.des, 1) + ' % no desemprego (grupo)' : null; }, f: function () { return 'lfs'; } },
