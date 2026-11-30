@@ -35,3 +35,6 @@ O Degrau quer ser **a** referência em Portugal para definir o percurso escolar 
 - Poupar tokens: uma thread de cada vez, nova a partir de resumo curto, sem capturas de ecrã, trabalho pesado em scripts no portátil, nada de começar sem o sim do Paulo.
 - Caixa comum entre projetos: repo asfeiras, ramo `fonte`, `docs/comum/caixa/`.
 - Perguntar antes de criar tarefas agendadas.
+
+## Mudança de pastas no portátil (30 Nov)
+O Paulo move o Ambiente de Trabalho para `C:\Users\aquia\Desktop\Sites\` (ex.: `Desktop\Sites\scraper de cearte`, `Desktop\Sites\degrau-catalogo\superior`). No repo não há caminhos a atualizar (verificado por grep). Falta, no portátil, depois de o Paulo avisar que acabou: atualizar as tarefas agendadas do Windows («Degrau - vigia DGES», publicação diária às 18h, recolhas) com o caminho novo, por Remote Control, num só passo.
