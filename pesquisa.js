@@ -23,7 +23,9 @@ cabeleireira:['cabeleireir'],barbeiro:['barbeiro','cabeleireir'],online:['distan
 psicologo:['psicologia'],psicologa:['psicologia'],advogado:['direito'],medico:['medicina'],professor:['educacao','ensino'],engenheiro:['engenharia']};
 const STOP=new Set(['de','da','do','das','dos','e','em','no','na','nos','nas','a','o','as','os','para','com','um','uma','curso','cursos','formacao','perto','quero','tirar','fazer']);
 // Atalhos para os guias: aparecem primeiro quando a pesquisa é sobre uma situação
-const GUIAS=[[['profissoes do futuro','profissoes em declinio','profissoes que vao acabar','empregos do futuro','automatizacao','falta de trabalhadores','emigrar'],'Profissões do futuro e em declínio','/profissoes/futuro/',1],
+const GUIAS=[[['o que me falta','escolher profissao pelo objetivo','tenho perfil para','serei capaz','que formacao preciso'],'O que me falta? Escolhe a profissão pelo objetivo','/interesses/objetivo/',1],
+[['profissoes que ganham mais','profissoes mais bem pagas','salarios','ganhar dinheiro','menos horas','prestigio','profissoes estaveis','trabalhar de casa'],'Profissões por objetivo: ganhar mais, menos horas, prestígio','/profissoes/ranking/',1],
+[['profissoes do futuro','profissoes em declinio','profissoes que vao acabar','empregos do futuro','automatizacao','falta de trabalhadores','emigrar'],'Profissões do futuro e em declínio','/profissoes/futuro/',1],
 [['painel de interesses','resultados dos testes','comparar testes','o meu painel','meu perfil'],'O meu painel: compara os teus resultados','/interesses/resultados/',1],
 [['teste completo','teste longo','interest profiler','onet','o*net'],'Teste completo de interesses (60 atividades)','/interesses/teste-completo/',1],
 [['forcas','o que faco bem','capacidades','competencias','jeito'],'As minhas forças','/interesses/as-minhas-forcas/',1],
