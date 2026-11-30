@@ -12,3 +12,8 @@
 .ob-b .ob-bar{flex:0 0 70px;height:10px;margin-top:6px;border-radius:6px;background:var(--chip);overflow:hidden}.ob-bar i{display:block;height:100%;background:var(--yellow,#f2b705)}
 .ob-pais{margin:8px 0 6px}.ob-pais select{font:inherit;padding:6px 10px;border-radius:10px;background:var(--surface);color:var(--fg);border:1px solid var(--line)}
 .ob-f li{margin-bottom:6px}.ob-lig a{display:inline-flex;flex-wrap:wrap;gap:4px 10px;padding:10px 14px;border-radius:14px;background:var(--soft);color:var(--fg);text-decoration:none;border-left:6px solid var(--yellow,#f2b705)}.ob-lig span{color:var(--muted)}
+.ob-ctl{display:flex;flex-wrap:wrap;gap:10px 16px;margin:10px 0}.ob-ctl label{display:flex;flex-direction:column;gap:4px;font-size:.88rem;color:var(--muted)}
+.ob-ctl select,.ob-ctl input{font:inherit;color:var(--fg);padding:7px 10px;border-radius:10px;background:var(--surface);border:1px solid var(--line);min-width:170px}
+.ob-r{list-style:none;margin:0;padding:0}.ob-r li{display:flex;gap:12px;align-items:flex-start;padding:9px 0;border-bottom:1px solid var(--line)}
+.ob-r li>div{flex:1;min-width:0}.ob-r b{display:block}.ob-r small{display:block;color:var(--muted);font-size:.86rem}
+.ob-r .ob-bar{flex:0 0 90px;height:10px;margin-top:7px;border-radius:6px;background:var(--chip);overflow:hidden}
