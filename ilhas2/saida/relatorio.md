@@ -58,7 +58,7 @@ python scripts\acores_certificar.py
 python scripts\acores_escolas.py
 python scripts\acores_drqpe.py
 ```
-Nota: `acores_drqpe.py` lê a morada de Angra da recolha de 25/11 (`degrau-recolhas-2026-11-25saidaservicos-emprego.json`). Sem esse ficheiro, essa morada fica `null`. As capturas do navegador estão em `ilhas2che
+Nota: `acores_drqpe.py` lê a morada de Angra da recolha de 25/11 (`degrau-recolhas-2026-11-25/saida/servicos-emprego.json`). Sem esse ficheiro, essa morada fica `null`. As capturas do navegador estão em `ilhas2/cache/navegador/`.
 avegador`.
 
 Para recolher de novo na Madeira, apagar `cache\u_*`. Nos Açores, é preciso refazer as capturas em `cache\navegador\`.
