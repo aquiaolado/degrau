@@ -80,6 +80,8 @@ const GUIAS=[[['o que me falta','escolher profissao pelo objetivo','tenho perfil
 [['40 horas','empresa','trabalhadores','formacao continua','cheque-formacao','cheque formacao'],'Tenho uma empresa','/guia/empresas/'],
 [['maiores de 23','cadeira','universidade senior','por gosto'],'Quero aprender por gosto ou voltar a estudar','/guia/aprender-por-gosto/'],
 [['gratis','gratuit','iefp'],'Formação grátis do IEFP perto de ti','/iefp/'],
+[['escola profissional acores','escola profissional madeira','escolas profissionais acores','escolas profissionais madeira','profij'],'Escolas profissionais nos Açores e na Madeira','/ilhas/escolas-profissionais/'],
+[['rede valorizar','reativar','qualifica.in','form.acores','rvcc acores','centro qualifica madeira'],'Programas de formação e RVCC nos Açores e na Madeira','/ilhas/programas/'],
 [['acores','madeira','ilha','funchal','ponta delgada'],'Formação nos Açores e na Madeira','/ilhas/']];
 // Intenções: palavras que dizem o TIPO de formação (curta, à noite, grátis, superior), não o tema.
 // Saem da pesquisa literal, dão atalhos e filtram os resultados.

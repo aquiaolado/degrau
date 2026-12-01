@@ -1,4 +1,4 @@
-# Estado do Degrau.eu (atualizado 1 Dez 2026)
+# Estado do Degrau.eu (atualizado 1 Dez 2026, fim do dia)
 
 Ler só este ficheiro ao começar. Detalhes em `docs/` e na memória do projeto. Português de Portugal, tratamento por «tu». Sem serviços pagos.
 
@@ -15,6 +15,7 @@ O Degrau quer ser **a** referência em Portugal para definir o percurso escolar 
 - Facebook/Instagram: publicação automática diária às 18h desde 25 Nov.
 - **Orientação à cabeça (1 Dez, plano «Crescer pelo Google», etapa 1):** «Começa aqui» no início (3 perguntas → o teu caminho, PR 115); /interesses/ = «Teste vocacional gratuito» com «O que fazer a seguir» nas 12 ferramentas (PR 116); salário (QP 2024, média do grupo CPP 2 dígitos, com aviso) em 262 das 301 profissões, título «quanto ganha em Portugal» (PR 117). 39 sem número: sem ISCO ou ISCO duvidoso (Editor, Engenheiro do ambiente). Script `build/scripts/orientar.py` (idempotente, antes de ligacoes.py). Resumo das pesquisas: /mnt/project-files/degrau/visitas/pesquisas-google-2026-12-01.md.
 - **Resultados de /interesses/ (1 Dez, PR desta thread):** painel com código de 3 letras, frase sobre o que se repete (tipos firmes / variam / ficam de fora) e confiança; profissões ordenadas pelo perfil junto com «porque aparece»; «E agora?» logo a seguir ao resumo, feito à medida (painel e cada ferramenta); «Como chegámos a este resultado» em cada ferramenta e no painel. Afinidade nova (igual em ferramentas.js, eu.js e objetivo.js): metade forma (correlação), metade gosto pelos 3 tipos principais da profissão. Teste, teste completo e teste que se adapta preferem frases ainda não vistas (localStorage degrau-vistas). Teste e «Isto ou aquilo» passam a carregar metodos.js (interesses_metodos.py).
+- **Açores e Madeira, redes de formação (1 Dez):** /ilhas/escolas-profissionais/ (16 escolas dos Açores com 54 cursos 2026/27; 11 da Madeira com 49 cursos 2025/26, a lista 2026/27 ainda não saiu), /ilhas/programas/ (PROFIJ, Reativar, QUALIFICA.IN, FORM.AÇORES, B1–B3, RVCC, Rede Valorizar, Centros Qualifica e IEM da Madeira); «Cursos a começar» de /ilhas/ renovado (14 Açores + 20 IQ). Script `build/scripts/ilhas_redes.py` (idempotente, depois do build), dados em `build/ilhas2/`. Os sites azores.gov.pt têm Cloudflare: para atualizar, abrir as páginas no navegador do portátil (scripts em recolhas-pc/ilhas2/). Por fazer: juntar as 15 entidades que só a DRQPE lista à lista geral; confirmar 3 ligações promotor→escola (A Ponte Norte→EP Ribeira Grande, ADLIP→EP Pico, ADISJ→EP São Jorge).
 - Sitemap dividido (índice + 5 ficheiros), Google leu com sucesso; CDN Hostinger desligada.
 
 ## Falta
