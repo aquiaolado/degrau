@@ -38,4 +38,4 @@ O Degrau quer ser **a** referência em Portugal para definir o percurso escolar 
 - Perguntar antes de criar tarefas agendadas.
 
 ## Mudança de pastas no portátil (30 Nov)
-Feito a 1 Dez: tarefas «Degrau - redes sociais» e «Degrau - vigia DGES» e os scripts dges_vigia.ps1 e recolha_pc_noturna.cmd já usam `Desktop\Sites\`. Falta só «Lagenda - recolha no PC»: corre com palavra-passe guardada, por isso o Paulo tem de a editar no Agendador de Tarefas (ação: `C:\Users\aquia\Desktop\Sites\scraper de cearte\recolha_pc_noturna.cmd`).
+Feito a 1 Dez: as 3 tarefas (redes sociais, vigia DGES, Lagenda) e os scripts já usam `Desktop\Sites\`. A tarefa Lagenda passou a correr só com a sessão do Paulo iniciada (bloqueada serve), sem palavra-passe guardada.
