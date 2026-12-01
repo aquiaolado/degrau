@@ -16,7 +16,7 @@ O Degrau quer ser **a** referência em Portugal para definir o percurso escolar 
 - Sitemap dividido (índice + 5 ficheiros), Google leu com sucesso; CDN Hostinger desligada.
 
 ## Falta
-- Site por ciclo (aprovado 1 Dez): lotes 1–3 feitos (PR 109 páginas de ciclo cheias, 110 «Estás aqui» em 33 667 páginas, 111 /para-pais/). Falta o lote 4: guias provas-escola (ModA/9.º) e alojamento; rascunhos em build/scripts/rascunhos/ciclos/, regras a confirmar nas fontes oficiais pelo portátil.
+- Site por ciclo (aprovado 1 Dez): lotes 1–4 feitos (PR 109–111; lote 4 no ramo `claude/lote4-guias`: /guia/provas-escola/ e /guia/alojamento-superior/). Rever as datas das provas de 2027 depois de 8 Dez (consulta pública). Páginas editadas à mão no HTML: se os scripts de ciclos voltarem a gerar estas páginas, juntar lá as ligações.
 - Dados europeus: concluir os 4 passos em `documentos/dados-europeus-resumo.md` (resumo em /mnt/project-files/degrau/documentos/).
 - Emails dos centros IEFP: só por pedido escrito ao IEFP (de qual@degrau.eu); texto por escrever se o Paulo quiser.
 - Recolhas pendentes no portátil e pendentes das personas (ver threads bloqueadas de 25–27 Nov).
@@ -38,4 +38,4 @@ O Degrau quer ser **a** referência em Portugal para definir o percurso escolar 
 - Perguntar antes de criar tarefas agendadas.
 
 ## Mudança de pastas no portátil (30 Nov)
-O Paulo move o Ambiente de Trabalho para `C:\Users\aquia\Desktop\Sites\` (ex.: `Desktop\Sites\scraper de cearte`, `Desktop\Sites\degrau-catalogo\superior`). No repo não há caminhos a atualizar (verificado por grep). Falta, no portátil, depois de o Paulo avisar que acabou: atualizar as tarefas agendadas do Windows («Degrau - vigia DGES», publicação diária às 18h, recolhas) com o caminho novo, por Remote Control, num só passo.
+Feito a 1 Dez: tarefas «Degrau - redes sociais» e «Degrau - vigia DGES» e os scripts dges_vigia.ps1 e recolha_pc_noturna.cmd já usam `Desktop\Sites\`. Falta só «Lagenda - recolha no PC»: corre com palavra-passe guardada, por isso o Paulo tem de a editar no Agendador de Tarefas (ação: `C:\Users\aquia\Desktop\Sites\scraper de cearte\recolha_pc_noturna.cmd`).
