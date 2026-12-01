@@ -13,6 +13,7 @@ O Degrau quer ser **a** referência em Portugal para definir o percurso escolar 
 - Composição em cartões em todo o site; ligação em todos os cartões; prazos por ciclo; simulador de candidatura; «Durante» do superior (/ja-estou-no-superior/).
 - Dados europeus: Cedefop até 2035; PR 106 (Eurostudent, OVATE, Eurograduate, PIAAC) em curso.
 - Facebook/Instagram: publicação automática diária às 18h desde 25 Nov.
+- **Orientação à cabeça (1 Dez, plano «Crescer pelo Google», etapa 1):** «Começa aqui» no início (3 perguntas → o teu caminho, PR 115); /interesses/ = «Teste vocacional gratuito» com «O que fazer a seguir» nas 12 ferramentas (PR 116); salário (QP 2024, média do grupo CPP 2 dígitos, com aviso) em 262 das 301 profissões, título «quanto ganha em Portugal» (PR 117). 39 sem número: sem ISCO ou ISCO duvidoso (Editor, Engenheiro do ambiente). Script `build/scripts/orientar.py` (idempotente, antes de ligacoes.py). Resumo das pesquisas: /mnt/project-files/degrau/visitas/pesquisas-google-2026-12-01.md.
 - Sitemap dividido (índice + 5 ficheiros), Google leu com sucesso; CDN Hostinger desligada.
 
 ## Falta
@@ -21,6 +22,11 @@ O Degrau quer ser **a** referência em Portugal para definir o percurso escolar 
 - Emails dos centros IEFP: só por pedido escrito ao IEFP (de qual@degrau.eu); texto por escrever se o Paulo quiser.
 - Recolhas pendentes no portátil e pendentes das personas (ver threads bloqueadas de 25–27 Nov).
 - Ofertas de formação no site (thread em revisão).
+
+## Seguintes do plano Google (não começados, esperar o sim do Paulo)
+- Calendário escolar 2026/27 (página nova, pico agosto–setembro).
+- Exames nacionais 2027 (datas, inscrição, notas) ligada às 733 páginas «que exames preciso».
+- Páginas de dúvidas de vida: «não sei o que quero fazer», «voltar a estudar», «mudar de profissão», que acolhem e encaminham.
 
 ## Em reflexão / à espera do Paulo
 - Estratégia de crescimento (atrair/reter/fazer falar/próximo degrau), prioridades 1–9, de 24 Nov.
