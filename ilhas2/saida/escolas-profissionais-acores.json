@@ -1,0 +1,815 @@
+{
+ "fontes": {
+  "lista_e_contactos": [
+   "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/",
+   "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/page/2/"
+  ],
+  "cursos": "https://certificar.azores.gov.pt/cursos-profissionais",
+  "cursos_titulo": "Escolas Profissionais — Oferta Formativa de Nível IV - 2026/2027"
+ },
+ "data_recolha": "2026-12-01",
+ "total": 16,
+ "escolas": [
+  {
+   "nome": "APRODAZ – Associação para a Promoção do Desenvolvimento dos Açores",
+   "natureza": null,
+   "morada": "Rua Ernesto do Canto, n.º 40",
+   "codigo_postal": "9500-312",
+   "freguesia": "Ponta Delgada",
+   "concelho": "Ponta Delgada",
+   "ilha": "São Miguel",
+   "telefone": "296304300",
+   "email": "geral@aprodaz.com",
+   "site": null,
+   "latitude": null,
+   "longitude": null,
+   "polos_fonte": null,
+   "fonte_url": "https://edu.azores.gov.pt/escolas/aprodaz-associacao-para-a-promocao-do-desenvolvimento-dos-acores/",
+   "fonte_lista": "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/",
+   "cursos_ano_letivo": null,
+   "cursos": null,
+   "fonte_cursos": null,
+   "promotor_no_certificar": null,
+   "correspondencia_certificar": null
+  },
+  {
+   "nome": "EP da Câmara de Comércio e Industria de Ponta Delgada",
+   "natureza": null,
+   "morada": "Edificio da Santa Casa da Misericórdia de Ponta Delgada - Campo de São Francisco",
+   "codigo_postal": "9500-153",
+   "freguesia": "Ponta Delgada",
+   "concelho": "Ponta Delgada",
+   "ilha": "São Miguel",
+   "telefone": "296287307",
+   "email": "epccipd@gmail.com",
+   "site": null,
+   "latitude": null,
+   "longitude": null,
+   "polos_fonte": null,
+   "fonte_url": "https://edu.azores.gov.pt/escolas/ep-da-camara-de-comercio-e-industria-de-ponta-delgada/",
+   "fonte_lista": "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/",
+   "cursos_ano_letivo": "2026/2027",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Secretariado Executivo",
+     "codigo": "346RA153",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Secretariado Executivo",
+     "concelho": "Ponta Delgada"
+    },
+    {
+     "curso": "Técnico/a de Vendas e Marketing",
+     "codigo": "341RA109",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Vendas e Marketing",
+     "concelho": "Ponta Delgada"
+    },
+    {
+     "curso": "Técnico/a de Contabilidade",
+     "codigo": "344RA112",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Contabilidade",
+     "concelho": "Ponta Delgada"
+    }
+   ],
+   "fonte_cursos": "https://certificar.azores.gov.pt/cursos-profissionais",
+   "promotor_no_certificar": "CÂMARA DO COMÉRCIO E INDÚSTRIA DE PONTA DELGADA - ESCOLA PROFISSIONAL",
+   "correspondencia_certificar": "nome"
+  },
+  {
+   "nome": "EP da Horta",
+   "natureza": null,
+   "morada": "Rua Dr. Neves - Palacete de Sant'ana",
+   "codigo_postal": "9900-163",
+   "freguesia": "Matriz",
+   "concelho": "Horta",
+   "ilha": "Faial",
+   "telefone": "292202080",
+   "email": "eph.secretaria@ephorta.pt",
+   "site": null,
+   "latitude": null,
+   "longitude": null,
+   "polos_fonte": null,
+   "fonte_url": "https://edu.azores.gov.pt/escolas/ep-da-horta/",
+   "fonte_lista": "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/",
+   "cursos_ano_letivo": "2026/2027",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Design de Comunicação Gráfica",
+     "codigo": "213RA091",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Design de Comunicação Gráfica",
+     "concelho": "Horta"
+    },
+    {
+     "curso": "Técnico/a de Proteção Civil",
+     "codigo": "861RA169",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Proteção Civil",
+     "concelho": "Horta"
+    },
+    {
+     "curso": "Técnico/a de Animação e Mediação Comunitária",
+     "codigo": "762RA166",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Animação e Mediação Comunitária",
+     "concelho": "Horta"
+    },
+    {
+     "curso": "Técnico/a de Desporto",
+     "codigo": "813RA146",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Desporto",
+     "concelho": "Horta"
+    }
+   ],
+   "fonte_cursos": "https://certificar.azores.gov.pt/cursos-profissionais",
+   "promotor_no_certificar": "E.P.H. - ESCOLA PROFISSIONAL DA HORTA",
+   "correspondencia_certificar": "nome"
+  },
+  {
+   "nome": "EP da Praia da Vitória",
+   "natureza": null,
+   "morada": "Rua S.Salvador, n.º 38",
+   "codigo_postal": "9760-541",
+   "freguesia": "Santa Cruz",
+   "concelho": "Praia da Vitória",
+   "ilha": "Terceira",
+   "telefone": "295540900",
+   "email": "geral@feppv.pt",
+   "site": null,
+   "latitude": null,
+   "longitude": null,
+   "polos_fonte": null,
+   "fonte_url": "https://edu.azores.gov.pt/escolas/ep-da-praia-da-vitoria/",
+   "fonte_lista": "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/",
+   "cursos_ano_letivo": "2026/2027",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Cozinha e Restauração",
+     "codigo": "811RA144",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Cozinha e Restauração",
+     "concelho": "Praia da Vitória"
+    },
+    {
+     "curso": "Técnico/a de Refrigeração e Climatização",
+     "codigo": "522064",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Refrigeração e Climatização",
+     "concelho": "Praia da Vitória"
+    },
+    {
+     "curso": "Técnico/a de Desenvolvimento de Software",
+     "codigo": "481RA116",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Desenvolvimento de Software",
+     "concelho": "Praia da Vitória"
+    },
+    {
+     "curso": "Técnico/a de Produção Agropecuária",
+     "codigo": "621RA204",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Produção Agropecuária",
+     "concelho": "Praia da Vitória"
+    },
+    {
+     "curso": "Técnico/a de Multimédia",
+     "codigo": "213RA104",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Multimédia",
+     "concelho": "Praia da Vitória"
+    }
+   ],
+   "fonte_cursos": "https://certificar.azores.gov.pt/cursos-profissionais",
+   "promotor_no_certificar": "FUNDAÇÃO DE ENSINO PROFISSIONAL DA PRAIA DA VITÓRIA",
+   "correspondencia_certificar": "nome"
+  },
+  {
+   "nome": "EP da Ribeira Grande",
+   "natureza": null,
+   "morada": "Rua de Nossa Senhora de Fátima s/n - Estrada Regional 1",
+   "codigo_postal": "9600-998",
+   "freguesia": "Rabo de Peixe",
+   "concelho": "Ribeira Grande",
+   "ilha": "São Miguel",
+   "telefone": "296491399",
+   "email": "eprg@fund-rg.com",
+   "site": null,
+   "latitude": null,
+   "longitude": null,
+   "polos_fonte": null,
+   "fonte_url": "https://edu.azores.gov.pt/escolas/ep-da-ribeira-grande/",
+   "fonte_lista": "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/",
+   "cursos_ano_letivo": "2026/2027",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Comércio",
+     "codigo": "341RA107",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Comércio",
+     "concelho": "Ribeira Grande"
+    },
+    {
+     "curso": "Técnico/a de Secretariado Executivo",
+     "codigo": "346RA153",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Secretariado Executivo",
+     "concelho": "Ribeira Grande"
+    },
+    {
+     "curso": "Técnico/a de Informática de Gestão",
+     "codigo": "481RA117",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Informática de Gestão",
+     "concelho": "Ribeira Grande"
+    },
+    {
+     "curso": "Técnico/a de Ação Educativa",
+     "codigo": "761RA165",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Ação Educativa",
+     "concelho": "Ribeira Grande"
+    },
+    {
+     "curso": "Técnico/a de Cozinha e Restauração",
+     "codigo": "811RA144",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Cozinha e Restauração",
+     "concelho": "Ribeira Grande"
+    },
+    {
+     "curso": "Técnico/a de Produção Agropecuária",
+     "codigo": "621RA204",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Produção Agropecuária",
+     "concelho": "Ribeira Grande"
+    }
+   ],
+   "fonte_cursos": "https://certificar.azores.gov.pt/cursos-profissionais",
+   "promotor_no_certificar": "A PONTE NORTE – COOPERATIVA DE ENSINO E DESENVOLVIMENTO DA RIBEIRA GRANDE, CIPRL",
+   "correspondencia_certificar": "nome"
+  },
+  {
+   "nome": "EP da Santa Casa da Misericórdia de Angra do Heroísmo",
+   "natureza": null,
+   "morada": "Largo de S.Carlos, n.º 74",
+   "codigo_postal": "9700-222",
+   "freguesia": "São Carlos",
+   "concelho": "Angra do Heroísmo",
+   "ilha": "Terceira",
+   "telefone": "295331622",
+   "email": "epscmah@mail.telepac.pt",
+   "site": null,
+   "latitude": null,
+   "longitude": null,
+   "polos_fonte": null,
+   "fonte_url": "https://edu.azores.gov.pt/escolas/ep-da-santa-casa-da-misericordia-de-angra-do-heroismo/",
+   "fonte_lista": "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/",
+   "cursos_ano_letivo": "2026/2027",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Gestão e Administração",
+     "codigo": "345RA113",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Gestão e Administração",
+     "concelho": "Angra do Heroísmo"
+    },
+    {
+     "curso": "Técnico/a de Turismo",
+     "codigo": "812RA145",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Turismo",
+     "concelho": "Angra do Heroísmo"
+    },
+    {
+     "curso": "Técnico/a de Organização de Eventos",
+     "codigo": "342RA172",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Organização de Eventos",
+     "concelho": "Angra do Heroísmo"
+    }
+   ],
+   "fonte_cursos": "https://certificar.azores.gov.pt/cursos-profissionais",
+   "promotor_no_certificar": "SANTA CASA DA MISERICÓRDIA DE ANGRA DO HEROÍSMO",
+   "correspondencia_certificar": "nome"
+  },
+  {
+   "nome": "EP da Santa Casa da Misericórdia de Ponta Delgada – MEP",
+   "natureza": null,
+   "morada": "Campo de São Francisco",
+   "codigo_postal": "9500-153",
+   "freguesia": "Ponta Delgada",
+   "concelho": "Ponta Delgada",
+   "ilha": "São Miguel",
+   "telefone": "296306420",
+   "email": "geral@mep-escolaprofissional.com",
+   "site": null,
+   "latitude": null,
+   "longitude": null,
+   "polos_fonte": null,
+   "fonte_url": "https://edu.azores.gov.pt/escolas/ep-da-santa-casa-da-misericordia-de-ponta-delgada-mep/",
+   "fonte_lista": "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/",
+   "cursos_ano_letivo": "2026/2027",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Serviços Jurídicos",
+     "codigo": "380372",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Serviços Jurídicos",
+     "concelho": "Ponta Delgada"
+    },
+    {
+     "curso": "Técnico/a de Ação Educativa",
+     "codigo": "761RA165",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Ação Educativa",
+     "concelho": "Ponta Delgada"
+    },
+    {
+     "curso": "Técnico/a Auxiliar de Saúde",
+     "codigo": "729RA250",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a Auxiliar de Saúde",
+     "concelho": "Ponta Delgada"
+    },
+    {
+     "curso": "Técnico/a de Produção Agropecuária",
+     "codigo": "621RA204",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Produção Agropecuária",
+     "concelho": "Ponta Delgada"
+    }
+   ],
+   "fonte_cursos": "https://certificar.azores.gov.pt/cursos-profissionais",
+   "promotor_no_certificar": "MEP - ESCOLA PROFISSIONAL DA SANTA CASA DA MISERICÓRDIA DE PONTA DELGADA",
+   "correspondencia_certificar": "nome"
+  },
+  {
+   "nome": "EP de Nordeste",
+   "natureza": null,
+   "morada": "Estrada Regional, n.º4",
+   "codigo_postal": "9630-250",
+   "freguesia": "Nordeste",
+   "concelho": "Nordeste",
+   "ilha": "São Miguel",
+   "telefone": "296480030",
+   "email": "geral@escolapnordeste.pt",
+   "site": null,
+   "latitude": null,
+   "longitude": null,
+   "polos_fonte": null,
+   "fonte_url": "https://edu.azores.gov.pt/escolas/ep-de-nordeste/",
+   "fonte_lista": "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/",
+   "cursos_ano_letivo": "2026/2027",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Proteção Civil",
+     "codigo": "861RA169",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Proteção Civil",
+     "concelho": "Nordeste"
+    },
+    {
+     "curso": "Técnico/a de Gestão e Administração",
+     "codigo": "345RA113",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Gestão e Administração",
+     "concelho": "Nordeste"
+    }
+   ],
+   "fonte_cursos": "https://certificar.azores.gov.pt/cursos-profissionais",
+   "promotor_no_certificar": "ESCOLA PROFISSIONAL DE NORDESTE",
+   "correspondencia_certificar": "nome"
+  },
+  {
+   "nome": "EP de São Jorge",
+   "natureza": null,
+   "morada": "Rua Dr. Leonel Nazário s/n",
+   "codigo_postal": "9800-556",
+   "freguesia": "Velas",
+   "concelho": "Velas",
+   "ilha": "São Jorge",
+   "telefone": "295430420",
+   "email": "dir.pedagogico@episj.com",
+   "site": null,
+   "latitude": null,
+   "longitude": null,
+   "polos_fonte": null,
+   "fonte_url": "https://edu.azores.gov.pt/escolas/ep-de-sao-jorge/",
+   "fonte_lista": "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/",
+   "cursos_ano_letivo": "2026/2027",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Mecatrónica Automóvel",
+     "codigo": "525RA130",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Mecatrónica Automóvel",
+     "concelho": "Velas"
+    },
+    {
+     "curso": "Técnico/a de Produção Agropecuária",
+     "codigo": "621RA204",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Produção Agropecuária",
+     "concelho": "Velas"
+    },
+    {
+     "curso": "Técnico/a de Ação Educativa",
+     "codigo": "761RA165",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Ação Educativa",
+     "concelho": "Velas"
+    }
+   ],
+   "fonte_cursos": "https://certificar.azores.gov.pt/cursos-profissionais",
+   "promotor_no_certificar": "ASSOCIAÇÃO PARA O DESENVOLVIMENTO DA ILHA DE SÃO JORGE",
+   "correspondencia_certificar": "nome"
+  },
+  {
+   "nome": "EP de Vila Franca do Campo",
+   "natureza": null,
+   "morada": "Estrada Real R/C",
+   "codigo_postal": "9680-108",
+   "freguesia": "Vila Franca do Campo",
+   "concelho": "Vila Franca do Campo",
+   "ilha": "São Miguel",
+   "telefone": "296583920",
+   "email": "geral@epvfc.com.pt",
+   "site": null,
+   "latitude": null,
+   "longitude": null,
+   "polos_fonte": null,
+   "fonte_url": "https://edu.azores.gov.pt/escolas/ep-de-vila-franca-do-campo/",
+   "fonte_lista": "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/",
+   "cursos_ano_letivo": "2026/2027",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Informática de Gestão",
+     "codigo": "481RA117",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Informática de Gestão",
+     "concelho": "Vila Franca do Campo"
+    },
+    {
+     "curso": "Técnico/a de Cozinha e Restauração",
+     "codigo": "811RA144",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Cozinha e Restauração",
+     "concelho": "Vila Franca do Campo"
+    },
+    {
+     "curso": "Esteticista",
+     "codigo": "815RA148",
+     "nivel": 4,
+     "saida_profissional": "Esteticista",
+     "concelho": "Vila Franca do Campo"
+    }
+   ],
+   "fonte_cursos": "https://certificar.azores.gov.pt/cursos-profissionais",
+   "promotor_no_certificar": "ESCOLA PROFISSIONAL DE VILA FRANCA DO CAMPO (S.C.M.V.F.C.)",
+   "correspondencia_certificar": "nome"
+  },
+  {
+   "nome": "EP do Pico",
+   "natureza": null,
+   "morada": "Rua D. Jaime Goulart, n.º1",
+   "codigo_postal": "9950-361",
+   "freguesia": "Madalena",
+   "concelho": "Madalena",
+   "ilha": "Pico",
+   "telefone": "292623661",
+   "email": "escolaprofissionalpico@gmail.com",
+   "site": null,
+   "latitude": 38.5316839,
+   "longitude": -28.5268807,
+   "polos_fonte": null,
+   "fonte_url": "https://edu.azores.gov.pt/escolas/ep-do-pico/",
+   "fonte_lista": "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/",
+   "cursos_ano_letivo": "2026/2027",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Sistemas de Computação e Redes",
+     "codigo": "481RA118",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Sistemas de Computação e Redes",
+     "concelho": "Madalena"
+    },
+    {
+     "curso": "Técnico/a de Turismo",
+     "codigo": "812RA145",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Turismo",
+     "concelho": "Madalena"
+    },
+    {
+     "curso": "Técnico/a de Comércio",
+     "codigo": "341RA107",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Comércio",
+     "concelho": "Madalena"
+    }
+   ],
+   "fonte_cursos": "https://certificar.azores.gov.pt/cursos-profissionais",
+   "promotor_no_certificar": "ASSOCIAÇÃO PARA O DESENVOLVIMENTO LOCAL DA ILHA DO PICO",
+   "correspondencia_certificar": "nome"
+  },
+  {
+   "nome": "EP do Sindicato de Escritório e Comércio da RAA (EPROSEC)",
+   "natureza": null,
+   "morada": "Rua Pe. António Vieira Gaspar, n.º1 - Milagres",
+   "codigo_postal": null,
+   "freguesia": "Ponta Delgada",
+   "concelho": "Ponta Delgada",
+   "ilha": "São Miguel",
+   "telefone": "296307690",
+   "email": "ep.eprosec@mail.telepac.pt",
+   "site": null,
+   "latitude": null,
+   "longitude": null,
+   "polos_fonte": null,
+   "fonte_url": "https://edu.azores.gov.pt/escolas/ep-do-sindicato-de-escritorio-e-comercio-da-raa-eprosec/",
+   "fonte_lista": "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/",
+   "cursos_ano_letivo": "2026/2027",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Gestão e Administração",
+     "codigo": "345RA113",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Gestão e Administração",
+     "concelho": "Ponta Delgada"
+    },
+    {
+     "curso": "Técnico/a de Desenvolvimento de Software",
+     "codigo": "481RA116",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Desenvolvimento de Software",
+     "concelho": "Ponta Delgada"
+    },
+    {
+     "curso": "Técnico/a de Informática de Gestão",
+     "codigo": "481RA117",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Informática de Gestão",
+     "concelho": "Ponta Delgada"
+    },
+    {
+     "curso": "Técnico/a de Turismo",
+     "codigo": "812RA145",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Turismo",
+     "concelho": "Ponta Delgada"
+    },
+    {
+     "curso": "Técnico/a de Animação e Mediação Comunitária",
+     "codigo": "762RA166",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Animação e Mediação Comunitária",
+     "concelho": "Ponta Delgada"
+    },
+    {
+     "curso": "Técnico/a de Ação Educativa",
+     "codigo": "761RA165",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Ação Educativa",
+     "concelho": "Ponta Delgada"
+    }
+   ],
+   "fonte_cursos": "https://certificar.azores.gov.pt/cursos-profissionais",
+   "promotor_no_certificar": "EPROSEC - ESCOLA PROFISSIONAL DO SINDICATO DOS PROFISSIONAIS DE ESCRITÓRIO, COMÉRCIO, INDÚSTRIA, TURISMO, SERVIÇOS E CORRELATIVOS DA REGIÃO AUTÓNOMA DOS AÇORES",
+   "correspondencia_certificar": "nome"
+  },
+  {
+   "nome": "EP Monsenhor João Mauricio de Amaral Ferreira",
+   "natureza": null,
+   "morada": "Rua 1.º Barão das Laranjeiras, n.º 12",
+   "codigo_postal": "9650-418",
+   "freguesia": "Povoação",
+   "concelho": "Povoação",
+   "ilha": "São Miguel",
+   "telefone": "296550020",
+   "email": "epp@eppovoacao.pt",
+   "site": null,
+   "latitude": null,
+   "longitude": null,
+   "polos_fonte": null,
+   "fonte_url": "https://edu.azores.gov.pt/escolas/ep-monsenhor-joao-mauricio-de-amaral-ferreira/",
+   "fonte_lista": "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/",
+   "cursos_ano_letivo": "2026/2027",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Apoio à Família e à Comunidade",
+     "codigo": "762RA184",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Apoio à Família e à Comunidade",
+     "concelho": "Povoação"
+    },
+    {
+     "curso": "Tecnico/a de Comunicação, Marketing, Relações-Públicas e Publicidade",
+     "codigo": "342RA111",
+     "nivel": 4,
+     "saida_profissional": "Tecnico/a de Comunicação, Marketing, Relações-Públicas e Publicidade",
+     "concelho": "Povoação"
+    },
+    {
+     "curso": "Técnico/a de Massagem de Estética e Bem-Estar",
+     "codigo": "815RA149",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Massagem de Estética e Bem-Estar",
+     "concelho": "Povoação"
+    },
+    {
+     "curso": "Técnico/a de Cozinha e Restauração",
+     "codigo": "811RA144",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Cozinha e Restauração",
+     "concelho": "Povoação"
+    }
+   ],
+   "fonte_cursos": "https://certificar.azores.gov.pt/cursos-profissionais",
+   "promotor_no_certificar": "ESCOLA PROFISSIONAL MONSENHOR JOÃO MAURÍCIO DE AMARAL FERREIRA",
+   "correspondencia_certificar": "nome"
+  },
+  {
+   "nome": "Escola de Formação Turistica e Hoteleira",
+   "natureza": null,
+   "morada": "Rua dos Clérigos, n.º4",
+   "codigo_postal": "9500-308",
+   "freguesia": "Ponta Delgada",
+   "concelho": "Ponta Delgada",
+   "ilha": "São Miguel",
+   "telefone": "296209180",
+   "email": "escolahoteleira@mail.telepac.pt",
+   "site": null,
+   "latitude": null,
+   "longitude": null,
+   "polos_fonte": null,
+   "fonte_url": "https://edu.azores.gov.pt/escolas/escola-de-formacao-turistica-e-hoteleira/",
+   "fonte_lista": "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/",
+   "cursos_ano_letivo": "2026/2027",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Cozinha e Restauração",
+     "codigo": "811RA144",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Cozinha e Restauração",
+     "concelho": "Ponta Delgada"
+    },
+    {
+     "curso": "Técnico/a de Turismo",
+     "codigo": "812RA145",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Turismo",
+     "concelho": "Ponta Delgada"
+    }
+   ],
+   "fonte_cursos": "https://certificar.azores.gov.pt/cursos-profissionais",
+   "promotor_no_certificar": "ESCOLA DE FORMAÇÃO TURÍSTICA DOS AÇORES",
+   "correspondencia_certificar": "nome"
+  },
+  {
+   "nome": "Escola de Novas Tecnologias dos Açores (ENTA)",
+   "natureza": null,
+   "morada": "Edifício INOVA, Estrada de São Gonçalo - s/n",
+   "codigo_postal": "9504-540",
+   "freguesia": "Ponta Delgada",
+   "concelho": "Ponta Delgada",
+   "ilha": "São Miguel",
+   "telefone": "296650660",
+   "email": "pribeiromendes@enta.pt",
+   "site": null,
+   "latitude": null,
+   "longitude": null,
+   "polos_fonte": null,
+   "fonte_url": "https://edu.azores.gov.pt/escolas/escola-de-novas-tecnologias-dos-acores-enta/",
+   "fonte_lista": "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/",
+   "cursos_ano_letivo": "2026/2027",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Sistemas de Computação e Redes",
+     "codigo": "481RA118",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Sistemas de Computação e Redes",
+     "concelho": "Ponta Delgada"
+    },
+    {
+     "curso": "Tecnico/a de Comunicação, Marketing, Relações-Públicas e Publicidade",
+     "codigo": "342RA111",
+     "nivel": 4,
+     "saida_profissional": "Tecnico/a de Comunicação, Marketing, Relações-Públicas e Publicidade",
+     "concelho": "Ponta Delgada"
+    },
+    {
+     "curso": "Técnico/a de Indústrias Alimentares",
+     "codigo": "541RA132",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Indústrias Alimentares",
+     "concelho": "Ponta Delgada"
+    }
+   ],
+   "fonte_cursos": "https://certificar.azores.gov.pt/cursos-profissionais",
+   "promotor_no_certificar": "ESCOLA DE NOVAS TECNOLOGIAS DOS AÇORES",
+   "correspondencia_certificar": "nome"
+  },
+  {
+   "nome": "Inetese-Instituto de Educação Técnica Açores",
+   "natureza": null,
+   "morada": "Polo de Ponta Delgada:",
+   "codigo_postal": null,
+   "freguesia": null,
+   "concelho": null,
+   "ilha": null,
+   "telefone": "296384122 / 295218103",
+   "email": "lagoa@ineteseacores.pt",
+   "site": "http://www.ineteseacores.pt",
+   "latitude": null,
+   "longitude": null,
+   "polos_fonte": [
+    [
+     "Ponta Delgada",
+     "296 384 122"
+    ],
+    [
+     "Angra do Heroísmo",
+     "295 218 103"
+    ]
+   ],
+   "fonte_url": "https://edu.azores.gov.pt/escolas/inetese-instituto-de-educacao-tecnica-acores/",
+   "fonte_lista": "https://edu.azores.gov.pt/escolas/categorias_escolas/escolas-profissionais/",
+   "cursos_ano_letivo": "2026/2027",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Ação Educativa",
+     "codigo": "761RA165",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Ação Educativa",
+     "concelho": "Lagoa"
+    },
+    {
+     "curso": "Técnico/a Auxiliar de Saúde",
+     "codigo": "729RA250",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a Auxiliar de Saúde",
+     "concelho": "Lagoa"
+    },
+    {
+     "curso": "Técnico/a de Vendas e Marketing",
+     "codigo": "341RA109",
+     "nivel": 4,
+     "saida_profissional": "Técnico/a de Vendas e Marketing",
+     "concelho": "Angra do Heroísmo"
+    }
+   ],
+   "fonte_cursos": "https://certificar.azores.gov.pt/cursos-profissionais",
+   "promotor_no_certificar": "INETESE AÇORES - ASSOCIAÇÃO PARA O ENSINO E FORMAÇÃO",
+   "correspondencia_certificar": "nome"
+  }
+ ],
+ "oferta_2026_27_de_promotores_fora_da_lista": [
+  {
+   "promotor": "ADFMA - ASSOCIAÇÃO PARA O DESENVOLVIMENTO E FORMAÇÃO DO MAR DOS AÇORES",
+   "polos": [
+    {
+     "concelho": "Horta",
+     "cursos": [
+      {
+       "codigo": "525RA197",
+       "curso": "Técnico/a de Mecânica de Construção e Reparação Naval"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "promotor": "CENTRO DE QUALIFICAÇÃO DOS AÇORES, IPRA",
+   "polos": [
+    {
+     "concelho": "Ponta Delgada",
+     "cursos": [
+      {
+       "codigo": null,
+       "curso": "Técnico/a de Eletrónica e Comunicações"
+      },
+      {
+       "codigo": null,
+       "curso": "Esteticista"
+      },
+      {
+       "codigo": null,
+       "curso": "Técnico/a de Manutenção Industrial/Mecatrónica"
+      },
+      {
+       "codigo": null,
+       "curso": "Técnico/a de Aprovisionamento e Venda de Peças"
+      },
+      {
+       "codigo": null,
+       "curso": "Técnico/a de Projeto e Modelação Digital da Construção Civil"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "nota": "natureza (pública/privada) não é indicada no Portal da Educação: fica null. Coordenadas só quando o ponto do mapa é exclusivo da escola."
+}

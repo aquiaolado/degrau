@@ -1,0 +1,83 @@
+{
+ "fonte": "https://www.iem.madeira.gov.pt/atendimento",
+ "data_recolha": "2026-12-01",
+ "total": 5,
+ "servicos": [
+  {
+   "entidade": "Instituto de Emprego da Madeira, IP-RAM",
+   "email": null,
+   "latitude": null,
+   "longitude": null,
+   "url": "https://www.iem.madeira.gov.pt/atendimento",
+   "nome": "Instituto de Emprego da Madeira - Serviços Centrais",
+   "tipo": "Serviços centrais / atendimento (IEM)",
+   "morada": "Rua do Hospital Velho n.º 26, Funchal (junto ao mercado municipal)",
+   "codigo_postal": null,
+   "concelho": "Funchal",
+   "telefone": "291 145 740",
+   "horario": "dias úteis entre as 9h00-16h00 (aberto na hora do almoço)",
+   "ilha": "Madeira"
+  },
+  {
+   "entidade": "Instituto de Emprego da Madeira, IP-RAM",
+   "email": null,
+   "latitude": null,
+   "longitude": null,
+   "url": "https://www.iem.madeira.gov.pt/atendimento",
+   "nome": "Instituto de Emprego da Madeira - Loja do Cidadão",
+   "tipo": "Serviços centrais / atendimento (IEM)",
+   "morada": "Avenida Arriaga n.º 42 – A – R/C – Balcão n.º 17",
+   "codigo_postal": null,
+   "concelho": null,
+   "telefone": null,
+   "horario": "de 2ª a 6º Feira das 8h30 - 19h30 e Sábados das 8h30 - 13h30",
+   "ilha": "Madeira"
+  },
+  {
+   "entidade": "Instituto de Emprego da Madeira, IP-RAM",
+   "email": null,
+   "latitude": null,
+   "longitude": null,
+   "url": "https://www.iem.madeira.gov.pt/atendimento",
+   "nome": "Núcleo de Atendimento do IEM - Machico (Casa do Povo de Machico)",
+   "tipo": "Núcleo de atendimento (IEM)",
+   "morada": "Rua Infante D. Henrique, n.º 29",
+   "codigo_postal": "9200-109",
+   "concelho": "Machico",
+   "telefone": null,
+   "horario": "terças-feiras entre as 10h-12h30 e 14h-16h.",
+   "ilha": "Madeira"
+  },
+  {
+   "entidade": "Instituto de Emprego da Madeira, IP-RAM",
+   "email": null,
+   "latitude": null,
+   "longitude": null,
+   "url": "https://www.iem.madeira.gov.pt/atendimento",
+   "nome": "Núcleo de Atendimento do IEM - Ribeira Brava (Junta de Freguesia da Ribeira Brava)",
+   "tipo": "Núcleo de atendimento (IEM)",
+   "morada": "Estrada Comandante Camacho Freitas, n.º 9",
+   "codigo_postal": "9350-209",
+   "concelho": "Ribeira Brava",
+   "telefone": null,
+   "horario": "sextas-feiras entre as 10h-12h.",
+   "ilha": "Madeira"
+  },
+  {
+   "entidade": "Instituto de Emprego da Madeira, IP-RAM",
+   "email": null,
+   "latitude": null,
+   "longitude": null,
+   "url": "https://www.iem.madeira.gov.pt/atendimento",
+   "nome": "Núcleo de Atendimento do IEM - Porto Moniz (Serviço Local da Segurança Social do Porto Moniz)",
+   "tipo": "Núcleo de atendimento (IEM)",
+   "morada": "Rua dos Capitães, 9A",
+   "codigo_postal": "9270-051",
+   "concelho": "Porto Moniz",
+   "telefone": null,
+   "horario": "primeira quarta-feira de cada mês, das 10h-12h.",
+   "ilha": "Madeira"
+  }
+ ],
+ "falhas": []
+}

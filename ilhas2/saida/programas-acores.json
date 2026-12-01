@@ -1,0 +1,118 @@
+{
+ "data_recolha": "2026-12-01",
+ "total": 13,
+ "programas": [
+  {
+   "nome": "PROFIJ — Programa Formativo de Inserção de Jovens (cursos de formação profissional)",
+   "descricao": "Os Cursos de Formação Profissional inseridos no Programa Formativo de Inserção de Jovens (PROFIJ) assumem-se como um itinerário formativo promotor do sucesso educativo dos jovens e, ao mesmo tempo, como um instrumento que contraria o abandono escolar precoce, permitindo a manutenção de jovens no sistema educativo, em linha com o Eixo 1 do Plano Integrado de Promoção do Sucesso Escolar – ProSucesso – Foco na qualidade das aprendizagens dos alunos. Assim, os cursos de formação profissional no âmbito deste programa, constituem-se como uma modalidade de ensino ao dispor dos jovens que pretendem concluir os estudos de nível básico ou secundário, com recurso a um percurso escolar de caráter…",
+   "destinatarios": null,
+   "niveis_referidos": [
+    "II",
+    "IV"
+   ],
+   "url": "https://edu.azores.gov.pt/seccoes/cursos-de-formacao-profissional-do-profij/"
+  },
+  {
+   "nome": "Programa REATIVAR (educação e formação de adultos, cursos EFA regionais)",
+   "descricao": "A Portaria nº 107/2009 regulamenta os cursos de educação e formação de adultos instituindo novas modalidades específicas de formação académica e qualificação profissional, mais diversificadas e flexíveis. O Programa REATIVAR criado pela Portaria n.º 82/2003, de 16 de Outubro e posteriormente modificado pela Portaria n.º 71/2006, de 24 de Agosto, foi recentemente alterado pela Portaria n.º 107/2009, de 28 de Dezembro, permitindo a adequação da educação de adultos na Região Autónoma dos Açores (RAA) aos cursos EFA, de âmbito nacional, e a criação de uma resposta articulada e flexível, ao criar novas modalidades específicas de formação e qualificação, garantindo uma maior escolha de percursos…",
+   "destinatarios": null,
+   "niveis_referidos": null,
+   "url": "https://certificar.azores.gov.pt/p/reativar"
+  },
+  {
+   "nome": "QUALIFICA.IN",
+   "descricao": "A medida QUALIFICA.IN tem como principais objetivos, os seguintes: a) Qualificar a população ativa, contribuindo para o desenvolvimento das suas competências básicas e, ou, específicas, promovendo a respetiva manutenção e, ou, inserção, ou reinserção, no mercado de trabalho; b) Aumentar a qualidade e a produtividade da população ativa, promovendo a melhoria do seu desempenho profissional; c) Proporcionar uma oferta de percursos de qualificação, que atendam às transformações tecnológicas, organizacionais, económicas e legais, através de programas de formação e de qualificação intensivos, adequados às especificidades inerentes a cada setor de atividade económica. b) Ativos desempregados, com…",
+   "destinatarios": "A medida QUALIFICA.IN, tem como destinatários, os seguintes: a) Ativos empregados, com idade igual ou superior a 18 anos; b) Ativos desempregados, com idade igual ou superior a 18 anos, inscritos nos serviços públicos de emprego da Região Autónoma dos Açores.",
+   "niveis_referidos": null,
+   "url": "https://certificar.azores.gov.pt/p/qualifica-in"
+  },
+  {
+   "nome": "FORM.AÇORES",
+   "descricao": "Qualificar e requalificar a população ativa empregada, desenvolvendo competências que propiciem a melhoria do seu desempenho profissional e a sua permanência no mercado de trabalho; Promover o ajustamento entre a oferta e a procura de formação e potenciar a sua adequação às necessidades das empresas e do mercado de trabalho; Contribuir para a melhoria da produtividade e competitividade das empresas, através do reforço da qualificação profissional dos seus trabalhadores; Incentivar os percursos de aprendizagem ao longo da vida, bem como o desenvolvimento pessoal dos ativos empregados; A formação apoiada no âmbito da FORM.AÇORES destina-se a ativos empregados, com idade igual ou superior a 18…",
+   "destinatarios": "A formação apoiada no âmbito da FORM.AÇORES destina-se a ativos empregados, com idade igual ou superior a 18 anos. São beneficiárias da FORM.AÇORES as entidades empregadoras de natureza privada, incluindo as do setor social, que tenham sede ou estabelecimento estável na Região Autónoma dos Açores, cujos trabalhadores participem na formação apoiada. Na modalidade FORM.AÇORES Qualificação a entidade empregadora não pode beneficiar, em simultâneo, de medida que permita a suspensão de contratos de…",
+   "niveis_referidos": null,
+   "url": "https://certificar.azores.gov.pt/p/formacores"
+  },
+  {
+   "nome": "Formação Pedagógica Inicial de Formadores (FPIF)",
+   "descricao": "Indivíduos que pretendam adquirir o Certificado de Competências Pedagógicas (CCP) para exercer a atividade de formador; Todas as pessoas que exerçam a atividade de formador, a título permanente ou eventual, qualquer que seja a natureza da entidade formadora, modalidade, contexto, área de formação ou fonte de financiamento, exceto os detentores de habilitação profissional para a docência, os docentes do ensino superior universitário e politécnico e os responsáveis da administração educacional e das atividades de formação avançada para o sistema científico e tecnológico. Preferencialmente, uma qualificação de nível superior que implica uma formação científica, técnica, tecnológica e prática,…",
+   "destinatarios": "Indivíduos que pretendam adquirir o Certificado de Competências Pedagógicas (CCP) para exercer a atividade de formador; Todas as pessoas que exerçam a atividade de formador, a título permanente ou eventual, qualquer que seja a natureza da entidade formadora, modalidade, contexto, área de formação ou fonte de financiamento, exceto os detentores de habilitação profissional para a docência, os docentes do ensino superior universitário e politécnico e os responsáveis da administração educacional e…",
+   "niveis_referidos": null,
+   "url": "https://certificar.azores.gov.pt/p/fpif"
+  },
+  {
+   "nome": "Cursos profissionais das escolas profissionais (nível IV)",
+   "descricao": "Oferta formativa de nível IV das escolas profissionais da Região, publicada anualmente pela DRQPE no portal CERTIFICAR (lista em escolas-profissionais-acores.json).",
+   "destinatarios": null,
+   "niveis_referidos": [
+    "IV"
+   ],
+   "url": "https://certificar.azores.gov.pt/cursos-profissionais"
+  },
+  {
+   "nome": "Curso B2 e B3",
+   "descricao": "Certificar e qualificar os utentes com competências escolares equivalentes ao 6º e 9º Anos de Escolaridade.",
+   "destinatarios": null,
+   "niveis_referidos": null,
+   "url": "https://emprego.azores.gov.pt/medidas-qualificacao/b2-e-b3/",
+   "medida_drqpe": "cursos-abc"
+  },
+  {
+   "nome": "Curso B1",
+   "descricao": "Certificar e qualificar os utentes com competências escolares equivalentes ao 4.º ano de escolaridade",
+   "destinatarios": null,
+   "niveis_referidos": null,
+   "url": "https://emprego.azores.gov.pt/medidas-qualificacao/curso-b1/",
+   "medida_drqpe": "cursos-abc"
+  },
+  {
+   "nome": "RVCC Secundário Profissional",
+   "descricao": "Processo de reconhecimento dos conhecimentos e das competências adquiridas pelos adultos ao longo da sua vida, equivalentes ao 12 º ano de escolaridade, que não possuam certificação na sua área profissional.",
+   "destinatarios": null,
+   "niveis_referidos": null,
+   "url": "https://emprego.azores.gov.pt/medidas-qualificacao/rvcc-secundario-profissional/",
+   "medida_drqpe": "rvcc"
+  },
+  {
+   "nome": "RVCC Secundário Escolar",
+   "descricao": "Processo de reconhecimento dos conhecimentos e das competências adquiridas pelos adultos ao longo da sua vida equivalentes ao 12.º ano de escolaridade",
+   "destinatarios": null,
+   "niveis_referidos": null,
+   "url": "https://emprego.azores.gov.pt/medidas-qualificacao/rvcc-secundario-escolar/",
+   "medida_drqpe": "rvcc"
+  },
+  {
+   "nome": "RVCC Básico Profissional",
+   "descricao": "Processo de reconhecimento dos conhecimentos e das competências adquiridas pelos adultos ao longo da sua vida equivalentes ao 9 º ano de escolaridade, que não possuem certificação na sua área profissional.",
+   "destinatarios": null,
+   "niveis_referidos": null,
+   "url": "https://emprego.azores.gov.pt/medidas-qualificacao/rvcc-basico-profissional/",
+   "medida_drqpe": "rvcc"
+  },
+  {
+   "nome": "RVCC Básico",
+   "descricao": "Processo de reconhecimento dos conhecimentos e das competências adquiridas pelos adultos ao longo da sua vida equivalentes ao 9.º ano de escolaridade",
+   "destinatarios": null,
+   "niveis_referidos": null,
+   "url": "https://emprego.azores.gov.pt/medidas-qualificacao/rvcc-basico/",
+   "medida_drqpe": "rvcc"
+  },
+  {
+   "nome": "Formação Modular",
+   "descricao": "Ações de Formação de Curta Duração, segundo o Catálogo Nacional de Qualificações.",
+   "destinatarios": null,
+   "niveis_referidos": null,
+   "url": "https://emprego.azores.gov.pt/medidas-qualificacao/formacao-modular/",
+   "medida_drqpe": "formacao-modular"
+  }
+ ],
+ "fontes": [
+  "https://edu.azores.gov.pt/seccoes/cursos-de-formacao-profissional-do-profij/",
+  "https://certificar.azores.gov.pt/p/reativar",
+  "https://certificar.azores.gov.pt/p/qualifica-in",
+  "https://certificar.azores.gov.pt/p/formacores",
+  "https://certificar.azores.gov.pt/p/fpif",
+  "https://emprego.azores.gov.pt/qualificacao/medidas-de-qualificacao/"
+ ],
+ "nota": "Só modalidades com página oficial encontrada. \"Aprendizagem\" e \"Programa Qualificar\" não aparecem nas fontes regionais consultadas."
+}

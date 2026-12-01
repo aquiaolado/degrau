@@ -1,0 +1,693 @@
+{
+ "fontes": {
+  "rede": "https://www.madeira.gov.pt/dre/Estrutura/DRE/Areas/Educa%C3%A7%C3%A3o-e-Ensino/Ensino-Secund%C3%A1rio/ctl/Read/mid/6293/InformacaoId/44793/UnidadeOrganicaId/32/CatalogoId/0",
+  "contactos": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+  "cursos": "https://www.madeira.gov.pt//Portals/15/documentos/2_EducacaoEnsino/Ensino_EB_ES/Documentos/2025-2026/CP25-26-b.pdf",
+  "cursos_ano_letivo": "2025/2026"
+ },
+ "data_recolha": "2026-12-01",
+ "total": 11,
+ "escolas": [
+  {
+   "nome": "Escola Profissional Dr. Sérgio Teixeira",
+   "nome_no_pdf_contactos": "Escola Profissional Dr. Sérgio Teixeira",
+   "natureza": "Privado",
+   "morada": "Parque Empresarial Zona Oeste Pezo, Lote Nº 6 - Edifício O Liberal",
+   "freguesia": "Câmara de Lobos",
+   "codigo_postal": "9304-006",
+   "localidade_postal": null,
+   "concelho": "Câmara de Lobos",
+   "ilha": "Madeira",
+   "telefone": "291 143 052 / 291 143 053",
+   "email": "geral@epst.pt",
+   "site": "https://epst-pt.webnode.pt/",
+   "latitude": null,
+   "longitude": null,
+   "fonte_url": "https://www.madeira.gov.pt/dre/Estrutura/DRE/Areas/Educa%C3%A7%C3%A3o-e-Ensino/Ensino-Secund%C3%A1rio/ctl/Read/mid/6293/InformacaoId/44793/UnidadeOrganicaId/32/CatalogoId/0",
+   "fonte_contactos": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+   "cursos_ano_letivo": "2025/2026",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Marketing",
+     "nivel": 4,
+     "area_formacao": "341 - Comércio",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Marketing"
+    },
+    {
+     "curso": "Técnico/a de Informática - Instalação e Gestão de Redes",
+     "nivel": 4,
+     "area_formacao": "481 - Ciências Informáticas",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Informática - Instalação e Gestão de Redes"
+    },
+    {
+     "curso": "Técnico/a de Ação Educativa",
+     "nivel": 4,
+     "area_formacao": "761 - Serviços de Apoio a Crianças e Jovens",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Ação Educativa"
+    },
+    {
+     "curso": "Técnico/a de Desporto",
+     "nivel": 4,
+     "area_formacao": "813 - Desporto",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Desporto"
+    }
+   ],
+   "fonte_cursos": "https://www.madeira.gov.pt//Portals/15/documentos/2_EducacaoEnsino/Ensino_EB_ES/Documentos/2025-2026/CP25-26-b.pdf",
+   "nota": null
+  },
+  {
+   "nome": "Conservatório - Escola Profissional das Artes da Madeira, Eng.º Luiz Peter Clode",
+   "nome_no_pdf_contactos": "Conservatório - Escola Profissional Artes da Madeira, Eng.º Luiz Peter Clode",
+   "natureza": "Público",
+   "morada": "Avenida Luis de Camões nº 1",
+   "freguesia": "Sé",
+   "codigo_postal": "9004-517",
+   "localidade_postal": "Funchal",
+   "concelho": "Funchal",
+   "ilha": "Madeira",
+   "telefone": "291200590",
+   "email": "geral.cepam@edu.madeira.gov.pt",
+   "site": "https://www.conservatorioescoladasartes.com/",
+   "latitude": null,
+   "longitude": null,
+   "fonte_url": "https://www.madeira.gov.pt/dre/Estrutura/DRE/Areas/Educa%C3%A7%C3%A3o-e-Ensino/Ensino-Secund%C3%A1rio/ctl/Read/mid/6293/InformacaoId/44793/UnidadeOrganicaId/32/CatalogoId/0",
+   "fonte_contactos": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+   "cursos_ano_letivo": "2025/2026",
+   "cursos": [
+    {
+     "curso": "Instrumentista de Cordas e Teclas",
+     "nivel": 4,
+     "area_formacao": "212 - Artes do Espetáculo",
+     "n_turmas": "1",
+     "saida_profissional": "Instrumentista de Cordas e Teclas"
+    },
+    {
+     "curso": "Instrumentista de Jazz",
+     "nivel": 4,
+     "area_formacao": "212 - Artes do Espetáculo",
+     "n_turmas": "1",
+     "saida_profissional": "Instrumentista de Jazz"
+    },
+    {
+     "curso": "Instrumentista de Sopro e Percussão",
+     "nivel": 4,
+     "area_formacao": "212 - Artes do Espetáculo",
+     "n_turmas": "1",
+     "saida_profissional": "Instrumentista de Sopro e Percussão"
+    },
+    {
+     "curso": "Intérprete/Ator/Atriz",
+     "nivel": 4,
+     "area_formacao": "212 - Artes do Espetáculo",
+     "n_turmas": "1",
+     "saida_profissional": "Intérprete/Ator/Atriz"
+    },
+    {
+     "curso": "Intérprete de Dança Contemporânea",
+     "nivel": 4,
+     "area_formacao": "212 - Artes do Espetáculo",
+     "n_turmas": "1",
+     "saida_profissional": "Intérprete de Dança Contemporânea"
+    },
+    {
+     "curso": "Técnico/a de Animação 2D e 3D",
+     "nivel": 4,
+     "area_formacao": "213 - Audiovisuais e Produção dos Media",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Animação 2D e 3D"
+    },
+    {
+     "curso": "Técnico/a Multimédia",
+     "nivel": 4,
+     "area_formacao": "213 - Audiovisuais e Produção dos Media",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a Multimédia"
+    }
+   ],
+   "fonte_cursos": "https://www.madeira.gov.pt//Portals/15/documentos/2_EducacaoEnsino/Ensino_EB_ES/Documentos/2025-2026/CP25-26-b.pdf",
+   "nota": null
+  },
+  {
+   "nome": "Escola da APEL",
+   "nome_no_pdf_contactos": "Escola da APEL",
+   "natureza": "Privado",
+   "morada": "Caminho dos Saltos N.º 6",
+   "freguesia": "Imaculado Coração de Maria",
+   "codigo_postal": "9050-219",
+   "localidade_postal": null,
+   "concelho": "Funchal",
+   "ilha": "Madeira",
+   "telefone": "291 740 470",
+   "email": "geral@escola-apel.com",
+   "site": "https://www.escola-apel.com",
+   "latitude": null,
+   "longitude": null,
+   "fonte_url": "https://www.madeira.gov.pt/dre/Estrutura/DRE/Areas/Educa%C3%A7%C3%A3o-e-Ensino/Ensino-Secund%C3%A1rio/ctl/Read/mid/6293/InformacaoId/44793/UnidadeOrganicaId/32/CatalogoId/0",
+   "fonte_contactos": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+   "cursos_ano_letivo": "2025/2026",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Multimédia",
+     "nivel": 4,
+     "area_formacao": "213 - Audiovisuais e Produção dos Media",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Multimédia"
+    },
+    {
+     "curso": "Técnico/a de Gestão e Programação de Sistemas Informáticos",
+     "nivel": 4,
+     "area_formacao": "481 - Ciências Informáticas",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Gestão e Programação de Sistemas Informáticos"
+    },
+    {
+     "curso": "Técnico/a de Desporto",
+     "nivel": 4,
+     "area_formacao": "813 - Desporto",
+     "n_turmas": "2",
+     "saida_profissional": "Técnico/a de Desporto"
+    }
+   ],
+   "fonte_cursos": "https://www.madeira.gov.pt//Portals/15/documentos/2_EducacaoEnsino/Ensino_EB_ES/Documentos/2025-2026/CP25-26-b.pdf",
+   "nota": null
+  },
+  {
+   "nome": "Escola de Hotelaria e Turismo da Madeira",
+   "nome_no_pdf_contactos": "Escola de Hotelaria e Turismo da Madeira",
+   "natureza": "Privado",
+   "morada": "Travessa dos Piornais, 33 - Martinho",
+   "freguesia": "São São Martinho",
+   "codigo_postal": "9000-246",
+   "localidade_postal": "Funchal",
+   "concelho": "Funchal",
+   "ilha": "Madeira",
+   "telefone": "291 764393",
+   "email": "ehtm@ehtm.madeira.gov.pt",
+   "site": "www.madeira.gov.pt/ehtm/",
+   "latitude": null,
+   "longitude": null,
+   "fonte_url": "https://www.madeira.gov.pt/dre/Estrutura/DRE/Areas/Educa%C3%A7%C3%A3o-e-Ensino/Ensino-Secund%C3%A1rio/ctl/Read/mid/6293/InformacaoId/44793/UnidadeOrganicaId/32/CatalogoId/0",
+   "fonte_contactos": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+   "cursos_ano_letivo": "2025/2026",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Alojamento Hoteleiro",
+     "nivel": 4,
+     "area_formacao": "811 - Hotelaria e Restauração",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Alojamento Hoteleiro"
+    },
+    {
+     "curso": "Técnico/a de Cozinha/Pastelaria",
+     "nivel": 4,
+     "area_formacao": "811 - Hotelaria e Restauração",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Cozinha/Pastelaria"
+    },
+    {
+     "curso": "Técnico/a de Restaurante/Bar",
+     "nivel": 4,
+     "area_formacao": "811 - Hotelaria e Restauração",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Restaurante/Bar"
+    },
+    {
+     "curso": "Técnico/a de Informação e Animação Turística",
+     "nivel": 4,
+     "area_formacao": "812 - Turismo e Lazer",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Informação e Animação Turística"
+    }
+   ],
+   "fonte_cursos": "https://www.madeira.gov.pt//Portals/15/documentos/2_EducacaoEnsino/Ensino_EB_ES/Documentos/2025-2026/CP25-26-b.pdf",
+   "nota": null
+  },
+  {
+   "nome": "Escola Profissional Atlântico",
+   "nome_no_pdf_contactos": "Escola Profissional Atlântico",
+   "natureza": "Privado",
+   "morada": "Avenida Arriaga nº77, Edifício Marina Fórum 1 – 5.103, Funchal",
+   "freguesia": "Sé",
+   "codigo_postal": "9000-060",
+   "localidade_postal": "Funchal",
+   "concelho": "Funchal",
+   "ilha": "Madeira",
+   "telefone": "291229362- 962192330",
+   "email": "info@epatlantico.pt;silviamendes@epatlantico.pt",
+   "site": "https://www.epatlantico.pt",
+   "latitude": null,
+   "longitude": null,
+   "fonte_url": "https://www.madeira.gov.pt/dre/Estrutura/DRE/Areas/Educa%C3%A7%C3%A3o-e-Ensino/Ensino-Secund%C3%A1rio/ctl/Read/mid/6293/InformacaoId/44793/UnidadeOrganicaId/32/CatalogoId/0",
+   "fonte_contactos": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+   "cursos_ano_letivo": "2025/2026",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Design de Interiores/Exteriores",
+     "nivel": 4,
+     "area_formacao": "214 - Design",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Design de Interiores/Exteriores"
+    },
+    {
+     "curso": "Técnico/a de Logística",
+     "nivel": 4,
+     "area_formacao": "341 - Comércio",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Logística"
+    },
+    {
+     "curso": "Técnico/a de Comunicação, Marketing, Relações Públicas e Publicidade",
+     "nivel": 4,
+     "area_formacao": "342 - Marketing e Publicidade",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Comunicação, Marketing, Relações Públicas e Publicidade"
+    },
+    {
+     "curso": "Técnico/a de Apoio à Gestão",
+     "nivel": 4,
+     "area_formacao": "345 - Gestão e Administração",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Apoio à Gestão"
+    },
+    {
+     "curso": "Técnico/a de Ação Educativa",
+     "nivel": 4,
+     "area_formacao": "761 - Serviço de Apoio a Crianças e Jovens",
+     "n_turmas": "2",
+     "saida_profissional": "Técnico/a de Ação Educativa"
+    },
+    {
+     "curso": "Animador/a Sociocultural",
+     "nivel": 4,
+     "area_formacao": "762 - Trabalho Social e Orientação",
+     "n_turmas": "1",
+     "saida_profissional": "Animador/a Sociocultural"
+    },
+    {
+     "curso": "Técnico/a de Apoio Psicossocial",
+     "nivel": 4,
+     "area_formacao": "762 - Trabalho Social e Orientação",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Apoio Psicossocial"
+    }
+   ],
+   "fonte_cursos": "https://www.madeira.gov.pt//Portals/15/documentos/2_EducacaoEnsino/Ensino_EB_ES/Documentos/2025-2026/CP25-26-b.pdf",
+   "nota": null
+  },
+  {
+   "nome": "Escola Profissional CELFF",
+   "nome_no_pdf_contactos": "Escola Profissional CELFF",
+   "natureza": "Privado",
+   "morada": "Rua Cónego Jerónimo Dias e Praça do Infante, Edf. Marina Forum, 1.º, n.º 103",
+   "freguesia": "Leite Sé",
+   "codigo_postal": "9000-060",
+   "localidade_postal": "Funchal",
+   "concelho": "Funchal",
+   "ilha": "Madeira",
+   "telefone": "291229362",
+   "email": "sergio.ferreira@celff.pt",
+   "site": null,
+   "latitude": null,
+   "longitude": null,
+   "fonte_url": "https://www.madeira.gov.pt/dre/Estrutura/DRE/Areas/Educa%C3%A7%C3%A3o-e-Ensino/Ensino-Secund%C3%A1rio/ctl/Read/mid/6293/InformacaoId/44793/UnidadeOrganicaId/32/CatalogoId/0",
+   "fonte_contactos": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+   "cursos_ano_letivo": "2025/2026",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Organização de Eventos",
+     "nivel": 4,
+     "area_formacao": "342 - Marketing e Publicidade",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Organização de Eventos"
+    },
+    {
+     "curso": "Técnico/a Auxiliar de Saúde",
+     "nivel": 4,
+     "area_formacao": "729 - Saúde",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a Auxiliar de Saúde"
+    },
+    {
+     "curso": "Técnico/a de Apoio Psicossocial",
+     "nivel": 4,
+     "area_formacao": "762 - Trabalho Social e Orientação",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Apoio Psicossocial"
+    },
+    {
+     "curso": "Técnico/a de Geriatria",
+     "nivel": 4,
+     "area_formacao": "762 - Trabalho Social e Orientação",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Geriatria"
+    },
+    {
+     "curso": "Técnico/a de Alojamento Hoteleiro",
+     "nivel": 4,
+     "area_formacao": "811 - Hotelaria e Restauração",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Alojamento Hoteleiro"
+    },
+    {
+     "curso": "Técnico/a de Cozinha/Pastelaria",
+     "nivel": 4,
+     "area_formacao": "811 - Hotelaria e Restauração",
+     "n_turmas": "2",
+     "saida_profissional": "Técnico/a de Cozinha/Pastelaria"
+    },
+    {
+     "curso": "Técnico/a de Restaurante/Bar",
+     "nivel": 4,
+     "area_formacao": "811 - Hotelaria e Restauração",
+     "n_turmas": "2",
+     "saida_profissional": "Técnico/a de Restaurante/Bar"
+    },
+    {
+     "curso": "Técnico/a de Massagem de Estática e Bem-Estar",
+     "nivel": 4,
+     "area_formacao": "815 - Cuidados de Beleza",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Massagem de Estática e Bem-Estar"
+    }
+   ],
+   "fonte_cursos": "https://www.madeira.gov.pt//Portals/15/documentos/2_EducacaoEnsino/Ensino_EB_ES/Documentos/2025-2026/CP25-26-b.pdf",
+   "nota": null
+  },
+  {
+   "nome": "Escola Profissional Cristóvão Colombo",
+   "nome_no_pdf_contactos": "Escola Profissional Cristovão Colombo",
+   "natureza": "Privado",
+   "morada": "Avenida do Infante, nº 6",
+   "freguesia": "Sé",
+   "codigo_postal": "9000-015",
+   "localidade_postal": "Funchal",
+   "concelho": "Funchal",
+   "ilha": "Madeira",
+   "telefone": "291201770",
+   "email": "info@epcc.pt",
+   "site": "https://epcc.pt/",
+   "latitude": null,
+   "longitude": null,
+   "fonte_url": "https://www.madeira.gov.pt/dre/Estrutura/DRE/Areas/Educa%C3%A7%C3%A3o-e-Ensino/Ensino-Secund%C3%A1rio/ctl/Read/mid/6293/InformacaoId/44793/UnidadeOrganicaId/32/CatalogoId/0",
+   "fonte_contactos": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+   "cursos_ano_letivo": "2025/2026",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Desenho Digital 3D",
+     "nivel": 4,
+     "area_formacao": "213 - Audiovisuais e Produção dos Media",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Desenho Digital 3D"
+    },
+    {
+     "curso": "Técnico/a de Design de Comunicação Gráfica",
+     "nivel": 4,
+     "area_formacao": "213 - Audiovisuais e Produção dos Media",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Design de Comunicação Gráfica"
+    },
+    {
+     "curso": "Programador/a de Informática",
+     "nivel": 4,
+     "area_formacao": "481 - Ciências Informáticas",
+     "n_turmas": "1",
+     "saida_profissional": "Programador/a de Informática"
+    },
+    {
+     "curso": "Técnico/a Auxiliar de Saúde",
+     "nivel": 4,
+     "area_formacao": "729 - Saúde",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a Auxiliar de Saúde"
+    }
+   ],
+   "fonte_cursos": "https://www.madeira.gov.pt//Portals/15/documentos/2_EducacaoEnsino/Ensino_EB_ES/Documentos/2025-2026/CP25-26-b.pdf",
+   "nota": null
+  },
+  {
+   "nome": "Instituto para a Qualificação IP-RAM - Centro de Formação Profissional da Madeira",
+   "nome_no_pdf_contactos": "Instituto para a Qualificação IP-RAM - Centro de Formação Profissional da Madeira",
+   "natureza": "Público",
+   "morada": "Estrada Comandante Camacho de Freitas",
+   "freguesia": "Santo António",
+   "codigo_postal": "9020-148",
+   "localidade_postal": "Funchal",
+   "concelho": "Funchal",
+   "ilha": "Madeira",
+   "telefone": "291701090",
+   "email": "elda.pedro@edu.madeira.gov.pt",
+   "site": "https://www.madeira.gov.pt/iq",
+   "latitude": null,
+   "longitude": null,
+   "fonte_url": "https://www.madeira.gov.pt/dre/Estrutura/DRE/Areas/Educa%C3%A7%C3%A3o-e-Ensino/Ensino-Secund%C3%A1rio/ctl/Read/mid/6293/InformacaoId/44793/UnidadeOrganicaId/32/CatalogoId/0",
+   "fonte_contactos": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+   "cursos_ano_letivo": null,
+   "cursos": null,
+   "fonte_cursos": null,
+   "nota": null
+  },
+  {
+   "nome": "Instituto para a Qualificação IP-RAM - Escola Profissional Dr. Francisco Fernandes",
+   "nome_no_pdf_contactos": "Instituto para a Qualificação IP-RAM - Escola Profissional Dr. Francisco Fernandes",
+   "natureza": "Público",
+   "morada": "Rua de São Martinho",
+   "freguesia": "São Martinho",
+   "codigo_postal": "9000-273",
+   "localidade_postal": "Funchal",
+   "concelho": "Funchal",
+   "ilha": "Madeira",
+   "telefone": "291721360 / 967253438",
+   "email": "epff.iq@edu.madeira.gov.pt",
+   "site": "https://www.madeira.gov.pt/iq/",
+   "latitude": null,
+   "longitude": null,
+   "fonte_url": "https://www.madeira.gov.pt/dre/Estrutura/DRE/Areas/Educa%C3%A7%C3%A3o-e-Ensino/Ensino-Secund%C3%A1rio/ctl/Read/mid/6293/InformacaoId/44793/UnidadeOrganicaId/32/CatalogoId/0",
+   "fonte_contactos": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+   "cursos_ano_letivo": "2025/2026",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Multimédia",
+     "nivel": 4,
+     "area_formacao": "213 - Audiovisuais e Produção dos Media",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Multimédia"
+    },
+    {
+     "curso": "Técnico/a de Informática - Sistemas",
+     "nivel": 4,
+     "area_formacao": "481 - Ciências Informáticas",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Informática - Sistemas"
+    },
+    {
+     "curso": "Técnico/a de Eletrónica, Automação e Comando",
+     "nivel": 4,
+     "area_formacao": "523 - Eletrónica e Automação",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Eletrónica, Automação e Comando"
+    },
+    {
+     "curso": "Técnico/a de Assistente Dentário/a",
+     "nivel": 4,
+     "area_formacao": "724 - Ciências Dentárias",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Assistente Dentário/a"
+    },
+    {
+     "curso": "Técnico/a de de Apoio Familiar e de Apoio à Comunidade",
+     "nivel": 4,
+     "area_formacao": "762 - Trabalho Social e Orientação",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de de Apoio Familiar e de Apoio à Comunidade"
+    }
+   ],
+   "fonte_cursos": "https://www.madeira.gov.pt//Portals/15/documentos/2_EducacaoEnsino/Ensino_EB_ES/Documentos/2025-2026/CP25-26-b.pdf",
+   "nota": null
+  },
+  {
+   "nome": "Instituto Profissional de Transportes e Logística da Madeira",
+   "nome_no_pdf_contactos": "Instituto Profissional de Transportes Logística da Madeira",
+   "natureza": "Privado",
+   "morada": "Rua Nova da Levada do Cavalo, nº1",
+   "freguesia": "São Martinho",
+   "codigo_postal": "9000-721",
+   "localidade_postal": "Funchal",
+   "concelho": "Funchal",
+   "ilha": "Madeira",
+   "telefone": "291 720164",
+   "email": "direcaogeral@iptl.pt",
+   "site": "www.iptl.pt",
+   "latitude": null,
+   "longitude": null,
+   "fonte_url": "https://www.madeira.gov.pt/dre/Estrutura/DRE/Areas/Educa%C3%A7%C3%A3o-e-Ensino/Ensino-Secund%C3%A1rio/ctl/Read/mid/6293/InformacaoId/44793/UnidadeOrganicaId/32/CatalogoId/0",
+   "fonte_contactos": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+   "cursos_ano_letivo": "2025/2026",
+   "cursos": [
+    {
+     "curso": "Técnico/a de Manutenção Industrial de Metalurgia e Metalomecânica",
+     "nivel": 4,
+     "area_formacao": "521 - Metalurgia e Metalomecânica",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Manutenção Industrial de Metalurgia e Metalomecânica"
+    },
+    {
+     "curso": "Técnico/a de Mecânica Naval",
+     "nivel": 4,
+     "area_formacao": "525 - Construção e Reparação de Veiculos a Motor",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Mecânica Naval"
+    },
+    {
+     "curso": "Técnico/a de Mecatrónica Automóvel",
+     "nivel": 4,
+     "area_formacao": "525 - Construção e Reparação de Veiculos a Motor",
+     "n_turmas": "2",
+     "saida_profissional": "Técnico/a de Mecatrónica Automóvel"
+    },
+    {
+     "curso": "Técnico/a de Mecatrónica de Motociclos",
+     "nivel": 4,
+     "area_formacao": "525 - Construção e Reparação de Veiculos a Motor",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Mecatrónica de Motociclos"
+    },
+    {
+     "curso": "Técnico/a de Manutenção Hoteleira",
+     "nivel": 4,
+     "area_formacao": "811 - Hotelaria e Restauração",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Manutenção Hoteleira"
+    },
+    {
+     "curso": "Técnico/a de Apoio à Gestão Desportiva",
+     "nivel": 4,
+     "area_formacao": "813 - Desporto",
+     "n_turmas": "1",
+     "saida_profissional": "Técnico/a de Apoio à Gestão Desportiva"
+    },
+    {
+     "curso": "Técnico/a de Desporto",
+     "nivel": 4,
+     "area_formacao": "813 - Desporto",
+     "n_turmas": "2",
+     "saida_profissional": "Técnico/a de Desporto"
+    }
+   ],
+   "fonte_cursos": "https://www.madeira.gov.pt//Portals/15/documentos/2_EducacaoEnsino/Ensino_EB_ES/Documentos/2025-2026/CP25-26-b.pdf",
+   "nota": null
+  },
+  {
+   "nome": "Serviço Técnico de Formação Profissional",
+   "nome_no_pdf_contactos": "Serviço Técnico de Formação Profissional",
+   "natureza": "Público",
+   "morada": "Rua Escola Secundária do Galeão, n.º 61",
+   "freguesia": "São Roque",
+   "codigo_postal": "9020-212",
+   "localidade_postal": "Funchal",
+   "concelho": "Funchal",
+   "ilha": "Madeira",
+   "telefone": "291 145 783",
+   "email": "stfp@edu.madeira.gov.pt",
+   "site": null,
+   "latitude": null,
+   "longitude": null,
+   "fonte_url": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+   "fonte_contactos": "https://place.madeira.gov.pt/place21/nStyles/Bootstrap/img/assets/DadosEscolas.pdf",
+   "cursos_ano_letivo": null,
+   "cursos": null,
+   "fonte_cursos": null,
+   "nota": "só no PDF de contactos (não aparece na página da rede de escolas secundárias e profissionais)"
+  }
+ ],
+ "outras_escolas_com_cursos_profissionais": [
+  {
+   "escola": "Escola Básica e Secundária Dr. Ângelo Augusto da Silva",
+   "cursos": [
+    "Técnico/a Auxiliar de Saúde",
+    "Técnico/a de Desporto"
+   ]
+  },
+  {
+   "escola": "Escola Básica e Secundária Gonçalves Zarco",
+   "cursos": [
+    "Técnico/a de Ação Educativa",
+    "Técnico/a de Desporto",
+    "Bombeiro/a"
+   ]
+  },
+  {
+   "escola": "Escola Básica e Secundária Padre Manuel Álvares",
+   "cursos": [
+    "Técnico/a de Organização de Eventos",
+    "Técnico/a de Apoio à Gestão Desportiva"
+   ]
+  },
+  {
+   "escola": "Escola Básica e Secundária com Pré-escolar da Calheta",
+   "cursos": [
+    "Técnico/a de Informação e Animação Turística",
+    "Técnico/a de Desporto"
+   ]
+  },
+  {
+   "escola": "Escola Básica e Secundária com Pré-escolar e Creche Bispo D. Manuel Ferreira Cabral",
+   "cursos": [
+    "Técnico/a de Turismo Ambiental e Rural",
+    "Técnico/a de Desporto"
+   ]
+  },
+  {
+   "escola": "Escola Básica e Secundária com Pré-escolar e Creche Professor Dr. Francisco de Freitas Branco",
+   "cursos": [
+    "Técnico/a Comercial",
+    "Técnico/a de Apoio à Gestão",
+    "Técnico/a de Informática - Sistemas",
+    "Técnico/a Auxiliar de Saúde",
+    "Animador/a Sociocultural",
+    "Técnico/a de de Apoio Familiar e de Apoio à Comunidade",
+    "Técnico/a de Turismo Ambiental e Rural",
+    "Técnico/a de Apoio à Gestão Desportiva"
+   ]
+  },
+  {
+   "escola": "Escola Básica e Secundária da Ponta do Sol",
+   "cursos": [
+    "Animador/a Sociocultural",
+    "Técnico/a de Alojamento Hoteleiro",
+    "Técnico/a de Desporto"
+   ]
+  },
+  {
+   "escola": "Escola Básica e Secundária de Machico",
+   "cursos": [
+    "Técnico/a de Informática - Sistemas",
+    "Técnico/a de Desporto"
+   ]
+  },
+  {
+   "escola": "Escola Básica e Secundária de Santa Cruz",
+   "cursos": [
+    "Técnico/a de Eletrónica, Automação e Computadores",
+    "Técnico/a de Turismo",
+    "Técnico/a de Desporto"
+   ]
+  },
+  {
+   "escola": "Escola Secundária Francisco Franco",
+   "cursos": [
+    "Técnico/a de Artes Gráficas",
+    "Técnico/a de Multimédia",
+    "Técnico/a de Apoio à Gestão",
+    "Técnico/a de Gestão de Equipamentos Informáticos",
+    "Técnico/a de Informática de Gestão",
+    "Técnico/a de Instalações Elétricas",
+    "Técnico/a de Gestão do Ambiente"
+   ]
+  }
+ ],
+ "falhas": []
+}

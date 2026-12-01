@@ -1,0 +1,77 @@
+{
+ "fonte": "https://emprego.azores.gov.pt/qualificacao/rede-valorizar/",
+ "data_recolha": "2026-12-01",
+ "total": 3,
+ "polos": [
+  {
+   "nome": "Rede Valorizar — polo de Ponta Delgada",
+   "entidade_promotora": "Direção Regional de Qualificação Profissional e Emprego (Núcleo de Qualificação e Certificação de Competências)",
+   "morada": "Rua do Navio s/n",
+   "codigo_postal": null,
+   "morada_ide_acores": "Rua Margarida de Chaves, 103",
+   "concelho": "Ponta Delgada",
+   "ilha": "São Miguel",
+   "telefone": "296308000",
+   "email": "olivia.pt.arruda@azores.gov.pt",
+   "latitude": null,
+   "longitude": null,
+   "coordenadas_morada_ide_acores": [
+    37.74367969,
+    -25.66638493
+   ],
+   "tipos_rvcc": [
+    "RVCC Básico",
+    "RVCC Básico Profissional",
+    "RVCC Secundário Escolar",
+    "RVCC Secundário Profissional"
+   ],
+   "fonte_url": "https://emprego.azores.gov.pt/qualificacao/rede-valorizar/",
+   "fonte_morada": "https://emprego.azores.gov.pt/lista-entidades-formadoras/?nr-items=-1"
+  },
+  {
+   "nome": "Rede Valorizar — polo de Angra do Heroísmo",
+   "entidade_promotora": "Direção Regional de Qualificação Profissional e Emprego (Núcleo de Qualificação e Certificação de Competências)",
+   "morada": "Travessa de Santo Espirito, 2",
+   "codigo_postal": "9700-178",
+   "morada_ide_acores": null,
+   "concelho": "Angra do Heroísmo",
+   "ilha": "Terceira",
+   "telefone": "296240000",
+   "email": null,
+   "latitude": 38.6548829,
+   "longitude": -27.21846401,
+   "coordenadas_morada_ide_acores": null,
+   "tipos_rvcc": [
+    "RVCC Básico",
+    "RVCC Básico Profissional",
+    "RVCC Secundário Escolar",
+    "RVCC Secundário Profissional"
+   ],
+   "fonte_url": "https://emprego.azores.gov.pt/qualificacao/rede-valorizar/",
+   "fonte_morada": "IDE Açores — https://wssig4.azores.gov.pt/geoserver/agencias_qualificacaoprofissionalemprego/wfs (camada localizacao_servicos) (recolha de 25/11/2026)"
+  },
+  {
+   "nome": "Rede Valorizar — polo de Horta",
+   "entidade_promotora": "Direção Regional de Qualificação Profissional e Emprego (Núcleo de Qualificação e Certificação de Competências)",
+   "morada": null,
+   "codigo_postal": null,
+   "morada_ide_acores": null,
+   "concelho": "Horta",
+   "ilha": "Faial",
+   "telefone": null,
+   "email": null,
+   "latitude": null,
+   "longitude": null,
+   "coordenadas_morada_ide_acores": null,
+   "tipos_rvcc": [
+    "RVCC Básico",
+    "RVCC Básico Profissional",
+    "RVCC Secundário Escolar",
+    "RVCC Secundário Profissional"
+   ],
+   "fonte_url": "https://emprego.azores.gov.pt/qualificacao/rede-valorizar/",
+   "fonte_morada": null
+  }
+ ],
+ "nota": "A página oficial só diz que o serviço está em três polos (Ponta Delgada, Angra do Heroísmo e Horta), sem moradas. As moradas vêm da camada oficial da IDE Açores (DRQPE) e da Lista de Entidades Formadoras da DRQPE; o que nenhuma fonte dá fica null."
+}

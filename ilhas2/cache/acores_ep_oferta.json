@@ -1,0 +1,422 @@
+{
+ "fonte": "https://certificar.azores.gov.pt/cursos-profissionais",
+ "titulo_fonte": "Escolas Profissionais — Oferta Formativa de Nível IV - 2026/2027",
+ "data_recolha": "2026-12-01",
+ "escolas": [
+  {
+   "promotor": "A PONTE NORTE – COOPERATIVA DE ENSINO E DESENVOLVIMENTO DA RIBEIRA GRANDE, CIPRL",
+   "polos": [
+    {
+     "concelho": "Ribeira Grande",
+     "cursos": [
+      {
+       "codigo": "341RA107",
+       "curso": "Técnico/a de Comércio"
+      },
+      {
+       "codigo": "346RA153",
+       "curso": "Técnico/a de Secretariado Executivo"
+      },
+      {
+       "codigo": "481RA117",
+       "curso": "Técnico/a de Informática de Gestão"
+      },
+      {
+       "codigo": "761RA165",
+       "curso": "Técnico/a de Ação Educativa"
+      },
+      {
+       "codigo": "811RA144",
+       "curso": "Técnico/a de Cozinha e Restauração"
+      },
+      {
+       "codigo": "621RA204",
+       "curso": "Técnico/a de Produção Agropecuária"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "promotor": "ADFMA - ASSOCIAÇÃO PARA O DESENVOLVIMENTO E FORMAÇÃO DO MAR DOS AÇORES",
+   "polos": [
+    {
+     "concelho": "Horta",
+     "cursos": [
+      {
+       "codigo": "525RA197",
+       "curso": "Técnico/a de Mecânica de Construção e Reparação Naval"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "promotor": "ASSOCIAÇÃO PARA O DESENVOLVIMENTO LOCAL DA ILHA DO PICO",
+   "polos": [
+    {
+     "concelho": "Madalena",
+     "cursos": [
+      {
+       "codigo": "481RA118",
+       "curso": "Técnico/a de Sistemas de Computação e Redes"
+      },
+      {
+       "codigo": "812RA145",
+       "curso": "Técnico/a de Turismo"
+      },
+      {
+       "codigo": "341RA107",
+       "curso": "Técnico/a de Comércio"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "promotor": "ASSOCIAÇÃO PARA O DESENVOLVIMENTO DA ILHA DE SÃO JORGE",
+   "polos": [
+    {
+     "concelho": "Velas",
+     "cursos": [
+      {
+       "codigo": "525RA130",
+       "curso": "Técnico/a de Mecatrónica Automóvel"
+      },
+      {
+       "codigo": "621RA204",
+       "curso": "Técnico/a de Produção Agropecuária"
+      },
+      {
+       "codigo": "761RA165",
+       "curso": "Técnico/a de Ação Educativa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "promotor": "CENTRO DE QUALIFICAÇÃO DOS AÇORES, IPRA",
+   "polos": [
+    {
+     "concelho": "Ponta Delgada",
+     "cursos": [
+      {
+       "codigo": null,
+       "curso": "Técnico/a de Eletrónica e Comunicações"
+      },
+      {
+       "codigo": null,
+       "curso": "Esteticista"
+      },
+      {
+       "codigo": null,
+       "curso": "Técnico/a de Manutenção Industrial/Mecatrónica"
+      },
+      {
+       "codigo": null,
+       "curso": "Técnico/a de Aprovisionamento e Venda de Peças"
+      },
+      {
+       "codigo": null,
+       "curso": "Técnico/a de Projeto e Modelação Digital da Construção Civil"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "promotor": "CÂMARA DO COMÉRCIO E INDÚSTRIA DE PONTA DELGADA - ESCOLA PROFISSIONAL",
+   "polos": [
+    {
+     "concelho": "Ponta Delgada",
+     "cursos": [
+      {
+       "codigo": "346RA153",
+       "curso": "Técnico/a de Secretariado Executivo"
+      },
+      {
+       "codigo": "341RA109",
+       "curso": "Técnico/a de Vendas e Marketing"
+      },
+      {
+       "codigo": "344RA112",
+       "curso": "Técnico/a de Contabilidade"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "promotor": "E.P.H. - ESCOLA PROFISSIONAL DA HORTA",
+   "polos": [
+    {
+     "concelho": "Horta",
+     "cursos": [
+      {
+       "codigo": "213RA091",
+       "curso": "Técnico/a de Design de Comunicação Gráfica"
+      },
+      {
+       "codigo": "861RA169",
+       "curso": "Técnico/a de Proteção Civil"
+      },
+      {
+       "codigo": "762RA166",
+       "curso": "Técnico/a de Animação e Mediação Comunitária"
+      },
+      {
+       "codigo": "813RA146",
+       "curso": "Técnico/a de Desporto"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "promotor": "EPROSEC - ESCOLA PROFISSIONAL DO SINDICATO DOS PROFISSIONAIS DE ESCRITÓRIO, COMÉRCIO, INDÚSTRIA, TURISMO, SERVIÇOS E CORRELATIVOS DA REGIÃO AUTÓNOMA DOS AÇORES",
+   "polos": [
+    {
+     "concelho": "Ponta Delgada",
+     "cursos": [
+      {
+       "codigo": "345RA113",
+       "curso": "Técnico/a de Gestão e Administração"
+      },
+      {
+       "codigo": "481RA116",
+       "curso": "Técnico/a de Desenvolvimento de Software"
+      },
+      {
+       "codigo": "481RA117",
+       "curso": "Técnico/a de Informática de Gestão"
+      },
+      {
+       "codigo": "812RA145",
+       "curso": "Técnico/a de Turismo"
+      },
+      {
+       "codigo": "762RA166",
+       "curso": "Técnico/a de Animação e Mediação Comunitária"
+      },
+      {
+       "codigo": "761RA165",
+       "curso": "Técnico/a de Ação Educativa"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "promotor": "ESCOLA PROFISSIONAL MONSENHOR JOÃO MAURÍCIO DE AMARAL FERREIRA",
+   "polos": [
+    {
+     "concelho": "Povoação",
+     "cursos": [
+      {
+       "codigo": "762RA184",
+       "curso": "Técnico/a de Apoio à Família e à Comunidade"
+      },
+      {
+       "codigo": "342RA111",
+       "curso": "Tecnico/a de Comunicação, Marketing, Relações-Públicas e Publicidade"
+      },
+      {
+       "codigo": "815RA149",
+       "curso": "Técnico/a de Massagem de Estética e Bem-Estar"
+      },
+      {
+       "codigo": "811RA144",
+       "curso": "Técnico/a de Cozinha e Restauração"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "promotor": "ESCOLA PROFISSIONAL DE NORDESTE",
+   "polos": [
+    {
+     "concelho": "Nordeste",
+     "cursos": [
+      {
+       "codigo": "861RA169",
+       "curso": "Técnico/a de Proteção Civil"
+      },
+      {
+       "codigo": "345RA113",
+       "curso": "Técnico/a de Gestão e Administração"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "promotor": "ESCOLA PROFISSIONAL DE VILA FRANCA DO CAMPO (S.C.M.V.F.C.)",
+   "polos": [
+    {
+     "concelho": "Vila Franca do Campo",
+     "cursos": [
+      {
+       "codigo": "481RA117",
+       "curso": "Técnico/a de Informática de Gestão"
+      },
+      {
+       "codigo": "811RA144",
+       "curso": "Técnico/a de Cozinha e Restauração"
+      },
+      {
+       "codigo": "815RA148",
+       "curso": "Esteticista"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "promotor": "ESCOLA DE FORMAÇÃO TURÍSTICA DOS AÇORES",
+   "polos": [
+    {
+     "concelho": "Ponta Delgada",
+     "cursos": [
+      {
+       "codigo": "811RA144",
+       "curso": "Técnico/a de Cozinha e Restauração"
+      },
+      {
+       "codigo": "812RA145",
+       "curso": "Técnico/a de Turismo"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "promotor": "ESCOLA DE NOVAS TECNOLOGIAS DOS AÇORES",
+   "polos": [
+    {
+     "concelho": "Ponta Delgada",
+     "cursos": [
+      {
+       "codigo": "481RA118",
+       "curso": "Técnico/a de Sistemas de Computação e Redes"
+      },
+      {
+       "codigo": "342RA111",
+       "curso": "Tecnico/a de Comunicação, Marketing, Relações-Públicas e Publicidade"
+      },
+      {
+       "codigo": "541RA132",
+       "curso": "Técnico/a de Indústrias Alimentares"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "promotor": "FUNDAÇÃO DE ENSINO PROFISSIONAL DA PRAIA DA VITÓRIA",
+   "polos": [
+    {
+     "concelho": "Praia da Vitória",
+     "cursos": [
+      {
+       "codigo": "811RA144",
+       "curso": "Técnico/a de Cozinha e Restauração"
+      },
+      {
+       "codigo": "522064",
+       "curso": "Técnico/a de Refrigeração e Climatização"
+      },
+      {
+       "codigo": "481RA116",
+       "curso": "Técnico/a de Desenvolvimento de Software"
+      },
+      {
+       "codigo": "621RA204",
+       "curso": "Técnico/a de Produção Agropecuária"
+      },
+      {
+       "codigo": "213RA104",
+       "curso": "Técnico/a de Multimédia"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "promotor": "INETESE AÇORES - ASSOCIAÇÃO PARA O ENSINO E FORMAÇÃO",
+   "polos": [
+    {
+     "concelho": "Lagoa",
+     "cursos": [
+      {
+       "codigo": "761RA165",
+       "curso": "Técnico/a de Ação Educativa"
+      },
+      {
+       "codigo": "729RA250",
+       "curso": "Técnico/a Auxiliar de Saúde"
+      }
+     ]
+    },
+    {
+     "concelho": "Angra do Heroísmo",
+     "cursos": [
+      {
+       "codigo": "341RA109",
+       "curso": "Técnico/a de Vendas e Marketing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "promotor": "MEP - ESCOLA PROFISSIONAL DA SANTA CASA DA MISERICÓRDIA DE PONTA DELGADA",
+   "polos": [
+    {
+     "concelho": "Ponta Delgada",
+     "cursos": [
+      {
+       "codigo": "380372",
+       "curso": "Técnico/a de Serviços Jurídicos"
+      },
+      {
+       "codigo": "761RA165",
+       "curso": "Técnico/a de Ação Educativa"
+      },
+      {
+       "codigo": "729RA250",
+       "curso": "Técnico/a Auxiliar de Saúde"
+      },
+      {
+       "codigo": "621RA204",
+       "curso": "Técnico/a de Produção Agropecuária"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "promotor": "SANTA CASA DA MISERICÓRDIA DE ANGRA DO HEROÍSMO",
+   "polos": [
+    {
+     "concelho": "Angra do Heroísmo",
+     "cursos": [
+      {
+       "codigo": "345RA113",
+       "curso": "Técnico/a de Gestão e Administração"
+      },
+      {
+       "codigo": "812RA145",
+       "curso": "Técnico/a de Turismo"
+      },
+      {
+       "codigo": "342RA172",
+       "curso": "Técnico/a de Organização de Eventos"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

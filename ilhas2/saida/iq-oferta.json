@@ -1,0 +1,428 @@
+{
+ "fonte": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa",
+ "data_recolha": "2026-12-01",
+ "total": 20,
+ "cursos": [
+  {
+   "titulo": "Curso de Técnico/a de Gestão e Administração - ÚLTIMAS VAGAS",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "Curso profissional",
+   "nivel": "4",
+   "seccao_site": [
+    "Dupla Certificação - Nível 4 e 12º ano"
+   ],
+   "inicio": "18 de setembro de 2026",
+   "fim": null,
+   "duracao": "3 anos letivos",
+   "horas": null,
+   "horario": "diurno",
+   "local": "Escola Profissional Dr. Francisco Fernandes",
+   "destinatarios": "Jovens entre os 15 e os 23 anos, com autorização de residência em Portugal",
+   "habilitacoes_acesso": "9º ano ou frequência do ensino secundário ou titular de habilitação equivalente",
+   "gratuito": true,
+   "ultimas_vagas": true,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14835/InformacaoId/252485/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Curso EFA – Técnico de Sistemas de Computação e Redes",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "EFA",
+   "nivel": "4",
+   "seccao_site": [
+    "Dupla Certificação - Nível 4 e 12º ano",
+    "Formação para Adultos - Empregados e Desempregados"
+   ],
+   "inicio": "março de 2027",
+   "fim": null,
+   "duracao": "até 2 anos e meio (anos letivos)",
+   "horas": null,
+   "horario": "noturno",
+   "local": "Escola Profissional Dr. Francisco Fernandes",
+   "destinatarios": "Adultos/as com idade igual ou superior a 18 anos, com autorização de residência em Portugal",
+   "habilitacoes_acesso": "9º ano ou frequência do ensino secundário ou titular de habilitação equivalente",
+   "gratuito": null,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14835/InformacaoId/252542/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Curso de Técnico/a de Eletrónica e Automação",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "Curso profissional",
+   "nivel": "4",
+   "seccao_site": [
+    "Dupla Certificação - Nível 4 e 12º ano"
+   ],
+   "inicio": "18 de setembro de 2026",
+   "fim": null,
+   "duracao": "3 anos letivos",
+   "horas": null,
+   "horario": "diurno",
+   "local": "Escola Profissional Dr. Francisco Fernandes",
+   "destinatarios": "Jovens entre os 15 e os 23 anos, com autorização de residência em Portugal",
+   "habilitacoes_acesso": "9º ano ou frequência do ensino secundário ou titular de habilitação equivalente",
+   "gratuito": true,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14835/InformacaoId/252499/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Curso de Técnico/a de Refrigeração e Climatização",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "Curso profissional",
+   "nivel": "4",
+   "seccao_site": [
+    "Dupla Certificação - Nível 4 e 12º ano"
+   ],
+   "inicio": "18 de setembro de 2026",
+   "fim": null,
+   "duracao": "3 anos letivos",
+   "horas": null,
+   "horario": "diurno",
+   "local": "Escola Profissional Dr. Francisco Fernandes",
+   "destinatarios": "Jovens entre os 15 e os 23 anos, com autorização de residência em Portugal",
+   "habilitacoes_acesso": "9º ano ou frequência do ensino secundário ou titular de habilitação equivalente",
+   "gratuito": true,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14835/InformacaoId/252462/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Curso de Técnico/a de Sistemas de Computação e Redes",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "Curso profissional",
+   "nivel": "4",
+   "seccao_site": [
+    "Dupla Certificação - Nível 4 e 12º ano"
+   ],
+   "inicio": "18 de setembro de 2026",
+   "fim": null,
+   "duracao": "3 anos letivos",
+   "horas": null,
+   "horario": "diurno",
+   "local": "Escola Profissional Dr. Francisco Fernandes",
+   "destinatarios": "Jovens entre os 15 e os 23 anos, com autorização de residência em Portugal",
+   "habilitacoes_acesso": "9º ano ou frequência do ensino secundário ou titular de habilitação equivalente",
+   "gratuito": true,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14835/InformacaoId/252665/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Curso de Técnico/a de Desporto",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "Curso profissional",
+   "nivel": "4",
+   "seccao_site": [
+    "Dupla Certificação - Nível 4 e 12º ano"
+   ],
+   "inicio": "18 de setembro de 2026",
+   "fim": null,
+   "duracao": "3 anos letivos",
+   "horas": null,
+   "horario": "diurno",
+   "local": "Escola Profissional Dr. Francisco Fernandes",
+   "destinatarios": "Jovens entre os 15 e os 23 anos, com autorização de residência em Portugal",
+   "habilitacoes_acesso": "9º ano ou frequência do ensino secundário ou titular de habilitação equivalente",
+   "gratuito": true,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14835/InformacaoId/251898/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Curso de Técnico/a de Mecatrónica Automóvel",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "Curso profissional",
+   "nivel": "4",
+   "seccao_site": [
+    "Dupla Certificação - Nível 4 e 12º ano"
+   ],
+   "inicio": "18 de setembro de 2026",
+   "fim": null,
+   "duracao": "3 anos letivos",
+   "horas": null,
+   "horario": "diurno",
+   "local": "Escola Profissional Dr. Francisco Fernandes",
+   "destinatarios": "Jovens entre os 15 e os 23 anos, com autorização de residência em Portugal",
+   "habilitacoes_acesso": "9º ano ou frequência do ensino secundário ou titular de habilitação equivalente",
+   "gratuito": true,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14835/InformacaoId/219734/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Curso de Técnico/a de Apoio à Família e à Comunidade",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "Aprendizagem",
+   "nivel": "4",
+   "seccao_site": [
+    "Dupla Certificação - Nível 4 e 12º ano"
+   ],
+   "inicio": "7 de setembro de 2026",
+   "fim": null,
+   "duracao": "3 anos letivos",
+   "horas": null,
+   "horario": "diurno",
+   "local": "Centro de Formação Profissional da Madeira",
+   "destinatarios": "Jovens entre os 15 e os 29 anos, com autorização de residência em Portugal",
+   "habilitacoes_acesso": "9º ano ou 10º ano ou 11º ano de escolaridade do Ensino Secundário, ou titular de habilitação equivalente",
+   "gratuito": true,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14835/InformacaoId/173732/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Curso de Técnico/a Auxiliar de Farmácia",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "Aprendizagem",
+   "nivel": "4",
+   "seccao_site": [
+    "Dupla Certificação - Nível 4 e 12º ano"
+   ],
+   "inicio": "7 de setembro de 2026",
+   "fim": null,
+   "duracao": "3 anos letivos",
+   "horas": null,
+   "horario": "diurno",
+   "local": "Centro de Formação Profissional da Madeira",
+   "destinatarios": "Jovens entre os 15 e os 29 anos, com autorização de residência em Portugal",
+   "habilitacoes_acesso": "9º ano ou 10º ano ou 11º ano de escolaridade do Ensino Secundário, ou titular de habilitação equivalente",
+   "gratuito": true,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14835/InformacaoId/173730/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Curso de Técnico/a de Comunicação, Marketing, Relações Públicas e Publicidade",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "Curso profissional",
+   "nivel": "4",
+   "seccao_site": [
+    "Dupla Certificação - Nível 4 e 12º ano"
+   ],
+   "inicio": "setembro de 2026",
+   "fim": null,
+   "duracao": "3 anos letivos",
+   "horas": null,
+   "horario": "diurno",
+   "local": "Escola Profissional Dr. Francisco Fernandes",
+   "destinatarios": "Jovens entre os 15 e os 23 anos, com autorização de residência em Portugal",
+   "habilitacoes_acesso": "9º ano ou frequência do ensino secundário ou titular de habilitação equivalente",
+   "gratuito": true,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14835/InformacaoId/80338/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Curso de Técnico/a Especialista em Contabilidade e Gestão",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "Aprendizagem + (pós-secundário)",
+   "nivel": "5",
+   "seccao_site": [
+    "Pós-Secundário - Nível 5"
+   ],
+   "inicio": "6 de outubro de 2026",
+   "fim": null,
+   "duracao": "13 meses",
+   "horas": null,
+   "horario": "diurno",
+   "local": "Centro de Formação Profissional da Madeira",
+   "destinatarios": "Jovens entre os 18 e os 29 anos, com autorização de residência em Portugal",
+   "habilitacoes_acesso": "a) 12º ano de escolaridade ou titular de habilitação equivalente",
+   "gratuito": true,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14837/InformacaoId/252562/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Curso de Técnico/a Especialista em Automação, Robótica e Manutenção Industrial",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "Aprendizagem + (pós-secundário)",
+   "nivel": "5",
+   "seccao_site": [
+    "Pós-Secundário - Nível 5"
+   ],
+   "inicio": "6 de outubro de 2026",
+   "fim": null,
+   "duracao": "13 meses",
+   "horas": null,
+   "horario": "diurno",
+   "local": "Centro de Formação Profissional da Madeira",
+   "destinatarios": "Jovens entre os 18 e os 29 anos, com autorização de residência em Portugal",
+   "habilitacoes_acesso": "a) 12º ano de escolaridade ou titular de habilitação equivalente",
+   "gratuito": true,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14837/InformacaoId/173745/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Curso de Técnico/a Especialista em Exercício Físico",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "Aprendizagem + (pós-secundário)",
+   "nivel": "5",
+   "seccao_site": [
+    "Pós-Secundário - Nível 5"
+   ],
+   "inicio": "6 de outubro de 2026",
+   "fim": null,
+   "duracao": "13 meses",
+   "horas": null,
+   "horario": "diurno",
+   "local": "Centro de Formação Profissional da Madeira",
+   "destinatarios": "Jovens entre os 18 e os 29 anos, com autorização de residência em Portugal",
+   "habilitacoes_acesso": "a) 12º ano de escolaridade ou titular de habilitação equivalente",
+   "gratuito": true,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14837/InformacaoId/173729/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Curso de Esteticista",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "EFA",
+   "nivel": "4",
+   "seccao_site": [
+    "Formação para Adultos - Empregados e Desempregados"
+   ],
+   "inicio": "16 de novembro de 2026",
+   "fim": null,
+   "duracao": "15 meses",
+   "horas": null,
+   "horario": "diurno",
+   "local": "Centro de Formação Profissional da Madeira",
+   "destinatarios": "Candidatos/as com idade igual ou superior a 18 anos, com autorização de residência em Portugal",
+   "habilitacoes_acesso": "12º ano de escolaridade ou titular de habilitação equivalente",
+   "gratuito": true,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14836/InformacaoId/173731/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Certificado de Competências Digitais (Proficiência Digital: Nível Intermédio ou Avançado)",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "Certificado de Competências Digitais",
+   "nivel": null,
+   "seccao_site": [
+    "Formação para Adultos - Empregados e Desempregados"
+   ],
+   "inicio": "a definir",
+   "fim": null,
+   "duracao": "200 horas ou 150 horas, consoante o nível atribuído",
+   "horas": "200 horas",
+   "horario": "diurno / noturno",
+   "local": null,
+   "destinatarios": "Adultos/as, com autorização de residência em Portugal",
+   "habilitacoes_acesso": ". O nível de habilitação escolar não releva para frequentar este percurso",
+   "gratuito": null,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14836/InformacaoId/173740/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Curso de Educação e Formação de Adultos - EFA de Certificação Escolar - Nível Secundário - Nível 3",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "EFA",
+   "nivel": "3",
+   "seccao_site": [
+    "Formação para Adultos - Empregados e Desempregados"
+   ],
+   "inicio": "18 de setembro de 2026",
+   "fim": null,
+   "duracao": "depende da tipologia do curso",
+   "horas": "1150 horas",
+   "horario": "Diurno (manhã) ou noturno, de acordo com a idade e tipologia",
+   "local": "Escola Profissional Dr. Francisco Fernandes",
+   "destinatarios": "Adultos/as com idade igual ou superior a 18 anos, com autorização de residência em Portugal",
+   "habilitacoes_acesso": "9º ano ou frequência do ensino secundário ou titular de habilitação equivalente (depende da tipologia: A, B ou C ):",
+   "gratuito": null,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14836/InformacaoId/173735/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Pretendo aumentar a minha escolaridade",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "RVCC",
+   "nivel": null,
+   "seccao_site": [
+    "Formação para Adultos - Empregados e Desempregados"
+   ],
+   "inicio": "ao longo do ano",
+   "fim": null,
+   "duracao": null,
+   "horas": null,
+   "horario": "diurno /noturno",
+   "local": "Centro Qualifica | 3.º andar da Escola Profissional Dr. Francisco Fernandes",
+   "destinatarios": null,
+   "habilitacoes_acesso": null,
+   "gratuito": null,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14836/InformacaoId/174661/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Curso de Línguas Estrangeiras - Inglês e Alemão",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "Formação modular",
+   "nivel": null,
+   "seccao_site": [
+    "Formação para Adultos - Empregados e Desempregados"
+   ],
+   "inicio": null,
+   "fim": null,
+   "duracao": "2 a 3 meses (50 horas).",
+   "horas": "50 horas",
+   "horario": "As aulas têm lugar 2 vezes por semana, em horário diurno ou noturno, conforme a língua escolhida, e são de frequência obrigatória.",
+   "local": null,
+   "destinatarios": "adultos com 18 ou mais anos de idade",
+   "habilitacoes_acesso": null,
+   "gratuito": null,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14836/InformacaoId/147969/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Técnico/a de Obra",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "RVCC",
+   "nivel": null,
+   "seccao_site": [
+    "Formação para Adultos - Empregados e Desempregados"
+   ],
+   "inicio": null,
+   "fim": null,
+   "duracao": null,
+   "horas": null,
+   "horario": null,
+   "local": null,
+   "destinatarios": null,
+   "habilitacoes_acesso": null,
+   "gratuito": true,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14836/InformacaoId/135593/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  },
+  {
+   "titulo": "Português Língua de Acolhimento | Portuguese for Foreigners",
+   "entidade": "Instituto para a Qualificação, IP-RAM",
+   "tipo": "Português Língua de Acolhimento",
+   "nivel": null,
+   "seccao_site": [
+    "Formação para Adultos - Empregados e Desempregados"
+   ],
+   "inicio": "ao longo do ano letivo",
+   "fim": null,
+   "duracao": "4 a 6 meses, dependendo do nível frequentado (A1, A2, B1 ou B2). É necessário realizar uma prova escrita para avaliar o nível de português. Para esse efeito, os alunos devem dirigir‑se à secretaria da escola para efetuar a respetiva inscrição.",
+   "horas": "75 a 100 horas",
+   "horario": "diurno (tarde) / noturno, as aulas realizam-se duas vezes por semana, durante a tarde (15h ou 16h) ou à noite (19h) e são de frequência obrigatória",
+   "local": "Escola Profissional Dr. Francisco Fernandes",
+   "destinatarios": "Cidadãos com idade igual ou superior a 16 anos cuja língua materna não é a língua portuguesa e /ou que não detenham competências básicas, intermédias ou avançadas em língua portuguesa de acordo com o QECRL.",
+   "habilitacoes_acesso": "Não são exigidas habilitações escolares.",
+   "gratuito": null,
+   "ultimas_vagas": null,
+   "url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14836/InformacaoId/54834/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa"
+  }
+ ]
+}

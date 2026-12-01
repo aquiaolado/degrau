@@ -1,0 +1,39 @@
+{
+ "fontes": [
+  "https://www.qualifica.gov.pt/#/pesquisaCentros",
+  "https://www.madeira.gov.pt/iq/Estrutura/IQ/Contactos",
+  "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14836/InformacaoId/174661/UnidadeOrganicaId/16/CatalogoId/0"
+ ],
+ "data_recolha": "2026-12-01",
+ "total": 2,
+ "centros": [
+  {
+   "nome": "Centro Qualifica do Instituto para a Qualificação, IP-RAM",
+   "entidade_promotora": "Instituto para a Qualificação, IP-RAM",
+   "morada": "Rua de São Martinho (Escola Profissional Dr. Francisco Fernandes)",
+   "local_fonte": "Centro Qualifica | 3.º andar da Escola Profissional Dr. Francisco Fernandes",
+   "codigo_postal": "9000-644",
+   "concelho": "Funchal",
+   "ilha": "Madeira",
+   "telefone": "(+351) 291721360",
+   "email": "geral.iq@edu.madeira.gov.pt",
+   "horario": "2ª a 6ª feira: 09h00-12h00 e 14h00-16h30",
+   "fonte_url": "https://www.madeira.gov.pt/iq/Estrutura/IQ/OfertaFormativa/ctl/Read/mid/14836/InformacaoId/174661/UnidadeOrganicaId/16/CatalogoId/0",
+   "fonte_contactos": "https://www.madeira.gov.pt/iq/Estrutura/IQ/Contactos"
+  },
+  {
+   "nome": "Centro Qualifica da Escola de Hotelaria e Turismo da Madeira (EHTM)",
+   "entidade_promotora": "Escola de Hotelaria e Turismo da Madeira",
+   "morada": null,
+   "codigo_postal": null,
+   "concelho": null,
+   "ilha": "Madeira",
+   "telefone": null,
+   "email": null,
+   "horario": null,
+   "fonte_url": "https://www.qualifica.gov.pt/#/pesquisaCentros",
+   "nota": "Aparece na lista de centros do portal Qualifica (ANQEP); a ficha do centro não pôde ser lida (ver relatório). Contactos da escola em escolas-profissionais-madeira.json."
+  }
+ ],
+ "nota": "Lista incompleta: a pesquisa por região do portal Qualifica não pôde ser usada (API com autenticação e página que não responde sem janela visível). Ficaram os centros que o IQ e a lista de centros do Qualifica identificam pelo nome como sendo da Madeira."
+}
