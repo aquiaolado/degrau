@@ -7,13 +7,14 @@
   if (!box) return;
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function eu(k, o) { try { var E = JSON.parse(localStorage.getItem('degrau-eu') || '{}') || {}, x = E[k] || {}; for (var i in o) x[i] = o[i]; x.d = new Date().toISOString().slice(0, 10); E[k] = x; localStorage.setItem('degrau-eu', JSON.stringify(E)); } catch (e) {} } /* para o painel «Eu» (/comeca/eu/) */
   function ls(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k) || 'null'); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } }
   function lsRaw(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
   function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim(); }
   function hoje() { return new Date().toISOString().slice(0, 10); }
   var est, PROF = [], PU = {};
   function novo() { est = ls('degrau-experimenta') || {}; est.p = est.p || []; est.m = est.m || {}; est.d = est.d || []; }
-  function guarda() { ls('degrau-experimenta', est); }
+  function guarda() { ls('degrau-experimenta', est); var mm = Object.keys(est.m).map(function (id) { var b = box.querySelector('li[data-m="' + id + '"] b'); return b ? b.textContent.trim() : ''; }).filter(Boolean); var o = { m: mm, n: est.d.length }; if (Object.keys(PU).length) o.p = est.p.map(function (u) { return PU[u] ? PU[u].n : ''; }).filter(Boolean); eu('experimenta', o); }
   novo();
 
   /* fase: o que se mostra */

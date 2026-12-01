@@ -9,6 +9,7 @@
   var $ = function (id) { return document.getElementById(id); };
   if (!$('cp')) return;
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function eu(k, o) { try { var E = JSON.parse(localStorage.getItem('degrau-eu') || '{}') || {}, x = E[k] || {}; for (var i in o) x[i] = o[i]; x.d = new Date().toISOString().slice(0, 10); E[k] = x; localStorage.setItem('degrau-eu', JSON.stringify(E)); } catch (e) {} } /* para o painel «Eu» (/comeca/eu/) */
   function ls(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k) || 'null'); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } }
   function lsRaw(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
   function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim(); }
@@ -97,10 +98,10 @@
         if (est.c[c[0]] === 3) bons.push([d, c[1].toLowerCase()]);
       });
       if (!w) return null;
-      var sc = Math.round(100 * s / w);
+      var sc = Math.round(100 * s / w), o0 = sc;
       if (PI && l.p.r) sc = Math.round(0.5 * sc + 0.5 * afin6(PI, l.p.r));
       bons.sort(function (a, b) { return b[0] - a[0]; });
-      return { p: l.p, sc: sc, bons: bons.slice(0, 2).map(function (b) { return b[1]; }) };
+      return { p: l.p, sc: sc, o: o0, bons: bons.slice(0, 2).map(function (b) { return b[1]; }) };
     }).filter(Boolean).sort(function (a, b) { return b.sc - a.sc; });
   }
   function lista(arr) { return arr.length < 2 ? arr.join('') : arr.slice(0, -1).join(', ') + ' e ' + arr[arr.length - 1]; }
@@ -110,6 +111,7 @@
     var fortes = CAP.filter(function (c) { return est.c[c[0]] === 3; }), meios = CAP.filter(function (c) { return est.c[c[0]] === 2; });
     var ouro = fortes.filter(function (c) { return est.g[c[0]]; });
     var treinar = CAP.filter(function (c) { return est.c[c[0]] === 1 && est.g[c[0]]; })[0] || CAP.filter(function (c) { return est.c[c[0]] === 1; })[0];
+    eu('capacidades', { l: fortes.map(function (c) { return c[1]; }), o: ouro.map(function (c) { return c[1]; }) });
     var base = fortes.length ? fortes : meios, h = '<h2>Em que és bom</h2>';
     if (fortes.length) h += '<p class="cp-lead">Dizes que és bom a <b>' + esc(lista(fortes.map(function (c) { return c[1].toLowerCase(); }))) + '</b>. Isto é muito útil para escolher: as profissões e os cursos onde estas capacidades contam vão parecer-te mais fáceis e dar-te mais vontade de continuar.</p>';
     else h += '<p class="cp-lead">Ainda não te vês como forte em nada. Isso é muito comum, sobretudo quando ainda não tiveste oportunidade de experimentar. Vamos olhar para aquilo em que te desenrascas: <b>' + esc(lista(meios.map(function (c) { return c[1].toLowerCase(); })) || 'tudo se treina') + '</b>.</p>';
@@ -136,6 +138,7 @@
     var box = $('cp-pr'); if (!box) return;
     if (!D) { box.innerHTML = '<p class="cp-nota">Não conseguimos carregar as profissões. Tenta outra vez mais tarde.</p>'; return; }
     var temP = !!perfil(), junta = temP && est.j !== 0, L = profs(junta).slice(0, 12);
+    var m = {}; profs(false).forEach(function (x) { m[x.p.u] = x.o; }); eu('capacidades', { s: m });
     box.innerHTML = '<h3 class="cp-h3">Profissões que pedem o que tens</h3>' +
       (temP ? '<label class="cp-jun"><input type="checkbox" id="cp-jun"' + (junta ? ' checked' : '') + '> Juntar os teus interesses (já fizeste um teste de interesses)</label>' : '') +
       '<div class="cp-pls">' + L.map(function (x) {

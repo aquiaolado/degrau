@@ -7,6 +7,7 @@
   if (!box) return;
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function eu(k, o) { try { var E = JSON.parse(localStorage.getItem('degrau-eu') || '{}') || {}, x = E[k] || {}; for (var i in o) x[i] = o[i]; x.d = new Date().toISOString().slice(0, 10); E[k] = x; localStorage.setItem('degrau-eu', JSON.stringify(E)); } catch (e) {} } /* para o painel «Eu» (/comeca/eu/) */
   function ls(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k) || 'null'); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } }
   function lsRaw(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
   function norm(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim(); }
@@ -39,6 +40,7 @@
     var sel = Object.keys(est.b).filter(function (k) { return est.b[k] > 0; }), resp = Object.keys(est.b).length;
     sel.sort(function (a, b) { return est.b[b] - est.b[a]; });
     var ord = {}; sel.forEach(function (k, i) { ord[k] = i; });
+    eu('barreiras', { l: sel.slice(0, 5).map(function (k) { var g = box.querySelector('fieldset[data-b="' + k + '"] legend'); return [g ? g.textContent.trim() : k, est.b[k], k]; }) });
     box.querySelectorAll('.ba-ap').forEach(function (d) {
       var id = d.getAttribute('data-b'), on = id in ord;
       d.hidden = sel.length > 0 && !on; d.open = on; d.style.order = on ? ord[id] : 99;

@@ -8,6 +8,7 @@
   if (!box) return;
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function eu(k, o) { try { var E = JSON.parse(localStorage.getItem('degrau-eu') || '{}') || {}, x = E[k] || {}; for (var i in o) x[i] = o[i]; x.d = new Date().toISOString().slice(0, 10); E[k] = x; localStorage.setItem('degrau-eu', JSON.stringify(E)); } catch (e) {} } /* para o painel «Eu» (/comeca/eu/) */
   function ls(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k) || 'null'); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } }
   function lista(a) { a = a.filter(Boolean); return a.length < 2 ? (a[0] || '') : a.slice(0, -1).join(', ') + ' e ' + a[a.length - 1]; }
   var F = JSON.parse($('pe-dados').textContent).f, K = F.map(function (f) { return f[0]; }), res = $('pe-res'), LI = [].slice.call(box.querySelectorAll('.pe-q li'));
@@ -95,10 +96,11 @@
       var mz = z.reduce(function (a, b) { return a + b; }, 0) / z.length;
       var s = 0, q = [];
       USA.forEach(function (k, j) { var zz = z[j] - mz / 2; s += p[k] * zz; if (p[k] > .2 && zz > .4) q.push(PEDE[k]); else if (p[k] < -.2 && zz < -.4) q.push(POUCO[k]); });
-      s = Math.tanh(s / 3);
+      s = Math.tanh(s / 3); var s0 = s;
       if (pf && o.r && o.r.length === 6) s = (s + corr(pf, o.r)) / 2;
-      return { p: o, s: s, q: q };
+      return { p: o, s: s, o: Math.max(0, Math.round(50 + s0 * 50)), q: q };
     }).filter(Boolean).sort(function (a, b) { return b.s - a.s; });
+    var m = {}; L.forEach(function (o) { m[o.p.u] = o.o; }); eu('estilo', { s: m });
     var vis = {}, out = [];
     L.forEach(function (o) { if (out.length < 9 && (vis[o.p.ss] || 0) < 2) { vis[o.p.ss] = (vis[o.p.ss] || 0) + 1; out.push(o); } });
     return '<div class="pe-pf">' + out.map(function (o) {
@@ -126,6 +128,7 @@
   function resultado() {
     if (nResp() < 20) return;
     var sc = scores();
+    eu('estilo', { l: K.map(function (k) { return TX[k][banda(sc[k])][0]; }) });
     var h = '<h3>As cinco partes do teu estilo</h3>' + K.map(function (k) {
       var f = nomeF(k), v = sc[k], bd = banda(v);
       return '<div class="pe-bar"><b>' + esc(f[1]) + ': ' + esc(TX[k][bd][0]) + '</b><div class="pe-tr" role="img" aria-label="' + esc(f[1] + ', ' + v + ' em 100') + '"><i style="left:' + v + '%"></i></div>' +
