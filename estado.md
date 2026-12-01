@@ -1,4 +1,4 @@
-# Estado do Degrau.eu (atualizado 30 Nov 2026)
+# Estado do Degrau.eu (atualizado 1 Dez 2026)
 
 Ler só este ficheiro ao começar. Detalhes em `docs/` e na memória do projeto. Português de Portugal, tratamento por «tu». Sem serviços pagos.
 
@@ -9,19 +9,20 @@ O Degrau quer ser **a** referência em Portugal para definir o percurso escolar 
 - Catálogo CNQ/UFCD, IEFP, ensino superior completo (5 973 fichas DGES), cursos livres/NAU/seniores.
 - **Escolas: 5 340** em /escolas/ (PR 88 e 89, 27 Nov), com Oferta Formativa em 1 309 e filtros CEF/Artístico. Ilhas completas. Já feito, não refazer.
 - 301 páginas de profissões (ESCO), famílias CPP, orientação pelo objetivo (/profissoes/futuro/), ferramentas de interesses.
+- Site arrumado por ciclo: /ciclos/ (antes/durante/depois, seletor aluno/pais/orienta, ?sou=), «Estás aqui» em todas as páginas, /para-pais/.
 - Composição em cartões em todo o site; ligação em todos os cartões; prazos por ciclo; simulador de candidatura; «Durante» do superior (/ja-estou-no-superior/).
 - Dados europeus: Cedefop até 2035; PR 106 (Eurostudent, OVATE, Eurograduate, PIAAC) em curso.
 - Facebook/Instagram: publicação automática diária às 18h desde 25 Nov.
 - Sitemap dividido (índice + 5 ficheiros), Google leu com sucesso; CDN Hostinger desligada.
 
 ## Falta
+- Site por ciclo (aprovado 1 Dez): lotes 1–3 feitos (PR 109 páginas de ciclo cheias, 110 «Estás aqui» em 33 667 páginas, 111 /para-pais/). Falta o lote 4: guias provas-escola (ModA/9.º) e alojamento; rascunhos em build/scripts/rascunhos/ciclos/, regras a confirmar nas fontes oficiais pelo portátil.
 - Dados europeus: concluir os 4 passos em `documentos/dados-europeus-resumo.md` (resumo em /mnt/project-files/degrau/documentos/).
 - Emails dos centros IEFP: só por pedido escrito ao IEFP (de qual@degrau.eu); texto por escrever se o Paulo quiser.
 - Recolhas pendentes no portátil e pendentes das personas (ver threads bloqueadas de 25–27 Nov).
 - Ofertas de formação no site (thread em revisão).
 
 ## Em reflexão / à espera do Paulo
-- Reorganização do site por ciclo (antes/durante/depois, públicos, filtros «ao teu alcance»): proposta de 22 Nov.
 - Estratégia de crescimento (atrair/reter/fazer falar/próximo degrau), prioridades 1–9, de 24 Nov.
 - Facebook: Paulo escolher o distrito para partilhas manuais em grupos.
 - Newsletter só quando houver inscritos; Search Console quando o site estiver mais desenvolvido.
