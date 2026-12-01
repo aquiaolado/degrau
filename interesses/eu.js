@@ -22,10 +22,15 @@
     var n = 0, da = 0, db = 0; for (i = 0; i < 6; i++) { n += (a[i] - ma) * (b[i] - mb); da += (a[i] - ma) * (a[i] - ma); db += (b[i] - mb) * (b[i] - mb); }
     return da && db ? n / Math.sqrt(da * db) : 0;
   }
+  function afin6(v, r) { // igual a afin() em /interesses/ferramentas.js: metade forma (correlação), metade gosto pelos 3 tipos principais da profissão
+    var o = [0, 1, 2, 3, 4, 5].sort(function (a, b) { return r[b] - r[a]; }), mx = Math.max.apply(null, v), mn = Math.min.apply(null, v);
+    var g = mx === mn ? 0.5 : (3 * (v[o[0]] - mn) + 2 * (v[o[1]] - mn) + (v[o[2]] - mn)) / (6 * (mx - mn));
+    return Math.round(Math.max(0, Math.min(100, 0.5 * (50 + 50 * corr(v, r)) + 50 * g)));
+  }
   var url = location.pathname.replace(/index\.html$/, '');
   fetch('/interesses/dados/profissoes.json').then(function (r) { return r.json(); }).then(function (d) {
     var p = d.p.filter(function (x) { return x.u === url; })[0]; if (!p) return;
-    var a = Math.round(Math.max(0, Math.min(100, 50 + 50 * corr(v, p.r))));
+    var a = afin6(v, p.r);
     var b = a >= 85 ? 'muito parecida contigo' : a >= 70 ? 'parecida contigo' : a >= 55 ? 'algumas coisas em comum' : 'pouco a ver contigo';
     box.innerHTML = '<b style="font-size:1.05rem">' + a + ' %</b> <span>' + b + '</span> <small>· pelas ' + ks.length + ' ferramenta' + (ks.length > 1 ? 's' : '') + ' que fizeste</small> <a href="/interesses/resultados/" style="color:inherit">O meu painel</a>';
     alvo.insertAdjacentElement('afterend', box);

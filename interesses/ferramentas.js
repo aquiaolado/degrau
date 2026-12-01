@@ -43,13 +43,21 @@
   'RIASEC'.split('').forEach(function (k) { FR[k] = FR[k].concat(FR2[k]); });
   function baralha(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
   // n frases por tipo, tiradas à sorte do banco, intercaladas para não aparecerem seguidas do mesmo tipo
+  // As ferramentas que usam o banco comum (teste, teste completo, teste que se adapta) preferem frases que ainda
+  // não te mostraram neste aparelho (degrau-vistas). Quando já viste todas as de um tipo, recomeça.
+  function vistas() { try { return JSON.parse(lsGet('degrau-vistas') || '{}') || {}; } catch (e) { return {}; } }
+  function marcaVistas(L) { var V = vistas(); L.forEach(function (f) { V[f] = 1; }); lsSet('degrau-vistas', JSON.stringify(V)); }
+  function frescas(lista, n) {
+    var V = vistas(), b = baralha(lista.slice()), novas = b.filter(function (f) { return !V[f]; }), velhas = b.filter(function (f) { return V[f]; });
+    return novas.concat(velhas).slice(0, n);
+  }
   function sorteia(n, banco) {
-    banco = banco || FR; var s = {}, out = [];
-    'RIASEC'.split('').forEach(function (k) { s[k] = baralha(banco[k].slice()).slice(0, n); });
+    var comum = !banco; banco = banco || FR; var s = {}, out = [];
+    'RIASEC'.split('').forEach(function (k) { s[k] = comum ? frescas(banco[k], n) : baralha(banco[k].slice()).slice(0, n); if (comum) marcaVistas(s[k]); });
     for (var j = 0; j < n; j++) baralha('RIASEC'.split('')).forEach(function (k) { out.push({ t: k, f: s[k][j] }); });
     return out;
   }
-  var PERG = sorteia(7);
+  var PERG = [];
   var RESP = [['Nada', 0], ['Pouco', 1], ['Gosto', 2], ['Adoro', 3]];
 
   // Jogo: os 15 pares possíveis entre os seis tipos, cada tipo aparece 5 vezes.
@@ -78,7 +86,21 @@
     var n = 0, da = 0, db = 0; for (i = 0; i < 6; i++) { n += (a[i] - ma) * (b[i] - mb); da += (a[i] - ma) * (a[i] - ma); db += (b[i] - mb) * (b[i] - mb); }
     return da && db ? n / Math.sqrt(da * db) : 0;
   }
-  function afin(v, p) { return Math.round(Math.max(0, Math.min(100, 50 + 50 * corr(v, p.r)))); }
+  // Afinidade (1/12/2026): metade é a FORMA (correlação entre o teu hexágono e o da profissão), metade é quanto
+  // gostas dos TRÊS TIPOS PRINCIPAIS da profissão (o 1.º pesa 3, o 2.º 2, o 3.º 1; o teu tipo mais alto = 1, o mais baixo = 0).
+  function gostoTipos(v, r) {
+    var mx = Math.max.apply(null, v), mn = Math.min.apply(null, v), q = ordem(r);
+    if (mx === mn) return 0.5;
+    return (3 * (v[q[0]] - mn) + 2 * (v[q[1]] - mn) + (v[q[2]] - mn)) / (6 * (mx - mn));
+  }
+  function afin(v, p) { return Math.round(Math.max(0, Math.min(100, 0.5 * (50 + 50 * corr(v, p.r)) + 50 * gostoTipos(v, p.r)))); }
+  // porque é que esta profissão aparece: os tipos principais dela que também estão entre os teus três primeiros
+  function porque(v, p) {
+    var o = ordem(v).slice(0, 3), q = ordem(p.r).slice(0, 2), com = q.filter(function (t) { return o.indexOf(t) >= 0; });
+    var nm = function (t) { return T[t].e + ' ' + T[t].n; };
+    return '<span class="fi-porque">' + (com.length === 2 ? 'Pede ' + nm(q[0]) + ' e ' + nm(q[1]) + ', dois dos teus tipos mais fortes' :
+      com.length ? 'Pede ' + nm(com[0]) + ', um dos teus tipos mais fortes' + (com[0] !== q[0] ? ', mas sobretudo ' + nm(q[0]) : '') : 'Pede sobretudo ' + nm(q[0]) + ': pouco a ver com os teus tipos') + '</span>';
+  }
   function codigo(v) { var o = ordem(v); return T[o[0]].k + T[o[1]].k; }
   function cod2(v) { return v.map(function (x) { return Math.max(0, Math.min(9, Math.round(x))); }).join(''); }
   function lerCod(s) { return /^\d{6}$/.test(s || '') ? s.split('').map(Number) : null; }
@@ -145,7 +167,7 @@
       '<p>' + esc(a.d) + '</p><p>' + esc(b.d) + '</p>' +
       '<ul class="fi-barras">' + o.map(function (k) { var pc = Math.round(v[k] / max * 100); return '<li><span>' + T[k].e + ' ' + esc(T[k].n) + '</span><i style="--p:' + pc + '%;--c:' + T[k].c + '"></i><b>' + pc + '%</b></li>'; }).join('') + '</ul>' +
       '<p class="fi-acoes"><button type="button" class="btn" id="fi-partilha">Partilhar o resultado</button> <button type="button" class="ligacao" id="fi-denovo">Fazer de novo</button></p></div></div>' +
-      quadro(v, max) + (extra || '') +
+      quadro(v, max) + (extra || '') + como(origem) +
       (feitas ? '<a class="fi-painel-lig" href="/interesses/resultados/"><b>O meu painel</b><span>' + (feitas > 1 ? 'Já fizeste ' + feitas + ' ferramentas. Vê onde concordam e onde não.' : 'Fizeste 1 de 11 ferramentas. Faz mais duas para veres se dão o mesmo.') + '</span></a>' : '') +
       '<div id="fi-profs"></div><div class="fi-mais-int"><h3>Explora também no mapa</h3><p>' +
       uniq(a.int.concat(b.int)).map(function (i) { return '<a class="chip" href="/interesses/#' + i + '">' + esc(INT[i]) + '</a>'; }).join(' ') + '</p></div>' +
@@ -153,7 +175,8 @@
     app.innerHTML = h;
     app.scrollIntoView({ behavior: 'smooth', block: 'start' });
     listaProfs(document.getElementById('fi-profs'), v);
-    document.getElementById('fi-denovo').onclick = function () { try { history.replaceState(null, '', location.pathname); } catch (e) {} iniciar(); };
+    segPessoal(app.querySelector('.fi-res-top'), v);
+    document.getElementById('fi-denovo').onclick = function () { var so = document.querySelector('section.seg:not(.fi-seg)'); if (so) so.hidden = false; try { history.replaceState(null, '', location.pathname); } catch (e) {} iniciar(); };
     var ap = document.getElementById('fi-apaga'); if (ap) ap.onclick = function () { lsSet('degrau-perfil', null); lsSet('degrau-resultados', null); this.parentNode.textContent = 'Apagado. Este aparelho já não guarda o teu resultado.'; };
     document.getElementById('fi-partilha').onclick = function () {
       var url = location.origin + location.pathname + '#r=' + cod, t = 'O meu perfil no Degrau: ' + a.n + ' com ' + b.n;
@@ -161,6 +184,40 @@
       else { try { navigator.clipboard.writeText(url); this.textContent = 'Ligação copiada'; } catch (e) { prompt('Copia esta ligação:', url); } }
       conta('partilha');
     };
+  }
+  // «Como chegámos a este resultado»: o método de cada ferramenta, em linguagem simples (textos em metodos.js)
+  var COMO_PROF = '<b>As profissões.</b> Cada uma das 301 profissões tem um perfil nos mesmos seis tipos (dados O*NET 30.2, dos Estados Unidos, ligados às profissões portuguesas pelo código ISCO). A percentagem junta duas coisas em partes iguais: se a <b>forma</b> do teu hexágono se parece com a da profissão, e quanto gostas dos <b>três tipos principais</b> que ela pede (o primeiro conta mais). Por baixo de cada cartão dizemos porque aparece.';
+  var COMO_REP = '<b>Porque é que algumas perguntas se repetem?</b> Todas as ferramentas medem os mesmos seis tipos, de maneiras diferentes, para veres se dão o mesmo. O teste, o teste completo e o teste que se adapta tiram frases do mesmo banco de 126 atividades; agora cada um prefere as que ainda não te mostrou neste aparelho.';
+  function como(origem) {
+    var b = origem.replace('-partilhado', ''), f = ((window.DegrauM || {}).lista || []).filter(function (x) { return x.k === b; })[0];
+    if (!f || !f.como) return '';
+    return '<details class="fi-quadro fi-como"><summary>Como chegámos a este resultado</summary><div class="fi-como-t"><p><b>Esta ferramenta.</b> ' + f.como + '</p><p>' + COMO_PROF + '</p><p>' + COMO_REP + '</p></div></details>';
+  }
+  // «E agora?» logo a seguir ao resumo, com ligações feitas para o teu resultado.
+  // A secção fixa da página (para quem não tem JavaScript) fica escondida enquanto esta estiver à vista.
+  function segPessoal(depois, v, op) {
+    var orig = document.querySelector('section.seg:not(.fi-seg)'); if (!orig || !depois) return;
+    var velho = document.querySelector('section.fi-seg'); if (velho) velho.parentNode.removeChild(velho);
+    op = op || {};
+    var s = orig.cloneNode(true), o = ordem(v), a = T[o[0]], b = T[o[1]], cod = o.slice(0, 3).map(function (t) { return T[t].k; }).join('');
+    s.classList.add('fi-seg'); s.removeAttribute('aria-labelledby'); s.setAttribute('aria-label', 'E agora?');
+    var h2 = s.querySelector('h2'); if (h2) h2.removeAttribute('id');
+    var R = {}; try { R = JSON.parse(lsGet('degrau-resultados') || '{}') || {}; } catch (e) {}
+    var L = ((window.DegrauM || {}).lista || []), falta = L.filter(function (f) { return f.g === 'i' && !R[f.k]; })[0];
+    var ia = a.int[0], ib = b.int.filter(function (x) { return x !== ia; })[0];
+    var c1 = op.painel && (!falta || op.ki >= 3) && op.cmp ? ['/interesses/comparar/?a=' + encodeURIComponent(op.cmp[0]) + '&b=' + encodeURIComponent(op.cmp[1]), 'Compara as duas do topo', 'Lado a lado: o que se faz, o perfil que pedem e os caminhos até lá.'] :
+      falta ? [falta.u, 'Confirma com outra ferramenta', 'Faz «' + falta.n + '» (' + falta.t + '). Se der parecido, a pista fica forte.'] :
+      ['/interesses/resultados/', 'Vê tudo junto', 'O meu painel junta as ferramentas e mostra onde concordam.'];
+    var cs = [c1,
+      ['#' + (op.painel ? 'fp-profs' : 'fi-profs'), 'Vê as profissões do teu perfil', 'Ordenadas pelo teu código ' + cod + ', com o porquê de cada uma.'],
+      ['/interesses/#' + ia, 'Vê o que podes estudar', 'Cursos de ' + INT[ia] + (ib ? ' e de ' + INT[ib] : '') + ', do curso grátis à licenciatura.'],
+      ['#quem-orienta', 'Fala com quem orienta', 'Psicólogo da escola, Centro Qualifica ou IEFP perto de ti. É gratuito.']];
+    s.querySelectorAll('ol > li > a').forEach(function (el, k) {
+      if (!cs[k]) return; el.setAttribute('href', cs[k][0]);
+      var bb = el.querySelector('b'), sp = el.querySelector('span'); if (bb) bb.textContent = cs[k][1]; if (sp) sp.textContent = cs[k][2];
+    });
+    orig.hidden = true;
+    depois.insertAdjacentElement('afterend', s);
   }
   function uniq(a) { return a.filter(function (x, i) { return a.indexOf(x) === i; }); }
 
@@ -173,9 +230,9 @@
         var L = P.filter(function (x) { return filtro === 'todas' || (filtro === 'sem' ? x.p.cp > 0 || x.p.g.some(function (g) { return /nível [2-5]|9\.º|12\.º/i.test(g[0]); }) : x.p.cs > 0); });
         var top = L.slice(0, mostra), fams = {};
         top.forEach(function (x) { fams[x.p.fs] = 1; });
-        box.innerHTML = '<h3>As profissões mais parecidas contigo</h3><p class="hint">A percentagem compara o teu perfil com os gostos que cada profissão pede (dados de interesses do O*NET). Não diz se és bom nela, nem se há emprego: é uma pista para explorar.</p>' +
+        box.innerHTML = '<h3>As profissões mais parecidas contigo</h3><p class="hint">A percentagem compara o teu perfil com os gostos que cada profissão pede (dados de interesses do O*NET): conta a forma do teu hexágono e se gostas dos tipos principais da profissão. Não diz se és bom nela, nem se há emprego: é uma pista para explorar.</p>' +
           '<p class="fi-filtros" role="group" aria-label="Filtrar">' + [['todas', 'Todas'], ['sem', 'Com curso profissional ou CTeSP'], ['sup', 'Com licenciatura']].map(function (f) { return '<button type="button" data-f="' + f[0] + '" aria-pressed="' + (filtro === f[0]) + '">' + f[1] + '</button>'; }).join('') + '</p>' +
-          '<div class="fi-grelha">' + top.map(function (x) { return cartao(x.p, x.a); }).join('') + '</div>' +
+          '<div class="fi-grelha">' + top.map(function (x) { return cartao(x.p, x.a, porque(v, x.p)); }).join('') + '</div>' +
           '<p class="fi-acoes">' + (L.length > mostra ? '<button type="button" class="btn" id="fi-ver">Ver mais ' + Math.min(12, L.length - mostra) + '</button> ' : '') +
           '<button type="button" class="btn fi-surp" id="fi-surp">🎲 Surpreende-me</button> ' +
           (top.length > 1 ? '<a class="ligacao" href="/interesses/comparar/?a=' + encodeURIComponent(top[0].p.u) + '&b=' + encodeURIComponent(top[1].p.u) + '">Comparar as duas primeiras</a>' : '') + '</p><div id="fi-surp-box"></div>';
@@ -357,7 +414,7 @@
   // ---------- arranque ----------
   var app = document.getElementById('fi-app'), modo = app && app.dataset.modo, M = window.DegrauM || {};
   // métodos novos (metodos.js) recebem estas peças
-  var API = { T: T, INT: INT, FR: FR, esc: esc, get: get, conta: conta, lsGet: lsGet, lsSet: lsSet, baralha: baralha, sorteia: sorteia, ordem: ordem, corr: corr, afin: afin,
+  var API = { T: T, INT: INT, FR: FR, esc: esc, get: get, conta: conta, lsGet: lsGet, lsSet: lsSet, baralha: baralha, sorteia: sorteia, ordem: ordem, corr: corr, afin: afin, porque: porque, segPessoal: segPessoal, frescas: frescas, marcaVistas: marcaVistas, COMO_PROF: COMO_PROF, COMO_REP: COMO_REP,
     hexagono: hexagono, cartao: cartao, banda: banda, forca: forca, quadro: quadro, resultado: function (a, v, m, o, x) { resultado(a, v, m, o, x); }, uniq: uniq };
   window.DegrauFI = API;
   function iniciar() { if (modo === 'teste') teste(app); else if (modo === 'jogo') jogo(app); else if (M[modo]) M[modo](app, API); }

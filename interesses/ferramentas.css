@@ -149,3 +149,10 @@
 .fp-falta{font-size:.8rem;font-weight:700;color:var(--muted)}
 .fi-f4{grid-column:span 12;flex-direction:row;flex-wrap:wrap;align-items:center;gap:6px 14px;background:var(--soft)}.fi-f4 span{flex:1 1 280px}
 .fi-todas{margin:8px 0 26px}
+/* 1/12/2026: porquê de cada profissão, frase do perfil junto, firmeza dos tipos, «como chegámos» */
+.fi-porque{display:block;margin-top:5px;font-size:.8rem;line-height:1.35;color:#4a5568;font-style:normal}
+.fp-frase{margin:.5rem 0;line-height:1.5}
+.fp-firmes{display:flex;flex-wrap:wrap;gap:6px 10px;margin:.4rem 0;font-size:.88rem}
+.fp-firmes span{background:#f4efe1;border-radius:99px;padding:3px 10px}
+.fi-como-t p,.fi-como-t li{line-height:1.5;margin:.35rem 0}
+.fi-seg{margin:18px 0}
