@@ -39,3 +39,6 @@ O Degrau quer ser **a** referência em Portugal para definir o percurso escolar 
 
 ## Mudança de pastas no portátil (30 Nov)
 Feito a 1 Dez: tarefas «Degrau - redes sociais» e «Degrau - vigia DGES» e os scripts dges_vigia.ps1 e recolha_pc_noturna.cmd já usam `Desktop\Sites\`. Falta só «Lagenda - recolha no PC»: corre com palavra-passe guardada, por isso o Paulo tem de a editar no Agendador de Tarefas (ação: `C:\Users\aquia\Desktop\Sites\scraper de cearte\recolha_pc_noturna.cmd`).
+
+## Regra do portátil (Paulo, 1 Dez)
+Os projetos só mexem dentro de `C:\Users\aquia\Desktop\Sites` (lá dentro podem fazer tudo; exceção: «scraper de cearte» enquanto as tarefas a usarem no sítio atual). Antes de mexer, ler a caixa comum; ao mudar algo que outros usem (mover/renomear pastas, caminhos, tarefas), deixar aviso curto em aquiaolado/asfeiras, ramo `fonte`, `docs/comum/caixa/`.
