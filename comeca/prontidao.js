@@ -64,7 +64,7 @@ ext:['É normal a família ter opiniões: quer o teu bem, mas a vida é tua. Aju
 var X={
 pre:['Escreve em três linhas como gostavas que fosse um dia teu daqui a cinco anos. Não precisa de ser realista: é para descobrires o que te importa.',['/prazos/','Vê os prazos que te tocam']],
 con:['Esta semana, escolhe uma decisão pequena e toma-a tu, sem pedir opinião. Depois repara: correu assim tão mal?',['/caderneta/','Aponta na tua caderneta']],
-cur:['Esta semana, fala com uma pessoa que faça um trabalho que não conheces. Pergunta-lhe o que faz num dia normal e do que mais gosta.',['/interesses/um-dia/','Ou começa por ler «Um dia na profissão»']],
+cur:['Esta semana, fala com uma pessoa que faça um trabalho que não conheces. Pergunta-lhe o que faz num dia normal e do que mais gosta.',['/comeca/experimenta/','Missões para ver uma profissão de perto']],
 cnf:['Lembra-te de uma coisa difícil que já conseguiste fazer. O que fizeste para lá chegar? Isso continua a ser teu.',['/interesses/as-minhas-forcas/','Descobre as tuas forças']]
 };
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
