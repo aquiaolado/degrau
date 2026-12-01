@@ -121,6 +121,7 @@
       '<h3 class="cp-h3">E agora?</h3><div class="cp-ls">' +
       lk('#cp-notas', 'Junta as tuas notas', 'Vê que cursos e vias pedem as disciplinas em que és melhor.', 'cp-1') +
       lk('/comeca/experimenta/', 'Experimenta antes de decidir', 'Põe à prova estas capacidades: missões, visitas, conversas.') +
+      lk('/comeca/barreiras-e-apoios/', 'O que te pode travar?', 'Dinheiro, distância, família: os apoios que existem para ti.') +
       lk('/comeca/o-que-valorizas/', 'O que é mais importante para ti?', 'Junta o que valorizas ao que sabes fazer.') +
       lk('/interesses/', 'Teste vocacional gratuito', 'Do que gostas: o outro lado da escolha.') +
       lk('/#ca', 'Começa aqui', 'Três perguntas e o teu caminho, passo a passo.') + '</div>' +
