@@ -61,6 +61,7 @@ function mostra(salva){
  '<div class="ca-c ca-o"><h4>2. As tuas opções</h4><div class="ca-l">'+ops.map(function(o){return card(o)}).join('')+'</div></div>'+
  '<div class="ca-c"><h4>3. Quem te ajuda perto</h4>'+card(d.h,'ca-h')+'</div></div>'+
  (k==='nada'||q==='escolher'?'<p class="ca-n"><b>Sentes que algo te trava?</b> <a href="/comeca/como-te-sentes/">Vê como te sentes com esta decisão</a>: 4 minutos, e dizemos-te o que ajuda primeiro.</p>':'')+
+ (k!=='sei'?'<p class="ca-n"><b>E o que queres da vida?</b> <a href="/comeca/o-que-valorizas/">Vê o que é mais importante para ti num trabalho</a>: segurança, ganhar bem, ajudar, tempo para os teus…</p>':'')+
  '<p class="ca-n">Não ficas preso a nada: podes mudar as respostas quando quiseres.</p>';
  out.hidden=false;
  if(salva){try{localStorage.setItem('degrau-comeca',JSON.stringify([f,q,k]))}catch(e){}}
