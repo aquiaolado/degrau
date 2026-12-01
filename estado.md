@@ -30,6 +30,7 @@ O Degrau quer ser **a** referência em Portugal para definir o percurso escolar 
 - **A fazer depois de 8 Dez:** quando sair o despacho final das provas 2027, pôr o dia de cada exame, pautas e reapreciação em /exames-nacionais/ e /guia/provas-escola/. Confirmar se o Despacho 576/2026 mexeu no calendário 2026/27 (não consegui ler).
 
 ## Em reflexão / à espera do Paulo
+- **Formas de orientação além dos interesses (estudo de 1 Dez):** /mnt/project-files/degrau/documentos/formas-de-orientacao-estudo.md. Paulo quer fazer todas; ordem proposta: prontidão para decidir, valores, experimentar, capacidades (+ as tuas notas), barreiras, a minha história, personalidade. Uma por conversa; à espera do sim para começar pela prontidão.
 - Estratégia de crescimento (atrair/reter/fazer falar/próximo degrau), prioridades 1–9, de 24 Nov.
 - Facebook: Paulo escolher o distrito para partilhas manuais em grupos.
 - Newsletter só quando houver inscritos; Search Console quando o site estiver mais desenvolvido.
