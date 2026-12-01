@@ -5,6 +5,7 @@
 var box=document.getElementById('pr');if(!box)return;
 var out=document.getElementById('pr-r');
 var K='degrau-prontidao';
+function eu(k,o){try{var E=JSON.parse(localStorage.getItem('degrau-eu')||'{}')||{},x=E[k]||{};for(var i in o)x[i]=o[i];x.d=new Date().toISOString().slice(0,10);E[k]=x;localStorage.setItem('degrau-eu',JSON.stringify(E))}catch(e){}} /* para o painel «Eu» */
 /* dificuldades: [id, grupo, nome, frase1, frase2] */
 var D=[
 ['mot','a','Vontade de pensar nisto agora','Agora não me apetece nada pensar no que vou fazer a seguir.','Acho que isto se resolve sozinho com o tempo, não preciso de decidir já.'],
@@ -134,7 +135,7 @@ function mostra(r,salva){
  o+='<p class="pr-n">As tuas respostas ficam só neste aparelho. <button type="button" class="pr-apaga" id="pr-apaga">Apagar as minhas respostas</button></p>';
  o+='<details class="pr-como"><summary>Como chegámos a este resultado</summary><p>As 20 frases da primeira parte seguem um modelo muito estudado das dificuldades em decidir a carreira (Gati, Krausz e Osipow, 1996), confirmado em dezenas de países, incluindo Portugal: falta de prontidão, falta de informação e informação que baralha, em 10 dificuldades. As 12 frases da segunda parte seguem o modelo de adaptabilidade de carreira de Savickas e Porfeli (2012), estudado também em Portugal. As frases são nossas. O encaminhamento por níveis (fazer sozinho, com uma ajuda breve, ou com acompanhamento) vem da forma como os serviços de carreira da Florida State University organizam o apoio. É uma ferramenta de orientação, não um teste clínico.</p></details>';
  out.innerHTML=o;out.hidden=false;
- if(salva){try{var s={};box.querySelectorAll('input:checked').forEach(function(e){s[e.name]=e.value});localStorage.setItem(K,JSON.stringify({d:new Date().toISOString().slice(0,10),r:s,n:n}))}catch(e){}}
+ eu('prontidao',{n:n,l:top.map(function(x){return x[0][2]})});if(salva){try{var s={};box.querySelectorAll('input:checked').forEach(function(e){s[e.name]=e.value});localStorage.setItem(K,JSON.stringify({d:new Date().toISOString().slice(0,10),r:s,n:n}))}catch(e){}}
 }
 document.getElementById('pr-ver').addEventListener('click',function(){
  var r=calcula(),fl=document.getElementById('pr-falta');

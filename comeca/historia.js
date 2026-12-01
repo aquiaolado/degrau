@@ -8,6 +8,7 @@
   if (!box) return;
   function $(id) { return document.getElementById(id); }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function eu(k, o) { try { var E = JSON.parse(localStorage.getItem('degrau-eu') || '{}') || {}, x = E[k] || {}; for (var i in o) x[i] = o[i]; x.d = new Date().toISOString().slice(0, 10); E[k] = x; localStorage.setItem('degrau-eu', JSON.stringify(E)); } catch (e) {} } /* para o painel «Eu» (/comeca/eu/) */
   function ls(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k) || 'null'); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } }
   var T = JSON.parse($('hi-dados').textContent).t, res = $('hi-res');
   var est;
@@ -115,11 +116,12 @@
     tm.forEach(function (o) { var w = T[o.t] ? T[o.t][1] : null; if (w) for (var j = 0; j < 6; j++) v[j] += w[j] * (o.s.length + o.n / 3); });
     var pf = perfil(), top = tm.slice(0, 3);
     var L = PROF.filter(function (p) { return p.r && p.r.length === 6; }).map(function (p) {
-      var s = corr(v, p.r); if (pf) s = (s + corr(pf, p.r)) / 2;
+      var s = corr(v, p.r), s0 = s; if (pf) s = (s + corr(pf, p.r)) / 2;
       var mx = p.r.indexOf(Math.max.apply(null, p.r));
       var porque = top.filter(function (o) { var w = T[o.t][1]; return w[mx] >= 1.5; }).map(function (o) { return T[o.t][0].toLowerCase(); });
-      return { p: p, s: s, q: porque };
+      return { p: p, s: s, o: Math.max(0, Math.round(50 + s0 * 50)), q: porque };
     }).sort(function (a, b) { return b.s - a.s; });
+    var m = {}; L.forEach(function (o) { m[o.p.u] = o.o; }); eu('historia', { s: m, l: tm.slice(0, 3).map(function (o) { return T[o.t] ? T[o.t][0] : o.t; }), t: x('tema') || temaVida() });
     var vis = {}, out = [];
     L.forEach(function (o) { if (out.length < 9 && (vis[o.p.ss] || 0) < 2) { vis[o.p.ss] = (vis[o.p.ss] || 0) + 1; out.push(o); } });
     return '<div class="hi-tm">' + out.map(function (o) {

@@ -7,6 +7,7 @@
   var form = document.getElementById('va'), out = document.getElementById('va-r');
   if (!form || !out) return;
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function eu(k, o) { try { var E = JSON.parse(localStorage.getItem('degrau-eu') || '{}') || {}, x = E[k] || {}; for (var i in o) x[i] = o[i]; x.d = new Date().toISOString().slice(0, 10); E[k] = x; localStorage.setItem('degrau-eu', JSON.stringify(E)); } catch (e) {} } /* para o painel «Eu» (/comeca/eu/) */
   function ls(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k) || 'null'); if (v === null) localStorage.removeItem(k); else localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } }
 
   var FAM = { rea: 'Fazer e crescer', ind: 'Liberdade', rec: 'Reconhecimento', rel: 'Pessoas', apo: 'Apoio', cond: 'Condições', vida: 'A tua vida' };
@@ -172,10 +173,10 @@
         if (x < 0.3 && est.t.indexOf(v[0]) >= 0) maus.push(v);
       });
       if (w < 0.6 * tw) return null;
-      var sc = Math.round(100 * s / w);
+      var sc = Math.round(100 * s / w), o0 = sc;
       if (PI && l.p.r) sc = Math.round(0.5 * sc + 0.5 * afin6(PI, l.p.r));
       bons.sort(function (a, b) { return b[0] - a[0]; });
-      return { l: l, sc: sc, bons: bons.slice(0, 2).map(function (b) { return b[1]; }), maus: maus.slice(0, 1) };
+      return { l: l, sc: sc, o: o0, bons: bons.slice(0, 2).map(function (b) { return b[1]; }), maus: maus.slice(0, 1) };
     }).filter(Boolean).sort(function (a, b) { return b.sc - a.sc; });
   }
 
@@ -186,6 +187,7 @@
     est.d = new Date().toISOString().slice(0, 10); ls('degrau-valores', est);
     var nomes = top.map(function (id) { return BY[id][1].toLowerCase(); });
     var tit = nomes.length ? (nomes.length > 1 ? nomes.slice(0, -1).join(', ') + ' e ' + nomes[nomes.length - 1] : nomes[0]) : '';
+    eu('valores', { l: top.map(function (id) { return BY[id][1]; }) });
     var fam = {}; Object.keys(FAM).forEach(function (f) { fam[f] = [0, 0]; });
     V.forEach(function (v) { fam[v[3]][0] += peso(v[0]); fam[v[3]][1] += 5; });
     var bars = Object.keys(FAM).map(function (f) { return [f, fam[f][0] / fam[f][1]]; }).sort(function (a, b) { return b[1] - a[1]; });
@@ -229,6 +231,7 @@
     var box = document.getElementById('va-pl'); if (!box) return;
     if (!D) { box.innerHTML = '<p>Não conseguimos carregar as profissões agora. <a href="/profissoes/">Vê-as aqui</a>.</p>'; return; }
     var L = profissoes(junta), PI = perfil();
+    if (L.length) { var m = {}; profissoes(false).forEach(function (x) { m[x.l.p.u] = x.o; }); eu('valores', { s: m }); }
     if (!L.length) { box.innerHTML = '<p>Marca pelo menos um valor como importante para vermos profissões. Ou <a href="/profissoes/">explora todas as profissões</a>.</p>'; return; }
     box.innerHTML = (PI ? '<label class="va-jun"><input type="checkbox" id="va-jun"' + (junta ? ' checked' : '') + '> Juntar com os teus interesses (das ferramentas que já fizeste)</label>' : '') +
       '<div class="va-pls">' + L.slice(0, 12).map(function (x, i) {
