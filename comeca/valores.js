@@ -211,7 +211,8 @@
       ['/profissoes/ranking/', 'Profissões por objetivo', 'As que ganham mais, com menos horas, mais estáveis…'],
       ['/interesses/#quem-orienta', 'Fala com quem orienta', 'Leva este retrato ao psicólogo da escola ou a um Centro Qualifica.'],
       ['/comeca/experimenta/', 'Experimenta antes de decidir', 'Vê de perto as profissões que te saíram: missões, dias abertos, escolas de verão.'],
-      ['/comeca/em-que-es-bom/', 'Em que és bom?', 'Junta as tuas capacidades e as tuas notas ao que valorizas.']];
+      ['/comeca/em-que-es-bom/', 'Em que és bom?', 'Junta as tuas capacidades e as tuas notas ao que valorizas.'],
+      ['/comeca/barreiras-e-apoios/', 'O que te pode travar?', 'Dinheiro, distância, família, notas: os apoios que existem para ti.']];
     h += '<h3 class="va-h3">E agora?</h3><div class="va-ls">' + seg.map(function (s, i) { return '<a href="' + s[0] + '"' + (i === 1 ? ' class="va-1"' : '') + '><b>' + esc(s[1]) + '</b><span>' + esc(s[2]) + '</span></a>'; }).join('') + '</div>' +
       '<details class="va-como"><summary>Como chegámos a este resultado</summary><p>Cada cartão vale 5 pontos se está entre as tuas 3 primeiras, 3 se é muito importante, 1 se é importante e 0 se é pouco importante. ' +
       'Para cada profissão vemos onde fica, entre as 301 do Degrau, em cada valor: valores e condições de trabalho do <a href="https://www.onetonline.org/">O*NET</a> (Estados Unidos, CC BY 4.0, ligados pela profissão ISCO), ' +
