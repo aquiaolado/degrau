@@ -186,6 +186,11 @@
     return w ? v.map(function (x) { return x / w; }) : null;
   }
   function corr(a, b) { var ma = 0, mb = 0, i, n = 0, da = 0, db = 0; for (i = 0; i < 6; i++) { ma += a[i] / 6; mb += b[i] / 6; } for (i = 0; i < 6; i++) { n += (a[i] - ma) * (b[i] - mb); da += (a[i] - ma) * (a[i] - ma); db += (b[i] - mb) * (b[i] - mb); } return da && db ? n / Math.sqrt(da * db) : 0; }
+  function afin6(v, r) { // igual a afin() em /interesses/ferramentas.js: metade forma (correlação), metade gosto pelos 3 tipos principais da profissão
+    var o = [0, 1, 2, 3, 4, 5].sort(function (a, b) { return r[b] - r[a]; }), mx = Math.max.apply(null, v), mn = Math.min.apply(null, v);
+    var g = mx === mn ? 0.5 : (3 * (v[o[0]] - mn) + 2 * (v[o[1]] - mn) + (v[o[2]] - mn)) / (6 * (mx - mn));
+    return Math.round(Math.max(0, Math.min(100, 0.5 * (50 + 50 * corr(v, r)) + 50 * g)));
+  }
   function top2(v) { return v.map(function (x, i) { return [x, i]; }).sort(function (a, b) { return b[0] - a[0]; }).slice(0, 2).map(function (x) { return x[1]; }); }
   function guarda() { ls('degrau-objetivo', est); }
 
@@ -207,7 +212,7 @@
       var v = riasec();
       return '<section class="ob-sec"><h2>2. As profissões que melhor cumprem esse objetivo</h2><p class="hint">Toca numa para ver se é para ti e o que te falta.' + (v ? ' A % ao lado diz quanto se parece com os teus interesses.' : '') + '</p><ol class="ob-r ob-top">' +
         r.slice(0, 12).map(function (x) {
-          var sim = v ? Math.round(Math.max(0, Math.min(100, 50 + 50 * corr(v, x.p.r)))) : null;
+          var sim = v ? afin6(v, x.p.r) : null;
           return '<li><span class="ob-bar"><i style="width:' + Math.round(x.s) + '%"></i></span><div><button type="button" class="ob-ver" data-i="' + x.i + '"><b>' + esc(x.p.n) + '</b></button><small>' +
             est.obj.map(function (o) { var ob = O.OBJ.filter(function (z) { return z.id === o; })[0]; return esc(ob.t(D, x.p, est.g) || ''); }).filter(Boolean).join(' · ') + '</small></div>' + (sim != null ? '<span class="ob-sim" title="Parecida com os teus interesses">' + sim + ' %<small>parecida</small></span>' : '') + '</li>';
         }).join('') + '</ol><p class="hint">Ou escolhe qualquer profissão: <select id="ob-qq"><option value="">Escolher…</option>' +
@@ -223,7 +228,7 @@
       if (!o) return out + '<p>Ainda não há dados oficiais sobre o que esta profissão pede. <a href="' + esc(p.u) + '">Vê a página da profissão</a>.</p></section>';
       // gostos
       out += '<div class="ob-4b"><div class="ob-c"><h3>Gostos</h3>';
-      if (v) { var s = Math.round(Math.max(0, Math.min(100, 50 + 50 * corr(v, p.r)))), tp = top2(p.r), tu = top2(v);
+      if (v) { var s = afin6(v, p.r), tp = top2(p.r), tu = top2(v);
         out += '<p class="ob-big">' + s + ' %</p><p>Esta profissão pede sobretudo <b>' + TIPOS[tp[0]] + '</b> e <b>' + TIPOS[tp[1]] + '</b>. Tu gostas mais de <b>' + TIPOS[tu[0]] + '</b> e <b>' + TIPOS[tu[1]] + '</b>.</p>' +
           (s < 55 ? '<p class="hint">Não é o que mais gostas. Dá para lá chegar, mas conta com mais esforço. Vê se há uma parte do trabalho que te atrai.</p>' : '');
       } else out += '<p>Ainda não sabemos do que gostas. <a href="/interesses/teste/">Faz o teste de interesses</a> (5 minutos) e volta aqui.</p>';

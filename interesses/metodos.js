@@ -22,6 +22,21 @@
     { k: 'forcas', u: '/interesses/as-minhas-forcas/', n: 'As minhas forças', m: 'Escolhes o que fazes bem', ref: 'My World of Work (Escócia)', g: 'c', t: '2 min' },
     { k: 'gosto-e-jeito', u: '/interesses/gosto-e-jeito/', n: 'Gosto e jeito', m: 'Áreas de que gostas + o jeito que achas que tens', ref: 'Check-U da Agência Federal de Emprego (Alemanha)', g: 'c', t: '3 min' }
   ];
+  // Como cada ferramenta chega ao resultado (aparece em «Como chegámos a este resultado» e no painel)
+  var COMO = {
+    teste: 'Cada frase é de um dos seis tipos: 7 de cada, tiradas à sorte de um banco de 126 atividades. Nada vale 0, Pouco 1, Gosto 2 e Adoro 3. Somamos os pontos de cada tipo: o máximo é 21. A percentagem é a tua soma a dividir por 21.',
+    jogo: 'Cada par põe frente a frente duas atividades de tipos diferentes e a que escolhes dá 1 ponto ao tipo dela. Cada tipo aparece 5 vezes, por isso o máximo é 5. Como tens sempre de escolher, mostra o que preferes mesmo quando gostas das duas.',
+    longo: '60 atividades, 10 de cada tipo, do mesmo banco do teste (primeiro saem as que ainda não viste). Não gosto vale 0, Não sei 1 e Gosto 2. Somamos por tipo: o máximo é 20.',
+    curto: 'Aqui não são atividades: são 24 frases sobre a tua maneira de ser, 4 de cada tipo. A escala de 1 a 5 conta de 0 a 4 e somamos por tipo: o máximo é 16. Mede como te vês.',
+    cartas: '30 profissões reais, 5 de cada tipo. Cada profissão tem um perfil nos seis tipos (O*NET). Quando dizes Gosto, somamos ao teu o perfil dela (os tipos em que fica acima da sua média sobem, os outros descem); Não sei soma um quarto; Não tira metade. No fim, o tipo mais baixo passa a ser o ponto de partida da escala.',
+    dia: '8 momentos de um dia, cada um com 3 opções de tipos diferentes. Cada escolha dá 1 ponto ao tipo da opção. Cada tipo aparece 4 vezes, por isso o máximo é 4.',
+    adapta: 'Primeiro 12 frases (2 de cada tipo). Depois mais 9: 2 de cada um dos três tipos que ficaram à frente e 1 de cada um dos outros. No fim, 3 duelos entre os teus três primeiros. O resultado é a média das tuas respostas em cada tipo (Nada 0 a Adoro 3), mais meio ponto por cada duelo ganho.',
+    trabalhar: '24 afirmações sobre como queres que seja o teu trabalho, 4 de cada tipo. Discordo vale 0, Não sei 1 e Concordo 2: o máximo é 8. Mede o ambiente de que gostas, por isso no painel conta metade.',
+    cursores: 'Cada cursor tem dois lados e cada lado está ligado a um ou dois tipos (por exemplo, «Ao ar livre» é Prático). Puxar para um lado dá até 2 pontos aos tipos desse lado; deixar no meio dá meio ponto aos dois. No painel conta metade.',
+    forcas: 'Escolhes até 10 coisas que fazes bem. Cada uma pertence a um tipo e vale 1 ponto (todos os tipos começam com 0,3, para nenhum ficar a zero). Mede o jeito que achas que tens, não o gosto, por isso no painel conta metade.',
+    'gosto-e-jeito': 'Parte 1: cada área de que gostas dá pontos aos tipos ligados a ela (Gosto muito 2, Mais ou menos 1). Parte 2: o jeito, de 1 a 5, em seis coisas, uma por tipo. O resultado é o gosto multiplicado por (0,4 + 0,6 × jeito): o jeito reforça o gosto, mas não o cria. No painel conta metade.'
+  };
+  F.forEach(function (f) { f.como = COMO[f.k]; });
   var FK = {}; F.forEach(function (f) { FK[f.k] = f; });
   M.lista = F;
 
@@ -195,7 +210,7 @@
   M.adapta = function (app, A) {
     inicio(app, A, 'Começa com 12 perguntas. Depois, o teste <b>escolhe as perguntas seguintes</b> a partir das tuas respostas, para separar melhor os tipos que ficaram à frente.', 'Começar', 'adapta', function () {
       var usadas = {}, sc = [[], [], [], [], [], []], pares = [0, 0, 0, 0, 0, 0], total = 0;
-      function tira(t, n) { var b = A.baralha(A.FR[t].filter(function (f) { return !usadas[f]; })).slice(0, n); b.forEach(function (f) { usadas[f] = 1; }); return b.map(function (f) { return { t: t, f: f }; }); }
+      function tira(t, n) { var b = A.frescas(A.FR[t].filter(function (f) { return !usadas[f]; }), n); b.forEach(function (f) { usadas[f] = 1; }); A.marcaVistas(b); return b.map(function (f) { return { t: t, f: f }; }); }
       function media(k) { return sc[k].length ? sc[k].reduce(function (a, b) { return a + b; }) / sc[k].length : 0; }
       function ronda(itens, seguinte) { perguntas(app, A, itens, [['Nada', 0], ['Pouco', 1], ['Gosto', 2], ['Adoro', 3]], 'Gostavas de…', '', function (r) { itens.forEach(function (q, k) { sc[K.indexOf(q.t)].push(r[k]); }); total += itens.length; seguinte(); }); }
       var r1 = []; K.forEach(function (t) { r1 = r1.concat(tira(t, 2)); });
@@ -333,27 +348,55 @@
         ['baixa', 'Ainda não dá para dizer', 'Precisas de pelo menos duas ferramentas que medem interesses.'];
       // tipos: quantas ferramentas põem cada tipo nos dois primeiros
       var nt = [0, 0, 0, 0, 0, 0]; ks.forEach(function (k) { A.ordem(R[k].v).slice(0, 2).forEach(function (t) { nt[t]++; }); });
-      var vj = M.juntar(A), oj = A.ordem(vj), pe = personagem(oj);
-      // profissões: posição em cada ferramenta
+      var vj = M.juntar(A), oj = A.ordem(vj), pe = personagem(oj), cod = oj.slice(0, 3).map(function (t) { return A.T[t].k; }).join('');
+      // firmeza de cada tipo: em quantas ferramentas de INTERESSES fica nos dois primeiros / nos dois últimos
+      var ti = [0, 0, 0, 0, 0, 0], tb = [0, 0, 0, 0, 0, 0];
+      ki.forEach(function (k) { var o = A.ordem(R[k].v); o.slice(0, 2).forEach(function (t) { ti[t]++; }); o.slice(4).forEach(function (t) { tb[t]++; }); });
+      var meio = Math.max(2, Math.ceil(ki.length / 2));
+      var firmes = [0, 1, 2, 3, 4, 5].filter(function (t) { return ki.length >= 2 && ti[t] >= meio; }).sort(function (a, b) { return ti[b] - ti[a]; });
+      var fora = [0, 1, 2, 3, 4, 5].filter(function (t) { return ki.length >= 2 && ti[t] === 0 && tb[t] >= meio; });
+      var variam = [0, 1, 2, 3, 4, 5].filter(function (t) { return firmes.indexOf(t) < 0 && fora.indexOf(t) < 0; });
+      var G = ['fazer coisas com as mãos e ver o resultado', 'perceber como as coisas funcionam e resolver problemas', 'criar e exprimir-te à tua maneira', 'ajudar, ensinar e estar com pessoas', 'convencer, liderar e pôr projetos de pé', 'organizar, ter rigor e que tudo bata certo'];
+      var NG = ['o trabalho físico e com máquinas', 'o estudo e a análise demorada', 'a criação artística', 'cuidar e ensinar', 'vender, mandar e competir', 'a rotina, as regras e os papéis'];
+      var nm = function (t) { return A.T[t].e + ' ' + A.esc(A.T[t].n); };
+      var frase = '<b>O teu código é ' + cod + '</b> (os três tipos mais altos de tudo junto). ' +
+        (firmes.length ? 'Nas ferramentas de interesses, ' + firmes.slice(0, 3).map(function (t, k) { return nm(t) + (k ? ', em ' + ti[t] : ' fica nos dois primeiros em ' + ti[t] + ' de ' + ki.length); }).join('; ') + '. ' +
+          'Quer dizer que o que te puxa é ' + firmes.slice(0, 2).map(function (t) { return G[t]; }).join(', e também ') + '. ' :
+          ki.length >= 2 ? 'Nenhum tipo fica à frente na maioria das ferramentas de interesses: os teus gostos ainda estão abertos, o que é normal. Explora as profissões do topo e vê de quais gostas. ' : '') +
+        (fora.length ? fora.map(nm).join(' e ') + (fora.length > 1 ? ' nunca ficam' : ' nunca fica') + ' à frente e ' + (fora.length > 1 ? 'aparecem' : 'aparece') + ' muitas vezes no fundo: ' + fora.map(function (t) { return NG[t]; }).join(' e ') + ' dizem-te pouco.' : '');
+      var faixa = ki.length >= 2 ? '<p class="fp-firmes">' + (firmes.length ? '<span><b>Firmes</b> ' + firmes.map(nm).join(', ') + '</span>' : '') + (variam.length ? '<span><b>Variam</b> ' + variam.map(nm).join(', ') + '</span>' : '') + (fora.length ? '<span><b>Ficam de fora</b> ' + fora.map(nm).join(', ') + '</span>' : '') + '</p>' : '';
+      // profissões: posição em cada ferramenta (para o «no topo em») e afinidade ao perfil junto (para a ordem)
       var pos = {}; ks.forEach(function (k) { P.map(function (p, i) { return [i, A.afin(R[k].v, p)]; }).sort(function (x, y) { return y[1] - x[1]; }).forEach(function (x, r) { (pos[x[0]] = pos[x[0]] || {})[k] = r; }); });
       var lim = Math.max(2, Math.ceil(ks.length * 0.6));
       var cons = P.map(function (p, i) { var al = 0, ba = 0; ks.forEach(function (k) { if (pos[i][k] < corte) al++; if (pos[i][k] >= N - corte) ba++; }); return { p: p, al: al, ba: ba, a: A.afin(vj, p) }; });
-      var altas = cons.filter(function (x) { return x.al >= lim; }).sort(function (x, y) { return y.al - x.al || y.a - x.a; });
+      var ord = cons.slice().sort(function (x, y) { return y.a - x.a || y.al - x.al; });
       var baixas = cons.filter(function (x) { return x.ba >= lim; }).sort(function (x, y) { return y.ba - x.ba || x.a - y.a; });
       var div = cons.filter(function (x) { return x.al >= 1 && x.ba >= 1; }).sort(function (x, y) { return y.a - x.a; }).slice(0, 6);
       var tabela = '<div class="fp-tab-w"><table class="fp-tab"><thead><tr><th>Ferramenta</th>' + A.T.map(function (t) { return '<th title="' + A.esc(t.n) + '">' + t.e + '<br><small>' + t.k + '</small></th>'; }).join('') + '</tr></thead><tbody>' +
         ks.map(function (k) { var o = A.ordem(R[k].v); return '<tr class="fp-l' + FK[k].g + '"><th><a href="' + FK[k].u + '">' + A.esc(FK[k].n) + '</a></th>' + R[k].v.map(function (x, t) { var r = o.indexOf(t); return '<td class="' + (r < 2 ? 'top' : r > 3 ? 'baixo' : '') + '" style="--a:' + (x / 9).toFixed(2) + ';--c:' + A.T[t].c + '">' + Math.round(x / 9 * 100) + '</td>'; }).join('') + '</tr>'; }).join('') +
         '<tr class="fp-tot"><th>Nos 2 primeiros</th>' + nt.map(function (n) { return '<td>' + n + '×</td>'; }).join('') + '</tr></tbody></table></div>';
+      var comoP = '<details class="fi-quadro fi-como"><summary>Como chegámos a este resultado</summary><div class="fi-como-t">' +
+        '<p><b>Tudo junto.</b> Cada ferramenta dá uma nota de 0 a 9 a cada um dos seis tipos. Fazemos a média: as ferramentas que medem interesses contam 1, as que medem como gostas de trabalhar ou o jeito que tens contam metade. O teu código são as letras dos três tipos mais altos dessa média.</p>' +
+        '<p><b>Firmes, variam, ficam de fora.</b> Um tipo é firme quando fica nos dois primeiros em pelo menos metade das ferramentas de interesses; fica de fora quando nunca aparece nos dois primeiros e cai muitas vezes nos dois últimos.</p>' +
+        '<p><b>Confiança.</b> Comparamos as ferramentas de interesses duas a duas: se sobem e descem nos mesmos tipos, concordam. A confiança é a média dessas comparações.</p>' +
+        '<p>' + A.COMO_PROF + ' «No topo em» conta em quantas ferramentas a profissão ficou entre as ' + corte + ' mais parecidas.</p><p>' + A.COMO_REP + '</p>' +
+        '<p><b>Cada ferramenta que fizeste:</b></p><ul>' + ks.map(function (k) { return '<li><b>' + A.esc(FK[k].n) + '.</b> ' + (FK[k].como || '') + '</li>'; }).join('') + '</ul></div></details>';
+      var mostra = 12;
+      function profs() {
+        return '<div class="fi-grelha">' + ord.slice(0, mostra).map(function (x) { return A.cartao(x.p, x.a, A.porque(vj, x.p) + (x.al >= 2 ? '<span class="fp-em">No topo em ' + x.al + ' de ' + ks.length + ' ferramentas</span>' : '')); }).join('') + '</div>' +
+          (mostra < 48 ? '<p class="fi-acoes"><button type="button" class="btn" id="fp-mais">Ver mais 12</button></p>' : '');
+      }
       var h = topo +
-        '<div class="fp-top fi-res-top"><div class="fi-res-hex">' + A.hexagono(vj, 9) + '</div><div class="fi-res-txt"><p class="fi-k">Tudo junto</p>' +
+        '<div class="fp-top fi-res-top"><div class="fi-res-hex">' + A.hexagono(vj, 9) + '</div><div class="fi-res-txt"><p class="fi-k">Tudo junto · ' + ks.length + ' ferramentas</p>' +
         '<h2><span style="color:' + A.T[oj[0]].c + '">' + A.T[oj[0]].e + ' ' + A.esc(A.T[oj[0]].n) + '</span> <small>com</small> <span style="color:' + A.T[oj[1]].c + '">' + A.T[oj[1]].e + ' ' + A.esc(A.T[oj[1]].n) + '</span></h2>' +
         (pe ? '<p class="fp-pers"><b>' + A.esc(pe[0]) + '.</b> ' + A.esc(pe[1]) + '</p>' : '') +
+        '<p class="fp-frase">' + frase + '</p>' + faixa +
         '<p class="fp-conf fp-conf-' + conf[0] + '"><b>Confiança: ' + conf[1] + '.</b> ' + conf[2] + (mc !== null ? ' <small>(concordância média entre ferramentas de interesses: ' + Math.round(50 + 50 * mc) + ' %)</small>' : '') + '</p>' +
         '<p class="fi-acoes"><button type="button" class="btn" id="fp-folha">🖨️ Levar a quem orienta</button> <button type="button" class="ligacao" id="fp-apaga">Apagar tudo</button></p></div></div>' +
-        A.quadro(vj, 9).replace('<details class="fi-quadro">', '<details class="fi-quadro" open>') +
-        '<h3 class="fp-h">Os teus resultados lado a lado</h3><p class="hint">Percentagem de cada tipo em cada ferramenta. A amarelo, os dois primeiros de cada uma.</p>' + tabela +
-        '<h3 class="fp-h">Profissões que aparecem no topo em várias ferramentas</h3><p class="hint">No topo = entre as ' + corte + ' mais parecidas contigo (10 % de ' + N + '), em pelo menos ' + lim + ' das ' + ks.length + ' ferramentas.</p>' +
-        (altas.length ? '<div class="fi-grelha">' + altas.slice(0, 12).map(function (x) { return A.cartao(x.p, x.a, '<span class="fp-em">No topo em ' + x.al + ' de ' + ks.length + '</span>'); }).join('') + '</div>' : '<p>Ainda nenhuma profissão aparece no topo na maioria das ferramentas. Isso diz que os teus resultados variam: faz mais uma ferramenta ou fala com quem orienta.</p>') +
+        '<h3 class="fp-h" id="fp-profs">As profissões que mais batem com o teu perfil (' + cod + ')</h3><p class="hint">Ordenadas pelo teu perfil de todas as ferramentas juntas. Em cada cartão dizemos porque aparece.</p><div id="fp-lista">' + profs() + '</div>' +
+        comoP +
+        A.quadro(vj, 9) +
+        '<h3 class="fp-h">Os teus resultados lado a lado</h3><p class="hint">Percentagem de cada tipo em cada ferramenta. A amarelo, os dois primeiros de cada uma. As que estão em itálico medem como gostas de trabalhar ou o jeito.</p>' + tabela +
         (div.length ? '<h3 class="fp-h">Onde as ferramentas não concordam</h3><p class="hint">Estas profissões ficaram no topo numa ferramenta e no fundo noutra. Boas para conversar com um orientador.</p><p>' + div.map(function (x) { return '<a class="chip" href="' + A.esc(x.p.u) + '">' + A.esc(x.p.n) + '</a>'; }).join(' ') + '</p>' : '') +
         (pior && pior[2] < 0.3 ? '<p class="fp-dif"><b>' + A.esc(FK[pior[0]].n) + '</b> e <b>' + A.esc(FK[pior[1]].n) + '</b> foram as que deram mais diferente (' + A.esc(A.T[A.ordem(R[pior[0]].v)[0]].n) + ' numa, ' + A.esc(A.T[A.ordem(R[pior[1]].v)[0]].n) + ' na outra). Medem de maneiras diferentes: pensa qual te pareceu mais certa.</p>' : '') +
         (ko.length && ki.length ? '<p class="fp-dif">' + ko.map(function (k) { var o = A.ordem(R[k].v), oi = A.ordem(media(ki.map(function (q) { return { v: R[q].v, w: 1 }; }))); var com = o.slice(0, 2).filter(function (t) { return oi.slice(0, 2).indexOf(t) >= 0; }); return '<b>' + A.esc(FK[k].n) + '</b>: ' + (com.length ? 'bate com os teus interesses em ' + com.map(function (t) { return A.T[t].n; }).join(' e ') + '.' : 'dá ' + A.T[o[0]].n + ', diferente dos teus interesses (' + A.T[oi[0]].n + '). ' + (FK[k].g === 'c' ? 'O jeito treina-se; o gosto costuma pesar mais.' : 'Há profissões do teu tipo em ambientes muito diferentes.')); }).join('<br>') + '</p>' : '') +
@@ -361,20 +404,23 @@
         '<aside class="fi-aviso"><b>Honestidade:</b> estas ferramentas foram escritas pelo Degrau e usam todas o mesmo modelo (os seis tipos de Holland). Se concordam, quer dizer que as tuas respostas são coerentes, não que o resultado esteja cientificamente validado. É indicativo. Para decidir, fala com quem orienta.</aside>' +
         '<h3 class="fp-h">Todas as ferramentas</h3>' + feitas;
       app.innerHTML = h;
+      A.segPessoal(app.querySelector('.fp-top'), vj, { painel: true, ki: ki.length, cmp: [ord[0].p.u, ord[1].p.u] });
+      var liga = function () { var b = document.getElementById('fp-mais'); if (b) b.onclick = function () { mostra += 12; document.getElementById('fp-lista').innerHTML = profs(); liga(); }; };
+      liga();
       document.getElementById('fp-apaga').onclick = function () { A.lsSet('degrau-resultados', null); A.lsSet('degrau-perfil', null); M.painel(app, A); };
-      document.getElementById('fp-folha').onclick = function () { A.conta('painel-folha'); folha(A, R, ks, vj, oj, pe, conf, altas, baixas); };
+      document.getElementById('fp-folha').onclick = function () { A.conta('painel-folha'); folha(A, R, ks, vj, oj, pe, conf, ord.slice(0, 10), baixas, cod, frase); };
     });
   };
 
   // folha de uma página para imprimir ou guardar em PDF e levar ao SPO / Centro Qualifica
-  function folha(A, R, ks, vj, oj, pe, conf, altas, baixas) {
+  function folha(A, R, ks, vj, oj, pe, conf, altas, baixas, cod, frase) {
     var hoje = new Date().toLocaleDateString('pt-PT');
     var lin = ks.map(function (k) { var o = A.ordem(R[k].v); return '<tr><td>' + A.esc(FK[k].n) + '<br><small>' + A.esc(FK[k].m) + '</small></td><td>' + o.slice(0, 3).map(function (t) { return A.T[t].n + ' ' + Math.round(R[k].v[t] / 9 * 100) + '%'; }).join(' · ') + '</td></tr>'; }).join('');
     var html = '<!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><title>Os meus interesses · Degrau</title><style>body{font:13px/1.45 system-ui,sans-serif;color:#18263b;max-width:720px;margin:24px auto;padding:0 16px}h1{font-size:22px;margin:0}h2{font-size:15px;margin:18px 0 6px;border-bottom:2px solid #f2b705}table{width:100%;border-collapse:collapse}td{border-bottom:1px solid #ddd;padding:5px 4px;vertical-align:top}small{color:#555}.n{display:flex;justify-content:space-between;align-items:baseline}.c{background:#fdf6dc;padding:8px 10px;border-radius:8px}ul{margin:4px 0;padding-left:18px}.linhas div{border-bottom:1px solid #bbb;height:24px}@media print{body{margin:0}}</style></head><body>' +
       '<div class="n"><h1>Os meus interesses</h1><span>degrau.eu · ' + hoje + '</span></div><p>Nome: ______________________________ &nbsp; Ano / situação: ______________</p>' +
-      '<h2>Resumo</h2><p class="c"><b>' + A.T[oj[0]].n + ' com ' + A.T[oj[1]].n + '</b>' + (pe ? ' («' + A.esc(pe[0]) + '»)' : '') + '. Tipos por ordem: ' + oj.map(function (t) { return A.T[t].n + ' ' + Math.round(vj[t] / 9 * 100) + '%'; }).join(', ') + '.<br>Confiança: <b>' + conf[1] + '</b>. ' + A.esc(conf[2]) + '</p>' +
+      '<h2>Resumo</h2><p class="c"><b>' + A.T[oj[0]].n + ' com ' + A.T[oj[1]].n + '</b>' + (pe ? ' («' + A.esc(pe[0]) + '»)' : '') + '. Tipos por ordem: ' + oj.map(function (t) { return A.T[t].n + ' ' + Math.round(vj[t] / 9 * 100) + '%'; }).join(', ') + '.<br>Confiança: <b>' + conf[1] + '</b>. ' + A.esc(conf[2]) + '</p><p>' + frase.replace(/<[^>]+>/g, '').replace(/[\u{1F300}-\u{1FAFF}\u2600-\u27BF]\uFE0F?\s?/gu, '') + '</p>' +
       '<h2>Ferramentas feitas (' + ks.length + ')</h2><table>' + lin + '</table>' +
-      '<h2>Profissões no topo em várias ferramentas</h2>' + (altas.length ? '<ul>' + altas.slice(0, 10).map(function (x) { return '<li>' + A.esc(x.p.n) + ' · ' + x.a + '% · no topo em ' + x.al + ' de ' + ks.length + '</li>'; }).join('') + '</ul>' : '<p>Nenhuma ainda.</p>') +
+      '<h2>Profissões que mais batem com o perfil (' + cod + ')</h2>' + (altas.length ? '<ul>' + altas.slice(0, 10).map(function (x) { return '<li>' + A.esc(x.p.n) + ' · ' + x.a + '%' + (x.al >= 2 ? ' · no topo em ' + x.al + ' de ' + ks.length + ' ferramentas' : '') + '</li>'; }).join('') + '</ul>' : '<p>Nenhuma ainda.</p>') +
       (baixas.length ? '<h2>Profissões sempre no fundo</h2><p>' + baixas.slice(0, 8).map(function (x) { return A.esc(x.p.n); }).join(', ') + '</p>' : '') +
       '<h2>Para conversar com quem orienta</h2><div class="linhas"><div></div><div></div><div></div><div></div></div>' +
       '<p><small>Resultado indicativo, feito com ferramentas do Degrau baseadas no modelo de interesses de Holland (seis tipos). Não é um teste psicológico nem está validado cientificamente. Percentagem das profissões: 85–100 muito parecida, 70–84 parecida, 55–69 algumas coisas em comum, abaixo de 55 pouco a ver. Perfis das profissões: O*NET 30.2 (USDOL/ETA, CC BY 4.0).</small></p>' +
