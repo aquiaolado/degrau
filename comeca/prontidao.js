@@ -49,7 +49,7 @@ cre:['Respira: não existe um único curso certo à tua espera. A maior parte da
 pro:['Uma boa escolha tem quatro passos: conhecer-te, conhecer os caminhos, comparar dois ou três, e experimentar antes de decidir. Não precisas de fazer tudo de uma vez.',
  [['/guia/escolher-estudos/','Vou escolher o que estudar','O caminho passo a passo.'],['/duvidas/nao-sei-que-curso-escolher/','Não sei que curso escolher','Por onde começar, sem stress.']]],
 si:['Saber do que gostas e no que tens jeito é o primeiro passo, e descobre-se. Começa pelo teste: em 5 minutos tens um retrato teu para ler com calma.',
- [['/interesses/teste/','Teste vocacional gratuito','5 minutos, sem registo.'],['/interesses/as-minhas-forcas/','As minhas forças','O que já fazes bem, muitas vezes sem dares por isso.']]],
+ [['/interesses/teste/','Teste vocacional gratuito','5 minutos, sem registo.'],['/interesses/as-minhas-forcas/','As minhas forças','O que já fazes bem, muitas vezes sem dares por isso.'],['/comeca/o-que-valorizas/','O que é mais importante para ti','Segurança, dinheiro, ajudar, liberdade: o que queres da vida.']]],
 opc:['Ninguém escolhe bem o que não conhece. Espreita algumas profissões e cursos, mesmo os que nunca te passaram pela cabeça, e repara nos que te fazem querer saber mais.',
  [['/profissoes/','Profissões, uma a uma','O que se faz, onde se estuda e quanto se ganha.'],['/interesses/um-dia/','Um dia na profissão','Como é o dia a dia de quem trabalha nisso.'],['/cursos-profissionais/','Cursos profissionais','Aprendes uma profissão e ficas com o 12.º ano.']]],
 obt:['Há sítios de confiança. No Degrau, os dados vêm de fontes oficiais e dizemos sempre de onde. E há pessoas cujo trabalho é ajudar-te a escolher, sem custos.',
