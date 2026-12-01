@@ -23,10 +23,10 @@ O Degrau quer ser **a** referência em Portugal para definir o percurso escolar 
 - Recolhas pendentes no portátil e pendentes das personas (ver threads bloqueadas de 25–27 Nov).
 - Ofertas de formação no site (thread em revisão).
 
-## Seguintes do plano Google (não começados, esperar o sim do Paulo)
-- Calendário escolar 2026/27 (página nova, pico agosto–setembro).
-- Exames nacionais 2027 (datas, inscrição, notas) ligada às 733 páginas «que exames preciso».
-- Páginas de dúvidas de vida: «não sei o que quero fazer», «voltar a estudar», «mudar de profissão», que acolhem e encaminham.
+## Plano Google, etapa 2 (feito 1 Dez)
+- /calendario-escolar/ (2026/2027, Despacho 8368/2024), /exames-nacionais/ (2027: só a PROPOSTA em consulta pública até 8 Dez; dia por disciplina, pautas e reapreciação ainda não publicados), /duvidas/ + 6 páginas (que curso escolher, o que fazer da vida, voltar a estudar, terminar o 12.º, mudar de profissão, 9.º ano para pais). Ligações a partir das 733 «que exames preciso», início, ciclos, momentos, pais, interesses. Sitemap-5.
+- Scripts: `build/scripts/gerar_duvidas.py` e `ligar_duvidas.py` (pasta do projeto, idempotentes).
+- **A fazer depois de 8 Dez:** quando sair o despacho final das provas 2027, pôr o dia de cada exame, pautas e reapreciação em /exames-nacionais/ e /guia/provas-escola/. Confirmar se o Despacho 576/2026 mexeu no calendário 2026/27 (não consegui ler).
 
 ## Em reflexão / à espera do Paulo
 - Estratégia de crescimento (atrair/reter/fazer falar/próximo degrau), prioridades 1–9, de 24 Nov.
