@@ -1,0 +1,61 @@
+# Avisa o Bing (e os outros motores do IndexNow) das páginas novas ou mudadas,
+# logo depois de o GitHub juntar um PR das sessões Claude. O Bing alimenta a
+# pesquisa do ChatGPT e do Copilot, hoje a maior porta de entrada do Degrau.
+# Grátis, sem conta: a chave está em https://degrau.eu/91af35692d16962cdec0326c928f03b3.txt
+name: IndexNow
+
+on:
+  workflow_run:
+    workflows: ["Auto-merge Claude"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      todas:
+        description: "Enviar todas as páginas do sitemap (sim/nao)"
+        default: "nao"
+
+permissions:
+  contents: read
+  pull-requests: read
+
+jobs:
+  avisar:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Ver o que mudou
+        id: mudou
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          EVENTO: ${{ github.event_name }}
+          TODAS: ${{ github.event.inputs.todas }}
+          PR: ${{ github.event.workflow_run.pull_requests[0].number }}
+        run: |
+          set -e
+          if [ "$EVENTO" = "workflow_dispatch" ]; then
+            git clone -q --depth 1 --filter=blob:none --sparse "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" repo
+            cd repo && git sparse-checkout set --no-cone '/sitemap-*.xml' '/.github/scripts/*'
+            if [ "$TODAS" = "sim" ]; then
+              cat sitemap-*.xml | grep -o '<loc>[^<]*' | sed 's/<loc>//' > ../urls.txt
+            else
+              printf 'https://degrau.eu/\n' > ../urls.txt
+            fi
+            exit 0
+          fi
+          [ -n "$PR" ] || { echo "Sem PR"; exit 0; }
+          J=$(gh api "repos/$GITHUB_REPOSITORY/pulls/$PR")
+          [ "$(echo "$J" | jq -r .merged)" = "true" ] || { echo "PR não juntado"; exit 0; }
+          BASE=$(echo "$J" | jq -r .base.sha); HEAD=$(echo "$J" | jq -r .merge_commit_sha)
+          git init -q repo && cd repo
+          git remote add origin "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY"
+          git fetch -q --depth 1 --filter=blob:none origin "$BASE" "$HEAD"
+          git diff --name-only --diff-filter=AM "$BASE" "$HEAD" | grep -E '(^|/)index\.html$' \
+            | sed -E 's#index\.html$##; s#^#https://degrau.eu/#' > ../urls.txt || true
+          git checkout -q "$HEAD" -- .github/scripts/indexnow.py
+      - name: Esperar pela Hostinger e enviar
+        run: |
+          [ -s urls.txt ] || { echo "Nada para enviar"; exit 0; }
+          wc -l urls.txt
+          sleep 180
+          python3 repo/.github/scripts/indexnow.py urls.txt
