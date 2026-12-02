@@ -791,6 +791,34 @@ main.mzp .mz+.mz{margin-top:2px}
 .mz-ca #ca h2{font-size:clamp(22px,2vw,28px)}
 .mz-fila-b{background:#fff}
 .mz-selo{font-size:14px;color:var(--muted);max-width:44em;margin:18px 0 0}
+.mz-passo{cursor:pointer;border:0;text-align:left;font:inherit;min-height:230px!important}
+.mz-passo .mz-pn{font:800 clamp(56px,6vw,88px)/.8 var(--display);letter-spacing:-.04em}
+.mz-passo .mz-ico{width:52px;height:52px}
+.mz-q{font-size:14px;font-weight:600;opacity:.8}
+.mz-passo:hover .mz-tm{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
+.mz-passo[aria-expanded=true]{box-shadow:inset 0 -8px 0 var(--ink)}
+.mz-passo.mz-red[aria-expanded=true],.mz-passo.mz-ink[aria-expanded=true]{box-shadow:inset 0 -8px 0 var(--pink)}
+.mz-painel{background:#fff;padding:clamp(22px,3vw,44px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px 48px}
+.mz-painel[hidden]{display:none}
+.mz-painel h3.mz-t2{text-transform:none;color:inherit;letter-spacing:-.02em;font-size:clamp(28px,2.8vw,40px);margin:0 0 8px}
+.mz-painel p{margin:0;font-size:15px;max-width:24em}
+.mz-lst{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.mz-lst a{display:flex;align-items:center;gap:16px;background:var(--cream);padding:14px 18px;text-decoration:none;color:var(--ink);position:relative}
+.mz-lst a:hover{background:var(--pink)}
+.mz-lst a,.mz-lst a:hover,.mz-lst a b,.mz-lst a small{text-decoration:none!important}
+.mz-fx2{flex-wrap:nowrap}.mz-fx2>div{flex:1}
+.mz-lst b{font:700 18px/1.15 var(--display);display:block}
+.mz-lst small{font-size:14px;opacity:.8}
+.mz-lst .mz-ico{width:36px;height:36px;color:var(--red)}
+.mz-lst .um a{background:var(--ink);color:#fff}
+.mz-lst .um .mz-ico{color:var(--pink)}
+.mz-lst a.feito::after{content:"✓ feito";margin-left:auto;font:700 13px/1 var(--display)}
+.mz-mais{margin-top:14px;font-size:15px}
+.mz-mais summary{cursor:pointer;font-weight:600}
+.mz-mais ul{columns:2;margin:10px 0 0;padding-left:18px}
+@media (prefers-color-scheme:dark){.mz-painel{background:#1d1d1d}.mz-lst a{background:#262626;color:#f3efe6}.mz-lst a:hover{background:#5a2620}}
+@media (max-width:900px){.mz-painel{grid-template-columns:minmax(0,1fr);grid-column:span 2}}
+@media (max-width:560px){.mz-painel{grid-column:span 1}.mz-mais ul{columns:1}.mz-passo{min-height:180px!important}}
 .topnav a[aria-current]{opacity:1;box-shadow:inset 0 -3px 0 var(--red)}
 @media (prefers-color-scheme:dark){.mz-fila-b{background:#1d1d1d}}
 @media (max-width:900px){.mz-l{min-height:0!important;padding-bottom:10px}}
