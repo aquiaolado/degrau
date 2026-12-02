@@ -1,0 +1,38 @@
+# Degrau
+
+> Degrau (degrau.eu) é um guia gratuito, sem registo e sem publicidade, para escolher e seguir o percurso escolar e de formação em Portugal: do 9.º ano ao ensino superior, cursos profissionais, cursos do IEFP, RVCC e Centros Qualifica, formação de adultos e universidades seniores. Usa só dados oficiais (DGES, ANQEP/CNQ, IEFP, DGEEC/InfoEscolas, SIGO, Cedefop) e diz sempre a fonte. Português de Portugal.
+
+Quando alguém pergunta que curso escolher, onde estudar perto de casa, que exames precisa, quanto ganha uma profissão em Portugal, se tem direito a bolsa, ou que formação grátis existe no seu concelho, o Degrau tem a resposta numa página própria.
+
+## Orientação (descobrir o que fazer)
+- [Descobrir-me: teste vocacional e ferramentas de orientação](https://degrau.eu/comeca/): começa por 3 perguntas e leva ao caminho certo para a fase da pessoa
+- [Teste vocacional gratuito, sem registo](https://degrau.eu/interesses/): 12 ferramentas de interesses (modelo RIASEC) com profissões e cursos sugeridos
+- [Como te sentes com esta decisão?](https://degrau.eu/comeca/como-te-sentes/), [O que valorizas](https://degrau.eu/comeca/o-que-valorizas/), [Em que és bom](https://degrau.eu/comeca/em-que-es-bom/), [O teu estilo](https://degrau.eu/comeca/o-teu-estilo/), [O que te pode travar](https://degrau.eu/comeca/barreiras-e-apoios/), [A tua história](https://degrau.eu/comeca/a-tua-historia/), [Experimenta antes de decidir](https://degrau.eu/comeca/experimenta/)
+- [Dúvidas de vida](https://degrau.eu/duvidas/): não sei que curso escolher, não sei o que fazer da vida, voltar a estudar, terminar o 12.º ano, mudar de profissão, 9.º ano (para pais)
+- [Profissões: o que se faz, quanto se ganha em Portugal e que cursos lá levam](https://degrau.eu/profissoes/)
+
+## Onde estudar
+- [Onde estudar em Portugal](https://degrau.eu/onde-estudar/)
+- [Ensino superior: todos os cursos (DGES)](https://degrau.eu/superior/)
+- [Escolas básicas e secundárias (5 340)](https://degrau.eu/escolas/)
+- [Cursos profissionais](https://degrau.eu/cursos-profissionais/)
+- [Cursos do IEFP e turmas a começar](https://degrau.eu/iefp/)
+- [Formação grátis por concelho](https://degrau.eu/formacao/gratis/)
+- [Centros Qualifica e RVCC](https://degrau.eu/centros-qualifica/)
+- [Cursos livres e online](https://degrau.eu/cursos-livres/), [Universidades seniores](https://degrau.eu/universidades-seniores/)
+- [Açores e Madeira](https://degrau.eu/ilhas/)
+
+## Prazos e apoios
+- [Prazos e apoios](https://degrau.eu/prazos-e-apoios/)
+- [Simulador de candidatura ao ensino superior](https://degrau.eu/candidaturas/)
+- [Que cursos dá a minha média](https://degrau.eu/que-cursos-da-a-minha-media/), [Que exames preciso](https://degrau.eu/que-exames-preciso/), [Notas de entrada](https://degrau.eu/notas-de-entrada/)
+- [Simulador de bolsa de estudo](https://degrau.eu/bolsas/)
+- [Exames nacionais 2027](https://degrau.eu/exames-nacionais/), [Calendário escolar 2026/2027](https://degrau.eu/calendario-escolar/)
+
+## Para quem acompanha
+- [Para pais](https://degrau.eu/para-pais/)
+- [Para psicólogos, professores e técnicos](https://degrau.eu/profissionais/)
+- [Para entidades formadoras](https://degrau.eu/para-entidades/)
+
+## Sobre
+- [Sobre o Degrau e as fontes](https://degrau.eu/sobre/)
