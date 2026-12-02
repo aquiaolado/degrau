@@ -128,7 +128,7 @@
       lk('/comeca/o-teu-estilo/', 'O teu estilo', 'Como gostas de trabalhar: sozinho ou com gente, com plano ou de improviso.') +
       lk('/comeca/o-que-valorizas/', 'O que é mais importante para ti?', 'Junta o que valorizas ao que sabes fazer.') +
       lk('/interesses/', 'Teste vocacional gratuito', 'Do que gostas: o outro lado da escolha.') +
-      lk('/#ca', 'Começa aqui', 'Três perguntas e o teu caminho, passo a passo.') + '</div>' +
+      lk('/comeca/#ca', 'Começa aqui', 'Três perguntas e o teu caminho, passo a passo.') + '</div>' +
       '<p class="cp-nota">Isto não é um teste de inteligência nem compara ninguém: mostra o que tu dizes de ti, para te ajudar a pensar. <button type="button" class="cp-apaga" data-apaga="1">Apagar estas respostas</button></p>';
     out.hidden = false;
     if (rolar) out.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -212,7 +212,7 @@
       if (pf) h += '<h3 class="cp-h3">E nos cursos profissionais</h3><div class="cp-ls">' + lk(pf[1], 'Cursos de ' + pf[0], 'Combinam com ' + F.f[0][0][1] + ', a tua disciplina mais forte. Os cursos profissionais também dão acesso ao ensino superior.') +
         lk('/cursos-profissionais/', 'Todos os cursos profissionais', 'Procura por área e pela escola perto de ti.') + '</div>';
       h += '<p class="cp-nota">As notas do 3.º ciclo medem também o esforço, o professor e o ano que tiveste. Não decidas só por elas: junta aquilo de que gostas e as capacidades acima. Vê também <a href="/duvidas/depois-do-9-ano-pais/">o que fazer depois do 9.º ano</a>.</p>';
-      h += '<h3 class="cp-h3">E agora?</h3><div class="cp-ls">' + lk('/vias-depois-do-9-ano/', 'As vias depois do 9.º ano', 'Todas, lado a lado, com o que dá cada uma.', 'cp-1') + lk('/interesses/', 'Teste vocacional gratuito', 'Junta às notas aquilo de que gostas.') + lk('/comeca/experimenta/', 'Experimenta antes de decidir', 'Visita escolas e cursos antes de escolher.') + lk('/#ca', 'Começa aqui', 'O teu caminho, passo a passo.') + '</div>';
+      h += '<h3 class="cp-h3">E agora?</h3><div class="cp-ls">' + lk('/vias-depois-do-9-ano/', 'As vias depois do 9.º ano', 'Todas, lado a lado, com o que dá cada uma.', 'cp-1') + lk('/interesses/', 'Teste vocacional gratuito', 'Junta às notas aquilo de que gostas.') + lk('/comeca/experimenta/', 'Experimenta antes de decidir', 'Visita escolas e cursos antes de escolher.') + lk('/comeca/#ca', 'Começa aqui', 'O teu caminho, passo a passo.') + '</div>';
       fecha2(out, h, rolar); return;
     }
     out.innerHTML = h + '<p>A procurar cursos…</p>'; out.hidden = false;
@@ -321,7 +321,7 @@
     h += '<h3 class="cp-h3">Centro Qualifica perto de ti</h3><p class="cp-pt"><label>O teu concelho <input id="cp-ci" list="cp-cl" autocomplete="off" placeholder="Escreve o concelho"></label><datalist id="cp-cl"></datalist></p><div class="cp-ls" id="cp-pto"><a href="/centros-qualifica/"><b>Todos os Centros Qualifica</b><span>Mais de 300 no país. O primeiro passo é marcar uma conversa: é gratuito.</span></a></div>';
     h += '<h3 class="cp-h3">E agora?</h3><div class="cp-ls">' + lk('/guia/rvcc/', 'O RVCC passo a passo', 'Do acolhimento ao júri, e o que levar.', 'cp-1') +
       lk('/duvidas/voltar-a-estudar-adulto/', 'Voltar a estudar em adulto', 'Todas as formas de continuar.') + lk('/duvidas/mudar-de-profissao/', 'Mudar de profissão', 'Por onde começar.') +
-      lk('/comeca/como-te-sentes/', 'Como te sentes com esta decisão?', 'Se está difícil, vê o que ajuda.') + lk('/#ca', 'Começa aqui', 'Três perguntas e o teu caminho.') + '</div>';
+      lk('/comeca/como-te-sentes/', 'Como te sentes com esta decisão?', 'Se está difícil, vê o que ajuda.') + lk('/comeca/#ca', 'Começa aqui', 'Três perguntas e o teu caminho.') + '</div>';
     out.innerHTML = h; out.hidden = false;
     if (rolar) out.scrollIntoView({ behavior: 'smooth', block: 'start' });
     var liga = function (d) {

@@ -118,7 +118,7 @@ function mostra(r,salva){
  o+='<div class="pr-g">';
  if(n===3)o+='<div class="pr-c"><h3>1. Fala com uma pessoa</h3>'+card(hp,'pr-1')+'</div>';
  o+='<div class="pr-c pr-o"><h3>'+(n===3?'2. Quando estiveres pronto/a':(top.length?'O que te está a travar e o que ajuda':'O teu próximo passo'))+'</h3>';
- if(!top.length)o+='<div class="pr-item"><p>Nenhuma dificuldade se destacou. Bom sinal! Segue para o teste de interesses ou para o teu caminho no «Começa aqui».</p><div class="pr-ls">'+card(['/interesses/teste/','Teste vocacional gratuito','5 minutos, sem registo.'])+card(['/#ca','O teu caminho','Volta ao «Começa aqui».'])+'</div></div>';
+ if(!top.length)o+='<div class="pr-item"><p>Nenhuma dificuldade se destacou. Bom sinal! Segue para o teste de interesses ou para o teu caminho no «Começa aqui».</p><div class="pr-ls">'+card(['/interesses/teste/','Teste vocacional gratuito','5 minutos, sem registo.'])+card(['/comeca/#ca','O teu caminho','Volta ao «Começa aqui».'])+'</div></div>';
  top.forEach(function(x){var a=A[x[0][0]];o+='<div class="pr-item"><h4>'+esc(x[0][2])+'</h4><p>'+esc(a[0])+'</p><div class="pr-ls">'+a[1].map(function(l){return card(l)}).join('')+'</div></div>'});
  o+='</div>';
  if(n!==3)o+='<div class="pr-c"><h3>Quem te ajuda perto</h3>'+card(hp,'pr-h')+'</div>';
@@ -131,7 +131,7 @@ function mostra(r,salva){
   if(cs.length){var fr=cs.slice().sort(function(a,b){return a[1]-b[1]})[0];
   o+='<div class="pr-rec"><h3>Os teus recursos</h3><div class="pr-bars">'+cs.map(function(x){return '<p><span>'+esc(x[0][1])+'</span><i style="--w:'+Math.round(x[1]/3*100)+'%"></i><small>'+E2[Math.round(x[1])]+'</small></p>'}).join('')+'</div>'+
   '<div class="pr-ex"><b>Exercício para esta semana ('+esc(fr[0][1].toLowerCase())+')</b><p>'+esc(X[fr[0][0]][0])+'</p><a href="'+X[fr[0][0]][1][0]+'">'+esc(X[fr[0][0]][1][1])+' →</a></div></div>'}}
- o+='<p class="pr-n">Isto não é um diagnóstico nem uma nota: é uma fotografia de hoje, e muda. Podes voltar a fazer quando quiseres. <a href="/#ca">Voltar ao teu caminho no «Começa aqui» →</a></p>';
+ o+='<p class="pr-n">Isto não é um diagnóstico nem uma nota: é uma fotografia de hoje, e muda. Podes voltar a fazer quando quiseres. <a href="/comeca/#ca">Voltar ao teu caminho no «Começa aqui» →</a></p>';
  o+='<p class="pr-n">As tuas respostas ficam só neste aparelho. <button type="button" class="pr-apaga" id="pr-apaga">Apagar as minhas respostas</button></p>';
  o+='<details class="pr-como"><summary>Como chegámos a este resultado</summary><p>As 20 frases da primeira parte seguem um modelo muito estudado das dificuldades em decidir a carreira (Gati, Krausz e Osipow, 1996), confirmado em dezenas de países, incluindo Portugal: falta de prontidão, falta de informação e informação que baralha, em 10 dificuldades. As 12 frases da segunda parte seguem o modelo de adaptabilidade de carreira de Savickas e Porfeli (2012), estudado também em Portugal. As frases são nossas. O encaminhamento por níveis (fazer sozinho, com uma ajuda breve, ou com acompanhamento) vem da forma como os serviços de carreira da Florida State University organizam o apoio. É uma ferramenta de orientação, não um teste clínico.</p></details>';
  out.innerHTML=o;out.hidden=false;

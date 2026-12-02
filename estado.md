@@ -1,4 +1,4 @@
-# Estado do Degrau.eu (atualizado 1 Dez 2026, noite)
+# Estado do Degrau.eu (atualizado 2 Dez 2026)
 
 Ler só este ficheiro ao começar. Detalhes em `docs/` e na memória do projeto. Português de Portugal, tratamento por «tu». Sem serviços pagos.
 
@@ -26,6 +26,8 @@ O Degrau quer ser **a** referência em Portugal para definir o percurso escolar 
 - **Painel «Eu» (1 Dez):** /comeca/eu/ «O teu retrato»: junta o que está no aparelho das 7 formas e dos interesses. Progresso «X de 8», frase-resumo, cartões por forma (como te sentes, código de interesses, valores, capacidades e «ouro», estilo, temas e tema de vida, barreiras, missões e profissões em vista), 12 profissões combinadas com % e ✓ por parte (interesses, valores e capacidades contam 1; estilo e história 0,5; ✓ = entre as 20 % mais altas dessa parte), próximos passos à medida (fala com uma pessoa se prontidão 3 ou «em baixo», forma seguinte, onde se estuda a 1.ª profissão, missões, apoios, levar ao SPO, prazos), as formas que faltam, folha para copiar/imprimir, «Apagar tudo». As 7 formas passaram a gravar um resumo em localStorage `degrau-eu` (encaixe só dessa forma, sem os interesses); quem fez uma forma antes disto vê «abre outra vez». Ligações: linha «O teu retrato» por baixo do título das 7 formas e de /interesses/resultados/, «Começa aqui», /duvidas/, sitemap-5. Script `build/scripts/eu.py` (depois de personalidade.py, antes de ligacoes.py), JS em site-src/comeca/painel-eu.js.
 - **Ligações da forma 3 verificadas (1 Dez):** IPDJ, Ciência Viva e Corpo Europeu de Solidariedade abrem bem. Universidade Júnior abre mas o site parece parado (notícias de 2017): confirmar no portátil se há endereço novo. ACT e Futurália não abrem da nuvem: confirmar no portátil.
 - Sitemap dividido (índice + 5 ficheiros), Google leu com sucesso; CDN Hostinger desligada.
+
+- **Nova entrada do site (2 Dez, aprovada pelo Paulo):** início com um só caminho (frase + pesquisa + escada «Em que ponto estás?» com 6 degraus que levam às páginas de ciclo), 3 portas (Descobrir-me / Encontrar onde estudar / Tratar do próximo passo), faixa fina com prazos do mês e números. Menu de topo em todas as páginas: Descobrir-me (/comeca/) · Onde estudar (/onde-estudar/) · Prazos e apoios (/prazos-e-apoios/) · Pais e quem orienta (/para-pais/). /comeca/ junta as 3 perguntas «Começa aqui» (#ca) e as 20+ ferramentas em percurso (começa por aqui / vai mais fundo / retrato, «já fizeste X de 8»). Ligações /#ca passaram a /comeca/#ca. Script `build/scripts/entrada.py` (idempotente, antes de ligacoes.py). Seguinte: falta de visitas (conversa nova).
 
 ## Falta
 - Site por ciclo (aprovado 1 Dez): lotes 1–4 feitos (PR 109–111; lote 4 no ramo `claude/lote4-guias`: /guia/provas-escola/ e /guia/alojamento-superior/). Rever as datas das provas de 2027 depois de 8 Dez (consulta pública). Páginas editadas à mão no HTML: se os scripts de ciclos voltarem a gerar estas páginas, juntar lá as ligações.
