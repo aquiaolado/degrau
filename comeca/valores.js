@@ -208,7 +208,7 @@
     }).join('') + '</div></details>';
     h += '<section class="va-pr" id="va-pr"><h3>Profissões que combinam com o que valorizas</h3><div id="va-pl"><p>A carregar…</p></div></section>';
     var PI = perfil();
-    var seg = [['/#ca', 'Começa aqui', 'Três perguntas e mostramos-te o teu caminho.'],
+    var seg = [['/comeca/#ca', 'Começa aqui', 'Três perguntas e mostramos-te o teu caminho.'],
       PI ? ['/interesses/resultados/', 'Os teus interesses', 'Junta este retrato ao que já fizeste.'] : ['/interesses/teste/', 'Teste vocacional gratuito', 'Agora vê do que gostas: 5 minutos, sem registo.'],
       ['/profissoes/ranking/', 'Profissões por objetivo', 'As que ganham mais, com menos horas, mais estáveis…'],
       ['/interesses/#quem-orienta', 'Fala com quem orienta', 'Leva este retrato ao psicólogo da escola ou a um Centro Qualifica.'],

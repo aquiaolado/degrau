@@ -177,7 +177,7 @@
     var h = '';
     if (!n) {
       h = '<div class="eu-vazio"><h2>Ainda não sabemos nada de ti, e está tudo bem</h2><p>Este painel enche-se à medida que fazes as formas de te conhecer. Cada uma demora entre 4 e 10 minutos e tudo fica só neste aparelho. Podes começar por qualquer uma; se não sabes por onde, começa por aqui:</p>' +
-        '<div class="eu-ls"><a href="/comeca/como-te-sentes/" class="eu-1"><b>Como te sentes com esta decisão?</b><span>Antes de tudo, ver como estás. 5 minutos.</span></a><a href="/interesses/teste/"><b>Teste vocacional gratuito</b><span>Do que gostas. 5 minutos.</span></a><a href="/#ca"><b>Começa aqui</b><span>Três perguntas e o teu caminho.</span></a></div></div>';
+        '<div class="eu-ls"><a href="/comeca/como-te-sentes/" class="eu-1"><b>Como te sentes com esta decisão?</b><span>Antes de tudo, ver como estás. 5 minutos.</span></a><a href="/interesses/teste/"><b>Teste vocacional gratuito</b><span>Do que gostas. 5 minutos.</span></a><a href="/comeca/#ca"><b>Começa aqui</b><span>Três perguntas e o teu caminho.</span></a></div></div>';
       h += '<h2>As oito formas de te conhecer</h2>' + formas(ok);
       box.innerHTML = h; return;
     }
