@@ -42,6 +42,9 @@ O Degrau quer ser **a** referência em Portugal para definir o percurso escolar 
 - Scripts: `build/scripts/gerar_duvidas.py` e `ligar_duvidas.py` (pasta do projeto, idempotentes).
 - **A fazer depois de 8 Dez:** quando sair o despacho final das provas 2027, pôr o dia de cada exame, pautas e reapreciação em /exames-nacionais/ e /guia/provas-escola/. Confirmar se o Despacho 576/2026 mexeu no calendário 2026/27 (não consegui ler).
 
+## Novo visual masonry (decidido 2 Dez, à espera de começar)
+Paulo quer o site todo em masonry, paleta vermelho #e63b2e + preto #141414 + creme #f3efe6, sem cantos arredondados, sem o azul/amarelo antigos (logótipo também muda). Início com 2 entradas: «Descobre-te a ti» e «Descobre o teu futuro». Lotes, maqueta antes de cada um: /mnt/project-files/degrau/documentos/masonry-continuar.md.
+
 ## Em reflexão / à espera do Paulo
 - **Formas de orientação além dos interesses (estudo de 1 Dez):** /mnt/project-files/degrau/documentos/formas-de-orientacao-estudo.md. Paulo aprovou fazer as 7, uma por conversa, por esta ordem: ~~1 prontidão~~, ~~2 valores~~, ~~3 experimentar~~, ~~4 capacidades~~, ~~5 barreiras~~, ~~6 a minha história~~, ~~7 personalidade~~ (todas feitas) e o painel «Eu» (/comeca/eu/) também. Plano das formas concluído.
 - Estratégia de crescimento (atrair/reter/fazer falar/próximo degrau), prioridades 1–9, de 24 Nov.
