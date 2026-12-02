@@ -753,6 +753,48 @@ main[data-ct=ent] .en-porta h3 a{color:inherit;text-decoration:none}
 .en-c.feito::after{background:#14532d;color:#dff3e4}
 }
 /* /2/12 nova entrada */
+
+/* 2/12: masonry lote 2 */
+main.mzp .wrap{display:block;padding-block:12px 48px}
+main.mzp .crumbs{margin:6px 0 0}
+main.mzp .mz{margin-block:20px 0;grid-auto-rows:auto}
+main.mzp .mz>.mz-b{min-height:250px}
+main.mzp .mz>.mz-fila{min-height:0}
+.mz-b h2,.mz-b h3{text-transform:none;color:inherit;margin:0}
+.mz-b h3.mz-tm,.mz-b h2.mz-tm{letter-spacing:-.01em;font-size:clamp(20px,1.7vw,24px)}
+.mz-l h2.mz-tm{font-size:clamp(24px,2.2vw,30px)}
+.mz-t6{max-width:7em!important}
+.mz-nw{white-space:nowrap}
+.mz-fila.mz-fila-b{background:#fff}
+main.mzp .mz+.mz{margin-top:2px}
+.mz-so{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.mz-l{background:transparent;justify-content:flex-end}
+.mz-l .mz-tm{font-size:clamp(24px,2.2vw,30px);max-width:9em}
+.mz-pzt{font:700 19px/1.15 var(--display);margin:0;max-width:12em}
+.mz-k{font-size:14px;font-weight:600;margin:16px 0 2px;opacity:.75}
+.mz-busca{display:flex;background:#fff;max-width:460px;margin-top:6px;position:relative}
+.mz-busca .hsearch{flex:1;max-width:none}
+.mz-busca .hsearch input{border:0!important;font:16px var(--body,inherit);padding:15px;background:#fff;color:var(--ink);width:100%}
+.mz-busca button{border:0;background:var(--red);color:#fff;padding:0 16px;cursor:pointer;display:flex;align-items:center}
+.mz-busca button .mz-ico{width:24px;height:24px;stroke-width:3}
+.mz-busca .results{color:var(--ink);background:#fff}
+.mz-busca .results a{color:var(--ink)}
+.mz-etapas{display:flex;flex-wrap:wrap;gap:8px;max-width:460px}
+.mz-etapas a{border:1.5px solid rgba(255,255,255,.5);padding:9px 14px;text-decoration:none;font-weight:600;font-size:15px;color:#fff}
+.mz-etapas a:hover{background:var(--red);border-color:var(--red);text-decoration:none}
+.mz-etapas a.tua{background:#fff;color:var(--ink);border-color:#fff}
+.mz-mini{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:15px;font-weight:600;max-width:none!important}
+.mz-mini a{text-decoration:underline;text-underline-offset:3px}
+.mz-b.feito::after{content:"✓ feito";position:absolute;top:var(--mz-pad);right:var(--mz-pad);font:700 13px/1 var(--display);background:var(--ink);color:#fff;padding:6px 9px}
+.mz-ink.feito::after,.mz-red.feito::after{background:#fff;color:var(--ink)}
+.mz-ca #ca{background:transparent;border:0;padding:0;margin:0}
+.mz-ca #ca h2{font-size:clamp(22px,2vw,28px)}
+.mz-fila-b{background:#fff}
+.mz-selo{font-size:14px;color:var(--muted);max-width:44em;margin:18px 0 0}
+.topnav a[aria-current]{opacity:1;box-shadow:inset 0 -3px 0 var(--red)}
+@media (prefers-color-scheme:dark){.mz-fila-b{background:#1d1d1d}}
+@media (max-width:900px){.mz-l{min-height:0!important;padding-bottom:10px}}
+/* /2/12 masonry lote 2 */
 /* 2/12: masonry */
 :root{--red:#e63b2e;--ink:#141414;--cream:#f3efe6;--cream2:#e9e2d3;--pink:#f7c6bd;--mz-pad:clamp(20px,2.4vw,36px)}
 *,*::before,*::after{border-radius:0!important}
