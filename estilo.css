@@ -823,6 +823,39 @@ main.mzp .mz+.mz{margin-top:2px}
 @media (prefers-color-scheme:dark){.mz-fila-b{background:#1d1d1d}}
 @media (max-width:900px){.mz-l{min-height:0!important;padding-bottom:10px}}
 /* /2/12 masonry lote 2 */
+
+/* 2/12: masonry lote 3 */
+.mz-t4{font-size:clamp(30px,3.4vw,48px)!important;max-width:13em!important;padding-right:clamp(90px,11vw,170px)}
+.mz-cab .mz-sub,.mz-cab .mz-lead{max-width:34em!important;font-size:16px;opacity:.9;margin:0}
+.mz-cab .mz-lead a{color:#fff}
+.mz-cab .mz-mini{margin-top:8px}
+.mz-cab.mz-w2 .mz-sub{padding-right:clamp(90px,11vw,170px)}
+.mz-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}
+.mz-chips a{border:1.5px solid var(--ink);padding:7px 10px;text-decoration:none;font-weight:600;font-size:14px;color:var(--ink)}
+.mz-chips a:hover{background:var(--pink);text-decoration:none}
+.mz-chips a.tua{background:var(--ink);color:#fff}
+.mz-txt{font-size:15px;line-height:1.5}
+.mz-txt>p,.mz-txt>ul,.mz-txt>ol{max-width:none!important;margin:0}
+.mz-txt ul,.mz-txt ol{padding-left:18px}
+.mz-txt h2.mz-tm,.mz-txt h3.mz-tm{font-size:20px}
+.mz-ink.mz-txt a,.mz-red.mz-txt a{color:#fff}
+.mz-neste ol{margin:auto 0 0;padding-left:22px;font-size:15px;line-height:1.35;display:grid;gap:6px}
+.mz-neste a{color:var(--ink);font-weight:600}
+.mz-ler>article .mz-sec{scroll-margin-top:90px}
+.mz-ler>article .mz-sec:first-child h2,.mz-ler>article>.mz-caixa:first-child+.mz-sec h2{margin-top:0}
+.mz-ler>article .mz-caixa{background:var(--cream);padding:18px 22px;margin:0 0 1.4em}
+.mz-ler>article .mz-caixa>:first-child{margin-top:0}.mz-ler>article .mz-caixa>:last-child{margin-bottom:0}
+.mz-ler>article .notice{background:var(--pink);border:0;padding:14px 18px}
+.mz-ler>article .tabela{overflow-x:auto;max-width:none}
+.mz-ler>aside .mz-txt{min-height:0!important}
+.mz3 .mz-guarda{margin-top:28px}
+.mz3 .mz-guarda .prox-c{background:transparent;padding:0}
+.mz3 .cc-mais{margin-top:18px}
+.mz3 .nota-pais{margin-top:18px;font-size:15px}
+.mz3 .mz-l .mz-sub{max-width:16em}
+@media (prefers-color-scheme:dark){.mz-chips a{color:#f3efe6;border-color:#f3efe6}.mz-chips a.tua{background:#f3efe6;color:#141414}.mz-neste a{color:#f3efe6}.mz-ler>article .mz-caixa{background:#262626}.mz-ler>article .notice{background:#5a2620}}
+@media (max-width:560px){.mz-t4{padding-right:0}.mz-cab .mz-ico.g{position:static;width:72px;height:72px}}
+/* /2/12 masonry lote 3 */
 /* 2/12: masonry */
 :root{--red:#e63b2e;--ink:#141414;--cream:#f3efe6;--cream2:#e9e2d3;--pink:#f7c6bd;--mz-pad:clamp(20px,2.4vw,36px)}
 *,*::before,*::after{border-radius:0!important}
