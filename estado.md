@@ -1,4 +1,4 @@
-# Estado do Degrau.eu (atualizado 2 Dez 2026)
+# Estado do Degrau.eu (atualizado 2 Dez 2026, noite)
 
 Ler só este ficheiro ao começar. Detalhes em `docs/` e na memória do projeto. Português de Portugal, tratamento por «tu». Sem serviços pagos.
 
@@ -42,8 +42,10 @@ O Degrau quer ser **a** referência em Portugal para definir o percurso escolar 
 - Scripts: `build/scripts/gerar_duvidas.py` e `ligar_duvidas.py` (pasta do projeto, idempotentes).
 - **A fazer depois de 8 Dez:** quando sair o despacho final das provas 2027, pôr o dia de cada exame, pautas e reapreciação em /exames-nacionais/ e /guia/provas-escola/. Confirmar se o Despacho 576/2026 mexeu no calendário 2026/27 (não consegui ler).
 
-## Novo visual masonry (decidido 2 Dez, à espera de começar)
-Paulo quer o site todo em masonry, paleta vermelho #e63b2e + preto #141414 + creme #f3efe6, sem cantos arredondados, sem o azul/amarelo antigos (logótipo também muda). Início com 2 entradas: «Descobre-te a ti» e «Descobre o teu futuro». Lotes, maqueta antes de cada um: /mnt/project-files/degrau/documentos/masonry-continuar.md.
+## Novo visual masonry (2 Dez)
+Paulo quer o site todo em masonry: 4 colunas de blocos colados, cada bloco com um ícone grande e 2–3 palavras num canto (texto nunca de um lado ao outro), assimétrico, sem bloco enorme a abrir. Paleta vermelho #e63b2e + preto #141414 + creme #f3efe6 (+ creme escuro #e9e2d3, rosa #f7c6bd), cantos retos. Maqueta aprovada: https://claude.ai/artifact/WMTu9fdc1yoJd45rZkRHU7 (início, página de texto, página de teste).
+- **Lote 1 feito (PR desta thread):** `build/scripts/masonry.py` (idempotente, correr NO FIM, depois de qualquer script que reescreva páginas ou estilo.css): troca as cores antigas em todo o site (html/css/js/svg), cantos retos, logótipo e selos novos, junta o bloco `/* 2/12: masonry */` (fonte em `build/scripts/masonry.css`) e põe `/icones.svg` (19 ícones de traço: `<svg class="mz-ico"><use href="/icones.svg#i-lupa"/></svg>`). Peças: `.mz` grelha, `.mz-b` bloco (+ `.mz-w2/w3/w4/h2`, cores `.mz-red/ink/cream/cream2/pink/white`), `.mz-t/.mz-tm/.mz-num/.mz-sub`, `.mz-fila` (fila de ícones), `.mz-faixa`, `.mz-ler` (texto num bloco de 3 colunas + blocos ao lado), `.mz-teste` (pergunta + progresso).
+- **Seguinte, lote 2 (conversa nova):** início + /comeca/ + 3 hubs do menu com as peças. Paulo: não é só passar, é ver em cada página o que pede blocos, o que pede texto e como se juntam. Depois lote 3 (guias, /ciclos/, /duvidas/) e lote 4 (fichas). Plano: /mnt/project-files/degrau/documentos/masonry-continuar.md.
 
 ## Em reflexão / à espera do Paulo
 - **Formas de orientação além dos interesses (estudo de 1 Dez):** /mnt/project-files/degrau/documentos/formas-de-orientacao-estudo.md. Paulo aprovou fazer as 7, uma por conversa, por esta ordem: ~~1 prontidão~~, ~~2 valores~~, ~~3 experimentar~~, ~~4 capacidades~~, ~~5 barreiras~~, ~~6 a minha história~~, ~~7 personalidade~~ (todas feitas) e o painel «Eu» (/comeca/eu/) também. Plano das formas concluído.

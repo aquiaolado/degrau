@@ -1,7 +1,7 @@
 <!doctype html><html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Simulador de candidatura ao ensino superior: calcula a tua nota | Degrau</title><meta name="description" content="Mete as notas do secundário e dos exames nacionais e vê a tua nota de candidatura em cada curso, com a fórmula, os mínimos e a nota do último colocado. Grátis, sem registo."><link rel="canonical" href="https://degrau.eu/candidaturas/">
 <meta property="og:title" content="Simulador de candidatura ao ensino superior: calcula a tua nota | Degrau"><meta property="og:description" content="Mete as notas do secundário e dos exames nacionais e vê a tua nota de candidatura em cada curso, com a fórmula, os mínimos e a nota do último colocado. Grátis, sem registo."><meta property="og:url" content="https://degrau.eu/candidaturas/"><meta property="og:type" content="website"><meta property="og:locale" content="pt_PT"><meta property="og:site_name" content="Degrau"><meta property="og:image" content="https://degrau.eu/partilha.php?t=Simulador%20de%20candidatura&amp;k=Simulador&amp;s=Mete%20as%20notas%20do%20secund%C3%A1rio%20e%20dos%20exames%20nacionais%20e%20v%C3%AA%20a%20tua%20nota%20de%20candidatura%20em%20cada%20curso%2C%20com%20a%20f%C3%B3rmula%2C%20os%20m%C3%ADnim"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Início","item":"https://degrau.eu/"},{"@type":"ListItem","position":2,"name":"Ensino superior","item":"https://degrau.eu/superior/"},{"@type":"ListItem","position":3,"name":"Simulador de candidatura","item":"https://degrau.eu/candidaturas/"}]}</script>
-<link rel="icon" href="/logo.svg" type="image/svg+xml"><link rel="preload" href="/fontes/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fontes/outfit.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/estilo.css?v=79733670">
+<link rel="icon" href="/logo.svg" type="image/svg+xml"><link rel="preload" href="/fontes/inter.woff2" as="font" type="font/woff2" crossorigin><link rel="preload" href="/fontes/outfit.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="/estilo.css?v=117887de">
 <!--crescer--><script data-goatcounter="https://degrau.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script><script src="/crescer/crescer.js?v=95e512d0" defer></script><script src="/crescer/mais.js?v=f74c4b22" defer></script><!--/crescer--></head><body><header><div class="wrap"><a class="brand" href="/"><img src="/marca-branco.svg" alt="Degrau" width="149" height="46"><small>Um passo para o futuro</small></a>
 <div class="search"><input id="q" type="search" placeholder="Pesquisar curso, UFCD, qualificação ou entidade" autocomplete="off" aria-label="Pesquisar no Degrau"><div class="results" id="res" hidden></div></div><nav class="topnav" aria-label="Secções"><a href="/comeca/">Descobrir-me</a><a href="/onde-estudar/">Onde estudar</a><a href="/prazos-e-apoios/">Prazos e apoios</a><a href="/para-pais/">Pais e quem orienta</a></nav></div></header>
 <main><div class="wrap"><nav class="crumbs"><a href="/">Início</a><span>/</span><a href="/superior/">Ensino superior</a><span>/</span>Simulador de candidatura</nav><p class="ea"><span>Estás aqui: <a href="/ciclos/superior/">Ensino superior</a> › Antes <small>(escolher curso e instituição)</small></span><a class="ea-n" href="/ciclos/superior/">Próximo passo: Tudo para o ensino superior ›</a></p><style>
@@ -18,7 +18,7 @@
 .sim-res{font-size:18px;font-weight:600}
 .sim-sum{background:var(--soft);border-radius:10px;padding:12px 16px}
 .sim-row small{display:block}
-.chip.ok{background:#1d7a46;color:#fff}.chip.mid{background:var(--yellow);color:#18263b}.chip.no{background:#b3261e;color:#fff}
+.chip.ok{background:#1d7a46;color:#fff}.chip.mid{background:var(--yellow);color:#141414}.chip.no{background:#b3261e;color:#fff}
 .sim-tabs{display:flex;gap:8px;flex-wrap:wrap}
 .sim-tabs button{font:inherit;min-height:40px;padding:6px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer}
 #cand-res>p.hint{padding:2px 16px 10px}
@@ -29,10 +29,10 @@
 .sim-go{display:flex;gap:8px;flex-wrap:wrap;padding:0 16px 8px}
 .sim-go{gap:6px}.sim-go a,.sim-go button.cam{font:inherit;font-size:13px;font-weight:600;min-height:34px;display:inline-flex;align-items:center;padding:3px 12px;border-radius:999px;border:1px solid var(--line);background:var(--soft);color:var(--fg);text-decoration:none;cursor:pointer}
 .sim-go a:hover{border-color:var(--fg)}
-.sim-go button.cam{background:var(--yellow);border-color:var(--yellow);color:#18263b}
+.sim-go button.cam{background:var(--yellow);border-color:var(--yellow);color:#141414}
 .sim-go button.cam[aria-pressed="true"]{background:var(--surface);border-color:var(--line)}
 .sim-act{justify-content:flex-start}
-.sim-go button.cam:hover{color:#18263b;border-color:#18263b}
+.sim-go button.cam:hover{color:#141414;border-color:#141414}
 .sim-dest{background:var(--soft);border-radius:12px;padding:14px 16px;margin:10px 0 16px}
 .sim-dest h3{margin:0 0 8px}
 .sim-falta{display:block;margin-top:4px;font-size:14px;color:var(--fg);background:color-mix(in srgb,var(--yellow) 22%,transparent);border-radius:8px;padding:4px 8px}
