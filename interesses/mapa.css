@@ -17,7 +17,7 @@
 .sat text{font-size:12px;fill:var(--fg);paint-order:stroke;stroke:var(--surface);stroke-width:4px;stroke-linejoin:round}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 4px}
 .chips button{font:inherit;font-size:.88rem;padding:5px 11px;border-radius:999px;border:1px solid var(--line);background:var(--chip);color:var(--fg);cursor:pointer}
-.chips button[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow);color:#18263b}
+.chips button[aria-pressed=true]{background:var(--yellow);border-color:var(--yellow);color:#141414}
 .painel{margin:16px 0 32px}.painel .vazio{color:var(--muted)}
 .painel h2{font-family:var(--display);margin:8px 0 4px}
 .link{font:inherit;background:none;border:0;padding:0;color:var(--link);text-decoration:underline;cursor:pointer}
@@ -25,13 +25,13 @@
 .escada li{height:calc(54px + var(--k)*12px)}
 .escada a{display:flex;flex-direction:column;justify-content:flex-start;height:100%;padding:6px 4px;border-radius:8px 8px 0 0;background:var(--soft);border-top:4px solid var(--yellow);color:var(--fg);text-align:center;line-height:1.15}
 .escada a:hover{text-decoration:none;background:var(--chip)}.escada a[aria-disabled=true]{opacity:.45;pointer-events:none}
-.escada b{font-size:1.15rem}.escada i{font-style:normal;font-size:.7rem;background:var(--yellow);color:#18263b;border-radius:999px;padding:0 5px;vertical-align:middle}
+.escada b{font-size:1.15rem}.escada i{font-style:normal;font-size:.7rem;background:var(--yellow);color:#141414;border-radius:999px;padding:0 5px;vertical-align:middle}
 .escada span{font-size:.72rem;color:var(--muted);margin-top:2px}
 .degrau{border-top:1px solid var(--line);padding:10px 0}.degrau h3{margin:6px 0 2px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
-.degrau h3 .n{display:inline-grid;place-items:center;width:1.6em;height:1.6em;border-radius:50%;background:var(--yellow);color:#18263b;font-size:.85rem}
+.degrau h3 .n{display:inline-grid;place-items:center;width:1.6em;height:1.6em;border-radius:50%;background:var(--yellow);color:#141414;font-size:.85rem}
 .degrau h3 small{color:var(--muted);font-weight:400;font-size:.85rem}.degrau>p{margin:0 0 6px;color:var(--muted);font-size:.92rem}
 .degrau ul{margin:0;padding-left:1.1em}.degrau li{margin:3px 0}.degrau li small{color:var(--muted)}
-.degrau details summary{cursor:pointer;color:var(--link)}.degrau mark{background:var(--yellow);color:#18263b;border-radius:3px;padding:0 1px}
+.degrau details summary{cursor:pointer;color:var(--link)}.degrau mark{background:var(--yellow);color:#141414;border-radius:3px;padding:0 1px}
 .mais{font:inherit;font-size:.9rem;margin-top:6px;padding:5px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer}
 @media (prefers-color-scheme:dark){.no circle{fill:#2d4a73}.no:hover circle{fill:#3b5d8f}.sat.on circle{fill:#2d4a73}}
 @media (max-width:640px){.escada{grid-template-columns:repeat(4,1fr)}.escada li{height:auto}.escada a{border-radius:8px}.no .rot{font-size:13px}}

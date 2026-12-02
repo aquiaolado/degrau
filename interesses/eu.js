@@ -9,7 +9,7 @@
   var ks = Object.keys(R).filter(function (k) { return R[k] && R[k].v && R[k].v.length === 6; });
   var alvo = h1.nextElementSibling && h1.nextElementSibling.tagName === 'P' ? h1.nextElementSibling : h1;
   var box = document.createElement('p'); box.className = 'fi-eu';
-  box.style.cssText = 'display:inline-flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin:6px 0 10px;padding:6px 12px;border-radius:99px;background:#fdf3cf;color:#18263b;font-size:.92rem';
+  box.style.cssText = 'display:inline-flex;flex-wrap:wrap;gap:4px 10px;align-items:center;margin:6px 0 10px;padding:6px 12px;border-radius:99px;background:#fdf3cf;color:#141414;font-size:.92rem';
   if (!ks.length) {
     box.innerHTML = '🧭 <a href="/interesses/teste/" style="color:inherit">Faz o teste de interesses</a> e vê quanto esta profissão é parecida contigo.';
     alvo.insertAdjacentElement('afterend', box); return;
