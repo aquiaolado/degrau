@@ -925,6 +925,28 @@ main.mzp .mz+.mz{margin-top:2px}
 @media (prefers-color-scheme:dark){.mz4-ler>article .ct-f,.mz4-ler>article .stat{background:#262626}.mz4-ler>article .subhead{border-color:#f3efe6}.mz4-ler>article .list>.row:hover{background:#262626}.mz4-ler>article .list>.row:nth-child(even){border-left-color:#f3efe6}.mz4-mais>summary{background:#f3efe6;color:#141414}}
 @media (max-width:560px){.mz4-cab .mz-lead{padding-right:0}.mz4-ler>article .list>.row{flex-wrap:wrap}}
 /* /2/12 masonry lote 4 */
+
+/* 3/12: masonry profissoes */
+.mz5-n{min-height:150px!important}
+.mz5-n .mz-num{font-size:clamp(30px,3.4vw,48px)!important;white-space:nowrap}
+.mz5-ler .mz5-s{margin:0 0 2em}
+.mz5-k{margin:0 0 -.6em;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--red)}
+.mz5-ler .mz5-s h2{margin-top:.8em}
+.mz5-ler .eco-sim,.mz5-ler #eco-perto-c{background:var(--cream);padding:18px}
+.mz5-ler .eco-fotos{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2px}
+.mz5-ler .eco-fotos img{border-radius:0}
+.mz5-ler .eco-dia li::before{border-radius:0;background:var(--red);color:#fff}
+.mz5-lado ul{margin:0;padding-left:18px}.mz5-lado li{margin:3px 0}
+.mz5-lado p{margin:0 0 8px}
+.mz5-lado .eco-onde{display:flex;flex-wrap:wrap;gap:6px}
+.mz5-lado .eco-onde span{background:var(--cream);padding:5px 10px;font-size:14px}
+.mz5-lado.mz-ink,.mz5-lado.mz-ink a,.mz5-lado.mz-ink .hint{color:#f3efe6}
+.mz5-lado .pf-sk{list-style:none;padding:0!important;display:flex;flex-wrap:wrap;gap:4px}
+.mz5-lado .pf-sk li{margin:0!important;background:rgba(255,255,255,.6);padding:4px 9px;font-size:13.5px}
+.mz5-ler .pf-sk{list-style:none;padding:0!important;display:flex;flex-wrap:wrap;gap:4px}
+.mz5-ler .pf-sk li{margin:0!important;background:var(--cream);padding:5px 10px;font-size:14px}
+@media (prefers-color-scheme:dark){.mz5-ler .eco-sim,.mz5-ler #eco-perto-c,.mz5-ler .pf-sk li{background:#262626}.mz5-lado .eco-onde span{background:#262626}}
+/* /3/12 masonry profissoes */
 /* 2/12: masonry */
 :root{--red:#e63b2e;--ink:#141414;--cream:#f3efe6;--cream2:#e9e2d3;--pink:#f7c6bd;--mz-pad:clamp(20px,2.4vw,36px)}
 *,*::before,*::after{border-radius:0!important}
