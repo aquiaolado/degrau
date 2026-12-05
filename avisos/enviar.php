@@ -65,3 +65,6 @@ echo json_encode(['ok' => true, 'dia' => date('Y-m-d'), 'inscritos' => count(arr
 
 // Notícias de educação para /novidades/ (no máximo uma recolha por dia; uma falha aqui não afeta os avisos).
 if (is_file(dirname(__DIR__) . '/novidades/noticias.php')) { try { require_once dirname(__DIR__) . '/novidades/noticias.php'; dn_recolher(); } catch (Throwable $e) {} }
+
+// 5 Dez 2026: 1.º email aos Centros Qualifica, 30 por dia útil a partir de 7 Dez (contactos.php; uma falha aqui não afeta o resto).
+if (is_file(__DIR__ . '/contactos.php')) { try { require_once __DIR__ . '/contactos.php'; cq_correr(); } catch (Throwable $e) {} }
