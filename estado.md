@@ -1,4 +1,4 @@
-# Estado do Degrau.eu (atualizado 5 Dez 2026)
+# Estado do Degrau.eu (atualizado 6 Dez 2026)
 
 Ler só este ficheiro ao começar. Detalhes em `docs/` e na memória do projeto. Português de Portugal, tratamento por «tu». Sem serviços pagos.
 
@@ -44,6 +44,11 @@ O Degrau quer ser **a** referência em Portugal para definir o percurso escolar 
 - /calendario-escolar/ (2026/2027, Despacho 8368/2024), /exames-nacionais/ (2027: só a PROPOSTA em consulta pública até 8 Dez; dia por disciplina, pautas e reapreciação ainda não publicados), /duvidas/ + 6 páginas (que curso escolher, o que fazer da vida, voltar a estudar, terminar o 12.º, mudar de profissão, 9.º ano para pais). Ligações a partir das 733 «que exames preciso», início, ciclos, momentos, pais, interesses. Sitemap-5.
 - Scripts: `build/scripts/gerar_duvidas.py` e `ligar_duvidas.py` (pasta do projeto, idempotentes).
 - **A fazer depois de 8 Dez:** quando sair o despacho final das provas 2027, pôr o dia de cada exame, pautas e reapreciação em /exames-nacionais/ e /guia/provas-escola/. Confirmar se o Despacho 576/2026 mexeu no calendário 2026/27 (não consegui ler).
+
+## Barra «A tua decisão» (6 Dez)
+- Decisão do Paulo: UM processo geral de decisão em 4 etapas (conhecer-te · conhecer os caminhos · comparar 2 ou 3 · experimentar e informar-te), não caminhos por persona. Em cada etapa a pessoa diz onde está e o site sugere. O ano só escolhe as ferramentas. Prioridade 9.º–12.º. Não afastar quem já vem ao que quer.
+- Lote 1 publicado: barra em todas as páginas (build/scripts/decisao.py + build/site-src/decisao/, corre em último). Computador: aba fina à direita; aberta ocupa ~1/3. Telemóvel: faixa em baixo (com ×) que abre. Abre sozinha só em /comeca/. localStorage degrau-decisao; lê degrau-eu, degrau-perfil, degrau-seguir.
+- Falta: Paulo ver no ar; várias decisões ao mesmo tempo (pergunta aberta); lote 4 encurtar páginas (tirar «Estás aqui»/«e agora?» que a barra já faz). Proposta: documentos/caminhos-barra-lateral.md (pasta do projeto).
 
 ## Novo visual masonry (2 Dez)
 Paulo quer o site todo em masonry: 4 colunas de blocos colados, cada bloco com um ícone grande e 2–3 palavras num canto (texto nunca de um lado ao outro), assimétrico, sem bloco enorme a abrir. Paleta vermelho #e63b2e + preto #141414 + creme #f3efe6 (+ creme escuro #e9e2d3, rosa #f7c6bd), cantos retos. Maqueta aprovada: https://claude.ai/artifact/WMTu9fdc1yoJd45rZkRHU7 (início, página de texto, página de teste).
