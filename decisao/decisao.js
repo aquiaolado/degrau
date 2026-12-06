@@ -9,7 +9,11 @@
   function grava(v) { try { localStorage.setItem(K, JSON.stringify(v)); } catch (e) {} }
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   var S = ls(K) || {};
-  S.r = S.r || {}; S.v = S.v || {};
+  /* Várias decisões ao mesmo tempo (Paulo, 6/12): S.d = [{n nome, r respostas, v vistas, c etapa}], S.i = a que está à frente. */
+  function nomes(a) { var l = a === '9' ? ['O que fazer depois do 9.º'] : a === 'o' ? ['Voltar a estudar', 'Mudar de profissão'] : ['Que curso seguir depois do 12.º'];
+    return l.concat(['Trabalho de verão ou voluntariado', 'Estudar lá fora', 'Mudar de curso ou de área']); }
+  if (!S.d) { S.d = []; if (S.a) S.d.push({ n: nomes(S.a)[0], r: S.r || {}, v: S.v || {}, c: S.c }); delete S.r; delete S.v; delete S.c; S.i = 0; }
+  var D = S.d[S.i] || { r: {}, v: {} };
   var EU = ls('degrau-eu') || {}, PERF = ls('degrau-perfil'), SEG = ls('degrau-seguir') || [];
   var path = location.pathname;
 
@@ -40,7 +44,7 @@
     ['/que-cursos-da-a-minha-media/', 1], ['/ciclos/', 1], ['/percursos/', 1], ['/relatos/', 1], ['/estudar-no-estrangeiro/', 1], ['/estudar-e-trabalhar-na-europa/', 1],
     ['/guia/escolher-estudos/', 1], ['/guia/profissional-superior/', 1], ['/escola/', 1], ['/escolas/', 1], ['/onde-estudar/', 1], ['/area/', 1], ['/qualificacao/', 1]];
   var aqui = -1; for (var i = 0; i < P.length; i++) if (path.indexOf(P[i][0]) === 0) { aqui = P[i][1]; break; }
-  if (aqui >= 0) { S.v[aqui] = 1; if (S.on) S.c = aqui; }
+  if (aqui >= 0) { D.v[aqui] = 1; if (S.on) D.c = aqui; }
 
   /* O que o site já sabe */
   var NOMES = ['fazer com as mãos', 'investigar', 'criar', 'ajudar pessoas', 'liderar e convencer', 'organizar'];
@@ -57,25 +61,25 @@
     if (g.length) c.push(['Guardaste', g.length + (g.length === 1 ? ' coisa' : ' coisas')]);
     return c;
   }
-  function estado(i) { if (i === S.c) return 'c'; if (S.r[i] === 2 || (i === 0 && conhece >= 3)) return 'f'; return ''; }
+  function estado(i) { if (i === D.c) return 'c'; if (D.r[i] === 2 || (i === 0 && conhece >= 3)) return 'f'; return ''; }
   function resumo(i) {
-    if (i === S.c) return 'Estás aqui';
-    if (S.r[i] != null) return '«' + E[i].q[S.r[i]] + '»';
+    if (i === D.c) return 'Estás aqui';
+    if (D.r[i] != null) return '«' + E[i].q[D.r[i]] + '»';
     if (i === 0 && conhece) return conhece + (conhece === 1 ? ' ferramenta feita' : ' ferramentas feitas');
-    return S.v[i] ? 'Já espreitaste' : 'Por fazer';
+    return D.v[i] ? 'Já espreitaste' : 'Por fazer';
   }
   /* «Sentimos que podes…»: 1 a 3 sugestões, só a partir do que a pessoa já fez ou disse */
   function sente() {
-    var c = S.c, a = S.a, s = [];
+    var c = D.c, a = S.a, s = [];
     if (c === 0) {
       var ordem = [['interesses', 'Do que gostas', '/interesses/teste/', '7 min'], ['valores', 'O que valorizas', '/comeca/o-que-valorizas/', '5 min'], ['capacidades', 'Em que és bom', '/comeca/em-que-es-bom/', '8 min'], ['prontidao', 'Como te sentes com esta escolha', '/comeca/como-te-sentes/', '5 min']];
       ordem.forEach(function (o) { var feito = o[0] === 'interesses' ? PERF : EU[o[0]]; if (!feito && s.length < 2) s.push([o[1] + ' (' + o[3] + ')', o[2]]); });
       if (conhece >= 2) s.push(['Vê o teu retrato e as profissões que encaixam', '/comeca/eu/']);
-      if (S.r[0] === 1) s.unshift(['Se quiseres ir mais fundo: a tua história', '/comeca/a-tua-historia/']);
+      if (D.r[0] === 1) s.unshift(['Se quiseres ir mais fundo: a tua história', '/comeca/a-tua-historia/']);
     } else if (c === 1) {
       if (conhece >= 2) s.push(['Pelo teu retrato, vê as profissões que encaixam contigo', '/comeca/eu/']);
-      if (S.r[1] === 2) s.push(['Começa pelo que te dá gosto, e vê aonde leva', PERF ? '/profissoes/' : '/interesses/teste/']);
-      if (S.r[1] === 1) s.push(['Explora um caminho ao lado do teu', a === '9' ? '/cursos-profissionais/' : '/profissoes/futuro/']);
+      if (D.r[1] === 2) s.push(['Começa pelo que te dá gosto, e vê aonde leva', PERF ? '/profissoes/' : '/interesses/teste/']);
+      if (D.r[1] === 1) s.push(['Explora um caminho ao lado do teu', a === '9' ? '/cursos-profissionais/' : '/profissoes/futuro/']);
       if (a && a !== '9' && a !== 'o') s.push(['Vê os cursos que a tua média já dá', '/que-cursos-da-a-minha-media/']);
       if (a === '9') s.push(['Compara as vias do secundário', '/vias-depois-do-9-ano/']);
     } else if (c === 2) {
@@ -103,20 +107,29 @@
         '<p class="dc-pv">Não precisas de conta. Fica só neste aparelho.</p>';
       return h;
     }
-    var c = S.c, e = E[c];
-    h += '<h2 class="dc-h">' + (S.r[3] === 2 ? 'Decidiste. Agora, lá chegar' : 'Etapa ' + (c + 1) + ' de 4: ' + e.n) + '</h2><div class="dc-prog">' + E.map(function (x, i) { return '<i class="' + estado(i) + '"></i>'; }).join('') + '</div></div><button class="dc-x" data-fecha aria-label="Esconder">×</button></div>';
-    if (S.r[3] === 2) h += '<div class="dc-ok">Boa! O que falta é tratar dos papéis: <a href="' + (S.a === '9' ? '/prazos/secundario/' : '/prazos/superior/') + '">ver os prazos</a> e <a href="/avisos/">receber avisos por email</a>.</div>';
+    var c = D.c, e = E[c];
+    if (S.novo) return h.replace('<p class="dc-l">A tua decisão</p>', '<p class="dc-l">Nova decisão</p>') + '<h2 class="dc-h">O que queres decidir?</h2></div><button class="dc-x" data-fecha aria-label="Esconder">×</button></div>' +
+      '<div class="dc-q">' + nomes(S.a).filter(function (x) { return !S.d.some(function (d) { return d.n === x; }); }).map(function (x) { return '<button data-nome="' + esc(x) + '">' + esc(x) + '</button>'; }).join('') + '</div>' +
+      '<form class="dc-nf" style="display:flex;gap:6px"><input name="n" maxlength="60" placeholder="Outra, escreve aqui" aria-label="Outra decisão" style="flex:1;font:16px inherit;padding:8px;border:1px solid var(--fg,#141414);border-radius:0;min-width:0"><button style="padding:8px 12px;border:2px solid var(--fg,#141414);background:var(--fg,#141414);color:var(--surface,#fff)">Criar</button></form>' +
+      '<p class="dc-pv"><button data-cancela>Cancelar</button></p>';
+    h = h.replace('<p class="dc-l">A tua decisão</p>', '<p class="dc-l">A tua decisão: <b>' + esc(D.n) + '</b></p>');
+    h += '<h2 class="dc-h">' + (D.r[3] === 2 ? 'Decidiste. Agora, lá chegar' : 'Etapa ' + (c + 1) + ' de 4: ' + e.n) + '</h2><div class="dc-prog">' + E.map(function (x, i) { return '<i class="' + estado(i) + '"></i>'; }).join('') + '</div></div><button class="dc-x" data-fecha aria-label="Esconder">×</button></div>';
+    if (D.r[3] === 2) h += '<div class="dc-ok">Boa! O que falta é tratar dos papéis: <a href="' + (S.a === '9' ? '/prazos/secundario/' : '/prazos/superior/') + '">ver os prazos</a> e <a href="/avisos/">receber avisos por email</a>.</div>';
     h += '<ol class="dc-t">' + E.map(function (x, i) { return '<li class="' + estado(i) + '"><button data-e="' + i + '"><span class="dc-d">' + (estado(i) === 'f' ? '✓' : i + 1) + '</span><b>' + x.n + '</b><small>' + esc(resumo(i)) + '</small></button></li>'; }).join('') + '</ol>';
-    h += '<div><p class="dc-l">Onde estás nesta etapa?</p><div class="dc-q">' + e.q.map(function (x, j) { return '<button data-r="' + j + '" aria-pressed="' + (S.r[c] === j) + '">' + x + '</button>'; }).join('') + '</div></div>';
+    h += '<div><p class="dc-l">Onde estás nesta etapa?</p><div class="dc-q">' + e.q.map(function (x, j) { return '<button data-r="' + j + '" aria-pressed="' + (D.r[c] === j) + '">' + x + '</button>'; }).join('') + '</div></div>';
     var s = sente();
     if (s.length) h += '<div class="dc-s"><p class="dc-l" style="color:var(--dc-red)">Sentimos que podes…</p><ul>' + s.map(function (x) { return '<li>' + (x[1] ? '<a href="' + esc(x[1]) + '">' + esc(x[0]) + '</a>' : esc(x[0])) + '</li>'; }).join('') + '</ul></div>';
     h += '<div class="dc-f"><p class="dc-l">Para esta etapa</p><ul>' + e.f(S.a).filter(function (x) { return x[1] !== path; }).map(function (x) { return '<li><a href="' + x[1] + '">' + x[0] + '</a></li>'; }).join('') + '</ul></div>';
     var sb = sabe();
     if (sb.length) h += '<div><p class="dc-l">O que já sei de ti</p><div class="dc-chips">' + sb.map(function (x) { return '<span class="dc-chip"><em>' + x[0] + ':</em> ' + esc(x[1]) + '</span>'; }).join('') + '</div>' + (conhece ? '<p class="dc-pv" style="margin-top:6px"><a href="/comeca/eu/">Ver o teu retrato</a></p>' : '') + '</div>';
-    h += '<p class="dc-pv">Fica só neste aparelho. <button data-ano="">Mudar o ano</button> · <button data-apaga>Apagar e recomeçar</button></p>';
+    var out = S.d.map(function (d, i) { return [d, i]; }).filter(function (x) { return x[1] !== S.i; });
+    h += '<details class="dc-o"' + (out.length ? '' : ' open') + '><summary class="dc-l" style="cursor:pointer;min-height:36px">Outras decisões tuas (' + out.length + ')</summary>' +
+      out.map(function (x) { return '<div style="display:flex;justify-content:space-between;gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--line,#e9e2d3);font-size:14px"><span>' + esc(x[0].n) + ' <small style="color:var(--muted,#5e5a55)">· etapa ' + ((x[0].c || 0) + 1) + ' de 4</small></span><button data-sw="' + x[1] + '" style="border:1px solid var(--fg,#141414);background:none;padding:6px 10px;color:inherit">Retomar</button></div>'; }).join('') +
+      '<button data-nova style="margin-top:6px;border:1px dashed var(--fg,#141414);background:none;padding:8px 10px;width:100%;text-align:left;color:inherit;min-height:40px">+ Começar outra decisão</button></details>';
+    h += '<p class="dc-pv">Fica só neste aparelho. <button data-ano="">Mudar o ano</button> · <button data-del>Apagar esta decisão</button> · <button data-apaga>Apagar tudo</button></p>';
     return h;
   }
-  function frase() { if (!S.a) return '<b>Acompanhamos-te na escolha?</b>'; var c = S.c; return '<b>A tua decisão</b> · etapa ' + (c + 1) + ' de 4: ' + E[c].n; }
+  function frase() { if (!S.a) return '<b>Acompanhamos-te na escolha?</b>'; var c = D.c; return '<b>' + esc(D.n) + '</b> · etapa ' + (c + 1) + ' de 4: ' + E[c].n; }
   function desenha() {
     var aberta = !!S.ab, html = '';
     document.body.classList.remove('dc-aberta', 'dc-faixa');
@@ -129,15 +142,22 @@
     }
     box.innerHTML = html;
   }
+  function nova(n) { S.d.push({ n: n, r: {}, v: {}, c: aqui >= 0 ? aqui : (conhece >= 3 ? 1 : 0) }); S.i = S.d.length - 1; D = S.d[S.i]; S.novo = 0; }
+  box.addEventListener('submit', function (ev) { ev.preventDefault(); var v = (ev.target.n.value || '').trim(); if (v) { nova(v.slice(0, 60)); grava(S); desenha(); } });
   box.addEventListener('click', function (ev) {
     var t = ev.target.closest('button'); if (!t) return;
     if (t.hasAttribute('data-abre')) { S.ab = 1; S.fx = 0; }
     else if (t.hasAttribute('data-fecha')) S.ab = 0;
     else if (t.hasAttribute('data-tira')) S.fx = 1;
-    else if (t.hasAttribute('data-ano')) { S.a = t.getAttribute('data-ano') || ''; if (S.a) { S.on = 1; if (S.c == null) S.c = aqui >= 0 ? aqui : (conhece >= 3 ? 1 : 0); } }
-    else if (t.hasAttribute('data-e')) S.c = +t.getAttribute('data-e');
-    else if (t.hasAttribute('data-r')) { var j = +t.getAttribute('data-r'); S.r[S.c] = j; if (j === 2 && S.c < 3) S.c++; }
-    else if (t.hasAttribute('data-apaga')) { S = { r: {}, v: {}, ab: 1 }; }
+    else if (t.hasAttribute('data-ano')) { S.a = t.getAttribute('data-ano') || ''; if (S.a) { S.on = 1; if (!S.d.length) nova(nomes(S.a)[0]); } }
+    else if (t.hasAttribute('data-nova')) S.novo = 1;
+    else if (t.hasAttribute('data-cancela')) S.novo = 0;
+    else if (t.hasAttribute('data-nome')) nova(t.getAttribute('data-nome'));
+    else if (t.hasAttribute('data-sw')) { S.i = +t.getAttribute('data-sw'); D = S.d[S.i]; }
+    else if (t.hasAttribute('data-del')) { S.d.splice(S.i, 1); S.i = 0; if (!S.d.length) nova(nomes(S.a)[0]); D = S.d[0]; }
+    else if (t.hasAttribute('data-e')) D.c = +t.getAttribute('data-e');
+    else if (t.hasAttribute('data-r')) { var j = +t.getAttribute('data-r'); D.r[D.c] = j; if (j === 2 && D.c < 3) D.c++; }
+    else if (t.hasAttribute('data-apaga')) { S = { d: [], i: 0, ab: 1 }; D = { r: {}, v: {} }; }
     else return;
     grava(S); desenha();
     if (t.hasAttribute('data-abre')) { var p = box.querySelector('.dc-p button,.dc-p a'); if (p) p.focus(); }
