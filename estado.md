@@ -1,4 +1,4 @@
-# Estado do Degrau.eu (atualizado 6 Dez 2026)
+# Estado do Degrau.eu (atualizado 15 Dez 2026)
 
 Ler só este ficheiro ao começar. Detalhes em `docs/` e na memória do projeto. Português de Portugal, tratamento por «tu». Sem serviços pagos.
 
@@ -32,6 +32,13 @@ O Degrau quer ser **a** referência em Portugal para definir o percurso escolar 
 - Sitemap dividido (índice + 5 ficheiros), Google leu com sucesso; CDN Hostinger desligada.
 
 - **Nova entrada do site (2 Dez, aprovada pelo Paulo):** início no padrão GOV.UK (2 Dez tarde, depois da crítica do Paulo): faixa azul com título claro, pesquisa grande e «Mais procurado»; «O que podes fazer» (8 ações em lista simples); «Por fase da vida» (6 ciclos); prazos do mês; números. Cores da marca (o Paulo não gostou das cores do NCS britânico). Menu de topo em todas as páginas: Descobrir-me (/comeca/) · Onde estudar (/onde-estudar/) · Prazos e apoios (/prazos-e-apoios/) · Pais e quem orienta (/para-pais/). /comeca/ junta as 3 perguntas «Começa aqui» (#ca) e as 20+ ferramentas em percurso (começa por aqui / vai mais fundo / retrato, «já fizeste X de 8»). Ligações /#ca passaram a /comeca/#ca. Script `build/scripts/entrada.py` (idempotente, antes de ligacoes.py). Seguinte: falta de visitas (conversa nova).
+
+## Google (15 Dez, depois do Search Console)
+- Diagnóstico: pico 23–25 Nov (~1 200 impressões/dia), queda desde 27 Nov (30–100/dia), 87 cliques em 3 semanas. Cliques vêm de nomes de entidades e códigos UC/UFCD; pesquisas gerais em posição 30–70. Exportação: /mnt/project-files/degrau/visitas/gsc-2026-12-15/.
+- **Fichas fora do índice:** `build/scripts/indice.py` (idempotente, correr NO FIM). UC/UFCD sem turmas e sem impressões levam `noindex, follow` (marca data-ix) e saem dos sitemaps: 7 986 fora; ficam 1 047 UC e 475 UFCD. Lista do que fica em `build/indice-manter.txt` (acumula; a próxima exportação do GSC passa-se como argumento: `python3 indice.py <site> Pages.csv`). Pages.csv só traz 1 000 linhas: algumas fichas com 1 impressão podem ter saído; voltam ao juntar a próxima exportação.
+- **Decisão do Paulo (15 Dez): a mais-valia do Degrau são os testes.** Prioridade: pôr os testes a ganhar no Google; entidades em segundo plano.
+- Feito: perguntas próprias + FAQPage em /comeca/, /interesses/teste/ e nas 7 ferramentas; títulos novos em /comeca/ («que curso escolher»), /interesses/teste/ e /comeca/em-que-es-bom/ («para que profissão tens jeito») (em `texto_proprio.py`, que agora põe o bloco dentro de <main>). `build/scripts/fichas_testes.py` (idempotente, depois de masonry_fichas.py): bloco «Antes de escolher, conhece-te» em 29 879 fichas (teste vocacional + 2 ferramentas que rodam + /comeca/) e «Perguntas sobre …» com FAQPage em 3 557 entidades e 303 Centros Qualifica, só com dados da página.
+- Seguinte: medir em jan (impressões de «teste vocacional», «que curso escolher»); ligações de outros sites (SPO, CQ) são o que falta.
 
 ## Falta
 - Site por ciclo (aprovado 1 Dez): lotes 1–4 feitos (PR 109–111; lote 4 no ramo `claude/lote4-guias`: /guia/provas-escola/ e /guia/alojamento-superior/). Rever as datas das provas de 2027 depois de 8 Dez (consulta pública). Páginas editadas à mão no HTML: se os scripts de ciclos voltarem a gerar estas páginas, juntar lá as ligações.

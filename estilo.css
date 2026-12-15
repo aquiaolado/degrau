@@ -996,3 +996,6 @@ a.mz-b:hover .mz-tm{text-decoration:underline;text-decoration-thickness:2px;text
 @media (max-width:900px){.mz,.mz-ler,.mz-teste{grid-template-columns:repeat(2,minmax(0,1fr))}.mz-w3,.mz-w4,.mz-ler>article,.mz-teste>.mz-q{grid-column:span 2}.mz-h2{grid-row:span 1}.mz-ler>aside{grid-column:span 2;flex-direction:row;flex-wrap:wrap;position:static}.mz-ler>aside .mz-b{flex:1 1 200px}}
 @media (max-width:560px){.mz,.mz-ler,.mz-teste{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}.mz-w2,.mz-w3,.mz-w4,.mz-ler>article,.mz-teste>.mz-q,.mz-ler>aside{grid-column:span 1}.mz-b{min-height:200px}.mz-teste>.mz-p{min-height:0}.mz-ico.g{width:110px;height:110px}}
 /* /2/12 masonry */
+/* 15/12: testes nas fichas */
+.ts{border:2px solid #141414;background:#f7c6bd;padding:1rem 1.1rem;margin:1.2rem 0}.ts h2{margin:0 0 .3rem}.ts p{margin:0 0 .6rem}.ts ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}.ts li a{font-weight:700}.ts li span{color:#3a3a3a}.ts .ts-todas{display:inline-block;margin-top:.6rem}.tf details{border-top:1px solid #d9d2c3;padding:.6rem 0}.tf summary{cursor:pointer;font-weight:600}.tf p{margin:.5rem 0 0;max-width:68ch}
+/* /15/12 testes */
